@@ -1528,12 +1528,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "browserGlass": {
-    "date": "2026-11-28T00:29:13+01:00",
+    "date": "2026-11-28T13:55:01+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-2KRDo/FM8OQaxlIWuKhsn3HFai+EgG/92ysfhQV/s4Q=",
+    "hash": "sha256-mckupgHnVg0y9C43mxzqDMe6qTFGHZrkolUW5rGUkh0=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -1561,10 +1561,10 @@
       "screenshot": "https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png",
       "version": "1.4.3"
     },
-    "path": "/nix/store/9fpc73hmsc33lfvj2m9m2088vggz05z4-browserGlass",
-    "rev": "11989084cadc17177d84765349da5a82cacd2048",
+    "path": "/nix/store/alilb4sishq8dbm98364ras0zig8zf9j-browserGlass",
+    "rev": "1aabcd3cdf407fe5aa933e1d0c218a922606cf28",
     "rootDir": "",
-    "sha256": "115kgw2qa7rbvgynz0445xmcawczdjlbh5jjqqdf9w2cy6il796q",
+    "sha256": "07cjjjqyc5jmlbj9l7a666lvmiqcx8f9ndrfyhr0smp706k2xjcr",
     "url": "https://github.com/lung595/browserGlass"
   },
   "caffeineRedesigned": {
@@ -13500,16 +13500,19 @@
         "any"
       ],
       "dependencies": [
-        "pw-play"
+        "pw-play",
+        "libnotify",
+        "glib2"
       ],
-      "description": "Natural-language timers from the launcher (\u201ctimer 12 min pasta\u201d, \u201cat 6pm\u201d), a bar pill with a draining ring, and a floating hourglass panel whose sand is synced to the remaining time. Multiple named timers, pause freezes the hourglass, alarm sound of your choice.",
+      "description": "A floating hourglass timer for your bar. Type \u201ctimer 20 min pasta\u201d in the launcher, watch the sand fall, freeze it with a pause.",
       "distro": [
         "any"
       ],
       "id": "smartTimer",
       "name": "Sands",
       "repo": "https://github.com/lung595/Sands",
-      "screenshot": "https://raw.githubusercontent.com/lung595/Sands/main/screenshot.png",
+      "requires_dms": ">=1.6.0",
+      "screenshot": "https://github.com/lung595/Sands/raw/main/docs/images/registry.png",
       "version": "1.7.1"
     },
     "path": "/nix/store/ddqlvmq8xqmv3v9yv2a8xlg9y4wcnkkf-Sands",
