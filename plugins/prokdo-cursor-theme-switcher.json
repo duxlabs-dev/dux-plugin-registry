@@ -8,7 +8,7 @@
     "description": "Automatically switch between separate cursor themes for light and dark mode in Dux Shell.",
     "requires_dms": ">=2.0.0",
     "dependencies": [],
-    "compositors": ["any"],
+    "compositors": ["hyprland", "niri", "mango"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/prokdo/dux-cursor-theme-switcher/main/screenshot.png"
 }
