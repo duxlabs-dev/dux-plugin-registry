@@ -4190,16 +4190,16 @@ IMAP mail reader with built-in email content viewer, server-side read status, an
 
 #### [Sands](https://github.com/lung595/Sands)
 
-Natural-language timers from the launcher (“timer 12 min pasta”, “at 6pm”), a bar pill with a draining ring, and a floating hourglass panel whose sand is synced to the remaining time. Multiple named timers, pause freezes the hourglass, alarm sound of your choice.
+A floating hourglass timer for your bar. Type “timer 20 min pasta” in the launcher, watch the sand fall, freeze it with a pause.
 
-
+<strong>requires DMS version</strong>: <em>>=1.6.0</em>
 
 - id: smartTimer
 - name: Sands
 - author: lung595
 - compositors: any
 - capabilities: dankbar-widget, launcher, daemon
-- dependencies: pw-play
+- dependencies: pw-play, libnotify, glib2
 - distro: any
 
 
@@ -4210,7 +4210,7 @@ Natural-language timers from the launcher (“timer 12 min pasta”, “at 6pm�
 <details>
 <summary>Screenshot</summary>
 
-![screenshot](https://raw.githubusercontent.com/lung595/Sands/main/screenshot.png)
+![screenshot](https://github.com/lung595/Sands/raw/main/docs/images/registry.png)
 
 </details>
 
