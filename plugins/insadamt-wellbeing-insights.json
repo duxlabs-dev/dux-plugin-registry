@@ -15,8 +15,7 @@
   "author": "insadamt",
   "requires_dms": ">=2.1.2",
   "compositors": [
-    "hyprland",
-    "sway"
+    "any"
   ],
   "distro": [
     "any"
