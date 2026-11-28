@@ -15,10 +15,11 @@
   "author": "insadamt",
   "requires_dms": ">=2.1.2",
   "compositors": [
-    "hyprland"
+    "hyprland",
+    "sway"
   ],
   "distro": [
-    "arch"
+    "any"
   ],
   "screenshot": "https://github.com/insadamt/wellbeingInsights/releases/download/v1.0.0/wellbeing-insights.png"
 }
