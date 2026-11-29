@@ -2,6 +2,7 @@
     "id": "sleepTime",
     "name": "Sleep Time",
     "capabilities": [
+        "daemon",
         "dankbar-widget",
         "ipc"
     ],
