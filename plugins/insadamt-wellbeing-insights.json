@@ -8,7 +8,7 @@
   "description": "Permanent screen-time history, statistics, and automatic period comparisons using DMS tracking.",
   "dependencies": ["python3"],
   "requires_dms": ">=2.1.2",
-  "compositors": ["hyprland", "sway"],
+  "compositors": ["any"],
   "distro": ["any"],
   "screenshot": "https://raw.githubusercontent.com/insadamt/wellbeingInsights/master/screenshots/insights.png"
 }
