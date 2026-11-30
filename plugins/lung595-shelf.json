@@ -1,0 +1,20 @@
+{
+    "id": "shelf",
+    "name": "Shelf",
+    "capabilities": [
+        "daemon"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/lung595/Shelf",
+    "author": "lung595",
+    "description": "A shelf for dropped files and a smarter clipboard, inside the Island. Drop a file on the Island to keep it, or on a tile to convert, shrink, read its text, zip or send it through rclone; your file is never changed. Copied secrets come back masked and leave by themselves. Every tool is optional.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/lung595/Shelf/main/docs/media/registry.png",
+    "requires_dms": ">=2.1.0"
+}
