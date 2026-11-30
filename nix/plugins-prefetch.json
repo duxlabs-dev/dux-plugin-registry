@@ -15957,6 +15957,45 @@
     "sha256": "1xqi2f9kgl58jhzyihrxpwspvspkw84kxvh5ngqpr4w75x0gnsp6",
     "url": "https://github.com/antikytheraton/DankWebcamViewer"
   },
+  "wellbeingInsights": {
+    "date": "2026-11-29T20:42:20Z",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-5hsnT0JQ6mgqAcZG+xnf7Hlbw38bc0IT1BUnivl6ZGc=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "insadamt",
+      "capabilities": [
+        "daemon",
+        "dash-tab",
+        "dash-card"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "python3"
+      ],
+      "description": "Permanent screen-time history, statistics, and automatic period comparisons using DMS tracking.",
+      "distro": [
+        "any"
+      ],
+      "id": "wellbeingInsights",
+      "name": "Digital Wellbeing Insights",
+      "repo": "https://github.com/insadamt/wellbeingInsights",
+      "requires_dms": ">=2.1.2",
+      "screenshot": "https://raw.githubusercontent.com/insadamt/wellbeingInsights/master/screenshots/insights.png",
+      "version": "1.0.1"
+    },
+    "path": "/nix/store/xsr5ax9lb5wna8dgqjibgjhz59jzdwxc-wellbeingInsights",
+    "rev": "c18d8a9c5f35a29fc2fae9c05195ddb0f7bb2d2d",
+    "rootDir": "",
+    "sha256": "0rv4gbwql9qmsh9l4wqvgz1mnygcvwcznin604m6isjh897jf6z6",
+    "url": "https://github.com/insadamt/wellbeingInsights"
+  },
   "whatsappChat": {
     "date": "2026-11-23T14:36:52+03:00",
     "deepClone": false,
