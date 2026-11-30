@@ -7,7 +7,7 @@
     "author": "dwright",
     "description": "Manage your Tailscale network: connect/disconnect, switch accounts, copy device IPs, pick exit nodes, manage routes, control DNS, and send/receive files with Taildrop",
     "dependencies": ["tailscale"],
-    "requires_dms": ">=1.4.0",
+    "requires_dms": ">=2.0.0",
     "compositors": ["any"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/dwright134/dms-dankscale/main/docs/screenshot.png"
