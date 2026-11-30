@@ -1,0 +1,22 @@
+{
+  "id": "duxKeePassXC",
+  "name": "Dux KeePassXC",
+  "capabilities": [
+    "launcher"
+  ],
+  "category": "utilities",
+  "repo": "https://github.com/darkliquid/keepassxc-dux",
+  "author": "darkliquid",
+  "description": "Search and retrieve KeePassXC credentials via Browser Integration and DMS clipboard. Includes an opt-in metadata cache (off by default; writes entry titles, usernames, URLs, and groups unencrypted to the DMS plugin state file if enabled) and an action to enable AllowGetDatabaseEntriesRequest in keepassxc.ini for full entry listing across browser clients. Optional: wtype for User+Tab+Pass auto-type, libsecret for keyring storage.",
+  "dependencies": [
+    "keepassxc"
+  ],
+  "compositors": [
+    "any"
+  ],
+  "distro": [
+    "any"
+  ],
+  "screenshot": "https://raw.githubusercontent.com/darkliquid/keepassxc-dux/main/duxKeePassXC.png",
+  "requires_dms": ">=1.5.0"
+}
