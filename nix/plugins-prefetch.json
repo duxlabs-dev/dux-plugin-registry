@@ -1372,12 +1372,12 @@
     "url": "https://github.com/arcatva/dms-battery-plus"
   },
   "bitwarden": {
-    "date": "2026-11-15T12:39:56+01:00",
+    "date": "2026-11-29T21:51:47+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-/4RXzv7otnoaZppqvVp1gAXqfPHmSItl+ocyEo4nlII=",
+    "hash": "sha256-St10MB/NK40zHcXgtpjwg/SILh28CoTQ3Gtm44uhrf4=",
     "leaveDotGit": false,
     "meta": {
       "author": "coldi1337",
@@ -1405,10 +1405,10 @@
       "screenshot": "https://raw.githubusercontent.com/coldi1337/dms-bitwarden-cli/main/docs/screenshots/dms-vault-preview.png",
       "version": "1.12.0-dms.2"
     },
-    "path": "/nix/store/1xvvl0zrw2pwwyh7310b04xnyca82vwi-dms-bitwarden-cli",
-    "rev": "299161aa02dd6dad7f8061be41224fc4bc2c21b2",
+    "path": "/nix/store/0hsd778lz9fb7qn7rz52vgxbipx1jzwj-dms-bitwarden-cli",
+    "rev": "a02025e50edaacc5fb4f5c6660891855be0b66fb",
     "rootDir": "",
-    "sha256": "10ll4y714cl7z9jqnj76y5yfl1c0fmdbsslscqd7mdp8zv75g17z",
+    "sha256": "1zmdl65y6rkbvk8882mw3lp8ix43y2cbdq653lrqsayd3wq79paa",
     "url": "https://github.com/coldi1337/dms-bitwarden-cli"
   },
   "bongoCat": {
@@ -12565,12 +12565,12 @@
     "url": "https://github.com/lucianosrp/DmsRogControl"
   },
   "roon": {
-    "date": "2026-11-29T01:04:41+09:00",
+    "date": "2026-11-29T16:22:32+09:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-rTYlxDpLWKvztFSY7xWl1en4sIkmamO7Zj4OCXust1o=",
+    "hash": "sha256-/lmJiR7Pkq41c5HUaUKtflhmi2w1DIkdm4pIsz7eYS0=",
     "leaveDotGit": false,
     "meta": {
       "author": "Noa Himesaka",
@@ -12599,12 +12599,12 @@
       "repo": "https://github.com/NoaHimesaka1873/dms-plugin-roon",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/NoaHimesaka1873/dms-plugin-roon/refs/heads/senpai/screenshots/popout.png",
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
-    "path": "/nix/store/virsh6g8ayipbhbcpqlp6jh4f7vr3xik-dms-plugin-roon",
-    "rev": "06b126757a6c76a80f3da62f91f6b2fada74b917",
+    "path": "/nix/store/975li9jjhz4clkig1xw6b1gr1asphhij-dms-plugin-roon",
+    "rev": "a696504e35efef0bff0efc6fc384c7a892b870b9",
     "rootDir": "",
-    "sha256": "0nmpmixhj3iycsxn6si6i6qgisfmllayz62lnkrsnn2b7b22admd",
+    "sha256": "0bb1vqzb6j4akcfqj31mdj5ncn3ymm16km4ifcssx4ng3s4qjngy",
     "url": "https://github.com/NoaHimesaka1873/dms-plugin-roon"
   },
   "roundedCorners": {
