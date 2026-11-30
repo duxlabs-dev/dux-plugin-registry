@@ -2434,6 +2434,36 @@ Battery levels of Bluetooth devices, Logitech mice and keyboards, Razer mice, US
 
 
 
+#### [Digital Wellbeing Insights](https://github.com/insadamt/wellbeingInsights)
+
+Permanent screen-time history, statistics, and automatic period comparisons using DMS tracking.
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: wellbeingInsights
+- name: Digital Wellbeing Insights
+- author: insadamt
+- compositors: any
+- capabilities: daemon, dash-tab, dash-card
+- dependencies: python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/insadamt/wellbeingInsights/master/screenshots/insights.png)
+
+</details>
+
+
+
+
+
 #### [Disk Monitor](https://github.com/rollecode/dms-disk-monitor)
 
 Disk usage as an animated progress bar in your DankBar, refreshed every 30 seconds
