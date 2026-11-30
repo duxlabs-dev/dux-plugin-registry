@@ -8622,6 +8622,36 @@ Configurable bar button that opens a dropdown menu of actions, plugin toggles, p
 
 
 
+#### [Dux KeePassXC](https://github.com/darkliquid/keepassxc-dux)
+
+Search and retrieve KeePassXC credentials via Browser Integration and DMS clipboard. Includes an opt-in metadata cache (off by default; writes entry titles, usernames, URLs, and groups unencrypted to the DMS plugin state file if enabled) and an action to enable AllowGetDatabaseEntriesRequest in keepassxc.ini for full entry listing across browser clients. Optional: wtype for User+Tab+Pass auto-type, libsecret for keyring storage.
+
+<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+
+- id: duxKeePassXC
+- name: Dux KeePassXC
+- author: darkliquid
+- compositors: any
+- capabilities: launcher
+- dependencies: keepassxc
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/darkliquid/keepassxc-dux/main/duxKeePassXC.png)
+
+</details>
+
+
+
+
+
 #### [Dux Mail Unread](https://github.com/arqueon/dux-mail)
 
 Bar unread badge, per-account filter, and Inbox/Starred/Drafts triage popout for Dux Mail. Companion to the separate Dux Mail desktop app; requires its dmail daemon.
