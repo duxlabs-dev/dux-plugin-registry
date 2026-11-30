@@ -7,7 +7,7 @@
     "path": "DankPomodoroTimer",
     "author": "Virtual Wolf 369",
     "description": "Pomodoro timer with a polished break overlay, media pausing, and a lock-screen card",
-    "dependencies": [],
+    "dependencies": ["pw-play", "sound-theme-freedesktop"],
     "compositors": ["any"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/jw2122-kiwi/dms-pomodoro/main/docs/screenshots/lock-screen.png",
