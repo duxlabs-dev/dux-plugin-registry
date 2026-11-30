@@ -6688,6 +6688,43 @@
     "sha256": "00b8z3n646c1mzasbdfw8zcswaigw3lgl47mas5jgk0liyjhjp45",
     "url": "https://github.com/arqueon/dux-herdr-fleet"
   },
+  "duxKeePassXC": {
+    "date": "2026-11-29T09:18:34Z",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-mIMkmWe4w4KVZGiHyZO/mEMSDpBQ23JDz00P/j41uYM=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "darkliquid",
+      "capabilities": [
+        "launcher"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "keepassxc"
+      ],
+      "description": "Search and retrieve KeePassXC credentials via Browser Integration and DMS clipboard. Includes an opt-in metadata cache (off by default; writes entry titles, usernames, URLs, and groups unencrypted to the DMS plugin state file if enabled) and an action to enable AllowGetDatabaseEntriesRequest in keepassxc.ini for full entry listing across browser clients. Optional: wtype for User+Tab+Pass auto-type, libsecret for keyring storage.",
+      "distro": [
+        "any"
+      ],
+      "id": "duxKeePassXC",
+      "name": "Dux KeePassXC",
+      "repo": "https://github.com/darkliquid/keepassxc-dux",
+      "requires_dms": ">=1.5.0",
+      "screenshot": "https://raw.githubusercontent.com/darkliquid/keepassxc-dux/main/duxKeePassXC.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/mcybz22np8sjkpn5xk7zpycz6n7m2f6s-keepassxc-dux",
+    "rev": "d238c0b0aade57352cfca06301474bb4c3545459",
+    "rootDir": "",
+    "sha256": "10xr6lzgw3sdrx1p5nshj0714hwqpy9wk1v8cjaq5hxqcycj90wq",
+    "url": "https://github.com/darkliquid/keepassxc-dux"
+  },
   "duxTouch": {
     "date": "2026-11-12T11:12:19-08:00",
     "deepClone": false,
@@ -11399,12 +11436,12 @@
     "url": "https://github.com/orangedeck-dev/dms-plugin"
   },
   "orbitBluetooth": {
-    "date": "2026-11-28T22:55:35+01:00",
+    "date": "2026-11-30T09:06:41+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-sppL1HssZXVS/HAIY7VMX5tO7cLcd2S74Tfwq9+N938=",
+    "hash": "sha256-p/P2lp3sQEZ9f/qmgj/jFADCp58JDkP/j2oyC3smjmI=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -11436,12 +11473,12 @@
       "repo": "https://github.com/lung595/orbitBluetooth",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://github.com/lung595/orbitBluetooth/raw/main/screenshots/registry.png",
-      "version": "2.2.0"
+      "version": "3.0.0"
     },
-    "path": "/nix/store/2gzl4fj2fhqvd5j1gwl0hr0h9aw90g77-orbitBluetooth",
-    "rev": "b915d6735caa9bb843842b4b5a2aeb8f4ef62eb1",
+    "path": "/nix/store/rxxj2rk073yvk1r215v7w0ajkgry0gjx-orbitBluetooth",
+    "rev": "74dd3f983426df2efefe32acecb660cf2023e3c3",
     "rootDir": "",
-    "sha256": "0zzpipgspw1pw6xn8xywqbnlx6sz9jsn623hzi97ar9cgga4p6mj",
+    "sha256": "0qlf4rxhnckaizzl63h9kykw400lwczq59psgxylch7cknbgdwx7",
     "url": "https://github.com/lung595/orbitBluetooth"
   },
   "pangolinWidget": {
