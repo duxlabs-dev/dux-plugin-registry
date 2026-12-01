@@ -2172,12 +2172,12 @@
     "url": "https://github.com/bogdan-velicu/DankClaudeUsage"
   },
   "claudeUsageStats": {
-    "date": "2026-11-24T15:56:43+08:00",
+    "date": "2026-12-01T15:17:18+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-67+U8K3Ie2IsJnHnhg+VO8mgA3/uDpIV7CC6i4DIcHc=",
+    "hash": "sha256-iFldwBnRSU4MpS5KcEGGxqgzOY3kWwIDowmIz7Uolis=",
     "leaveDotGit": false,
     "meta": {
       "author": "HotcocoaCanary",
@@ -2201,10 +2201,10 @@
       "screenshot": "https://raw.githubusercontent.com/HotcocoaCanary/Canary-DMS-ClaudeUsageStats/main/screenshot.png",
       "version": "0.1.0"
     },
-    "path": "/nix/store/60wzbijsjrlv2hxi94ag6fy43rrqmg7z-Canary-DMS-ClaudeUsageStats",
-    "rev": "0aaf85ec6b10f1524c265849f39e6bbdaa9fe510",
+    "path": "/nix/store/dc2j71hds1my00agc9j130m752z1yhla-Canary-DMS-ClaudeUsageStats",
+    "rev": "45b6dcc9e2da24f945477f8291bcc2b6ae06d5ed",
     "rootDir": "",
-    "sha256": "0xvhr208pfi0xhar43pfgw1s1j9vjl7qdrvi4qn64yy8mpq99gzb",
+    "sha256": "0awn52swz209lc1h4nz4ilwk7a66hr0p0jifll64wjfi3705snc8",
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-ClaudeUsageStats"
   },
   "clipShare": {
@@ -2329,12 +2329,12 @@
     "url": "https://github.com/by-architect/DMS-Plugins"
   },
   "cliproxyQuota": {
-    "date": "2026-11-24T09:15:54Z",
+    "date": "2026-12-01T10:48:02Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-CKSxyJKBXGzchqU49sbWyDF+Dr5ozWSjSEPlN0/eERA=",
+    "hash": "sha256-cT9UFD2CtQAYwptTGYK81bpRUJYTa+W+7RJIesQfoIk=",
     "leaveDotGit": false,
     "meta": {
       "author": "Spyros Psarras",
@@ -2357,12 +2357,12 @@
       "name": "CLIProxyAPI Quota",
       "repo": "https://github.com/SpyrosPsarras/dms-cliproxy-quota",
       "screenshot": "https://raw.githubusercontent.com/SpyrosPsarras/dms-cliproxy-quota/main/screenshot.png",
-      "version": "0.1.24"
+      "version": "0.1.25"
     },
-    "path": "/nix/store/5xdrh61hsnhmwglw29096r9bcxsdcnjc-dms-cliproxy-quota",
-    "rev": "75b2766721aa159da0bcd154de68e0e851b7573a",
+    "path": "/nix/store/94q6a47x8icm3d6s8d77pi2h448aqlpy-dms-cliproxy-quota",
+    "rev": "779f4851229c111ff9c5fc798630abccf960e677",
     "rootDir": "",
-    "sha256": "040ivr7kgra392in9kb8pq77wcf8sv3gcf55hvf6qp41jb4b3908",
+    "sha256": "12d03z27lj0jxnzfasqkjr853fnmpj11jlwvq8c01dc27la58gvi",
     "url": "https://github.com/SpyrosPsarras/dms-cliproxy-quota"
   },
   "codeIsland": {
@@ -6423,12 +6423,12 @@
     "url": "https://github.com/JDKamalakar/DMS-DNS_Switcher"
   },
   "dockerDashboard": {
-    "date": "2026-11-24T15:56:43+08:00",
+    "date": "2026-12-01T15:17:18+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Ng8+j8gHKFtTpIW4lJdvxZyqwyN4NiwW1JIf5HBj+s8=",
+    "hash": "sha256-UAD1h368rKHBUfKf5qoGJw0J/cjBE8PdRBX++otdLIc=",
     "leaveDotGit": false,
     "meta": {
       "author": "HotcocoaCanary",
@@ -6453,10 +6453,10 @@
       "screenshot": "https://raw.githubusercontent.com/HotcocoaCanary/Canary-DMS-DockerDashboard/main/screenshot.png",
       "version": "0.1.0"
     },
-    "path": "/nix/store/56ylifd3n7jwp4s1ddk61gnbcmx17wwa-Canary-DMS-DockerDashboard",
-    "rev": "03ee33e8b0cedb6a6b0f55d5f9f2598edbbe5eb2",
+    "path": "/nix/store/b3qx83zidzi6qzwjsi92ra3fadwj4pr4-Canary-DMS-DockerDashboard",
+    "rev": "f13aa584c4d1cb4433cb7a7382ac31d2a44ffcb5",
     "rootDir": "",
-    "sha256": "1kzscdqf87wjshb2qdkq4g1sm765dybr9f45li9mna07r27kw3rn",
+    "sha256": "11rcbn5zmzhm8kfw64y1r3yhj3970smfd7zja70s3b5wgs3za02h",
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-DockerDashboard"
   },
   "dockerManager": {
@@ -13518,12 +13518,12 @@
     "url": "https://github.com/Dukko/dms-skykeep-reminders"
   },
   "smartTimer": {
-    "date": "2026-11-30T20:45:40+01:00",
+    "date": "2026-12-01T11:03:37+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Q1DKCdSoYbOyjNzu/K7KuOE8+bqYYROkBo/HLpyS10Y=",
+    "hash": "sha256-ffdPUJRNMNHMY87owHmLyWyROF1d0FY2IywyljpjudI=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13550,12 +13550,12 @@
       "repo": "https://github.com/lung595/Sands",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://github.com/lung595/Sands/raw/main/docs/images/registry.png",
-      "version": "2.1.0"
+      "version": "3.0.0"
     },
-    "path": "/nix/store/3s0m0d1drx6rhiz8sjlp8qi50q78q35l-Sands",
-    "rev": "c39e1369ada7a25c7dc5b5acf708a7305476cd94",
+    "path": "/nix/store/pv9fxwmajfxxq17rm1rdbrbny037zprq-Sands",
+    "rev": "41cdb4bbc62e65aa56570a07f53aa294919d35af",
     "rootDir": "",
-    "sha256": "0inpjaf2xiwg0sj16qcqpbwkrqdqrapgrvnwijrb6qd8sh4wll23",
+    "sha256": "1lmrccx9ccic4cv5dl2xblw92v69idww1s6fcg6d2c2dji84zxvx",
     "url": "https://github.com/lung595/Sands"
   },
   "splayerDesktopLyrics": {
@@ -14098,12 +14098,12 @@
     "url": "https://github.com/kmf/dms-tabs-launcher"
   },
   "tailscaleDashboard": {
-    "date": "2026-11-24T15:56:43+08:00",
+    "date": "2026-12-01T15:17:18+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-885+1Sj1tnllU6JFSyTIcS2AQYKkVOgFgNrbKtO3ChI=",
+    "hash": "sha256-xCcTBPnWtL8WlzhugRB4BW/qwqz2vmZzYsHnXxLbcU4=",
     "leaveDotGit": false,
     "meta": {
       "author": "HotcocoaCanary",
@@ -14128,10 +14128,10 @@
       "screenshot": "https://raw.githubusercontent.com/HotcocoaCanary/Canary-DMS-TailscaleDashboard/main/screenshot.png",
       "version": "0.1.0"
     },
-    "path": "/nix/store/gf3gaibrjnzkp73g7ncxsnk26h90x09i-Canary-DMS-TailscaleDashboard",
-    "rev": "7d2f522d2e5086ad5e0ae642664752c684a42933",
+    "path": "/nix/store/8djbd2anwfr3jns3fa6wlky8h1adss14-Canary-DMS-TailscaleDashboard",
+    "rev": "3cfc8386a68bc7b1b9072241844181efce8d0132",
     "rootDir": "",
-    "sha256": "04hanz9jmnysh02yhm54h90q0bbir0j4nid2adjpkdpm53apxkpk",
+    "sha256": "0kkivc95zry1c9rndgpnmk1flvq5g0882viqjwbbzd6nz42169y4",
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-TailscaleDashboard"
   },
   "takeABreak": {
