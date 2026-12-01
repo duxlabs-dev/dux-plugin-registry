@@ -4098,6 +4098,41 @@ Swiftly find local Git repositories and recently opened projects and files in ID
 
 
 
+#### [Dux Mail](https://github.com/arqueon/dux-mail)
+
+Brings the Dux Mail desktop client into DankBar with live unread counts, per-account filters, and an Inbox/Starred/Drafts triage popout. Requires the Dux Mail app (multi-account Gmail, Microsoft Graph, and IMAP/SMTP mail client with native MCP server).
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: dankmailUnread
+- name: Dux Mail
+- author: arqueon
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: dmail
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [dms-plugin](https://github.com/arqueon/dux-mail/tree/main/dms-plugin) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [GitHub Inbox](https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin)
 
 View and manage GitHub inbox messages (notifications) from a popup
@@ -8675,41 +8710,6 @@ Search and retrieve KeePassXC credentials via Browser Integration and DMS clipbo
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/darkliquid/keepassxc-dux/main/duxKeePassXC.png)
-
-</details>
-
-
-
-
-
-#### [Dux Mail Unread](https://github.com/arqueon/dux-mail)
-
-Bar unread badge, per-account filter dots, and Inbox/Starred/Drafts triage popout — companion widget that requires the full Dux Mail desktop app (multi-account Gmail, Microsoft Graph & IMAP/SMTP client with Go daemon, Quickshell UI, rich composer, and native MCP server).
-
-<strong>requires DMS version</strong>: <em>>=2.0.0</em>
-
-- id: dankmailUnread
-- name: Dux Mail Unread
-- author: arqueon
-- compositors: any
-- capabilities: dankbar-widget
-- dependencies: dmail
-- distro: any
-
-
-
-
-> [!NOTE]
-> This plugin is part of a monorepo, please copy the contents of the [dms-plugin](https://github.com/arqueon/dux-mail/tree/main/dms-plugin) folder to your `~/.config/dms/plugins/` folder.
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png)
 
 </details>
 
