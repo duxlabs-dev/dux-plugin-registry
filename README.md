@@ -602,6 +602,41 @@ Themes your system from the currently playing album art
 
 
 
+#### [Niri Parallax](https://github.com/Liao-Ke/dms-niri-parallax)
+
+Image and video wallpaper parallax driven by active niri columns, with optional overview effects; scroll-only and per-workspace framing need a patched niri. Enable DMS Use external manager to activate; Fill mode only; Chinese-only UI.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: niriParallax
+- name: Niri Parallax
+- author: Liao-Ke
+- compositors: niri
+- capabilities: wallpaper
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [NiriParallax](https://github.com/Liao-Ke/dms-niri-parallax/tree/main/NiriParallax) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Liao-Ke/dms-niri-parallax/main/assets/preview.png)
+
+</details>
+
+
+
+
+
 #### [OpenRGB Theme Sync](https://github.com/3DTreeDee/openrgb-theme-sync)
 
 Syncs your DankMaterialShell theme colors with RGB hardware via OpenRGB. Watches theme color changes and applies the configured color to connected devices, with optional per-device modes.
