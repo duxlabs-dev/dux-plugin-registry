@@ -5,7 +5,6 @@
   "author": "Loc Huynh",
   "description": "Colorblind-safe theme built on the Okabe-Ito palette with high-contrast dark and light modes",
   "dark": {
-    "name": "Okabe-Ito Dark",
     "primary": "#56b4e9",
     "primaryText": "#0b161e",
     "primaryContainer": "#0072b2",
@@ -31,7 +30,6 @@
     "matugen_type": "scheme-tonal-spot"
   },
   "light": {
-    "name": "Okabe-Ito Light",
     "primary": "#0067a3",
     "primaryText": "#ffffff",
     "primaryContainer": "#cbe6f7",
