@@ -4901,7 +4901,7 @@
       "id": "dankscale",
       "name": "Dankscale",
       "repo": "https://github.com/dwright134/dms-dankscale",
-      "requires_dms": ">=1.4.0",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/dwright134/dms-dankscale/main/docs/screenshot.png",
       "version": "0.5.0"
     },
