@@ -55,7 +55,7 @@ jobs:
     needs: targets
     if: needs.targets.outputs.targets != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -157,7 +157,7 @@ jobs:
             Write like a terse maintainer: plain sentences, no praise, no filler, no headings, no emoji, no em dashes.
           claude_args: |
             --model claude-opus-5-5
-            --max-turns 80
+            --max-turns 200
             --allowedTools "Read,Grep,Glob"
             --disallowedTools "Bash,Edit,Write,MultiEdit,NotebookEdit,WebFetch,WebSearch,Task"
             --json-schema '{"type":"object","additionalProperties":false,"required":["verdict","summary","footprint","findings","checked"],"properties":{"verdict":{"type":"string","enum":["ready","needs-changes","reject"]},"summary":{"type":"string"},"footprint":{"type":"string"},"findings":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["severity","file","line","detail"],"properties":{"severity":{"type":"string","enum":["blocker","issue","note"]},"file":{"type":"string"},"line":{"type":"integer"},"detail":{"type":"string"}}}},"checked":{"type":"string"}}}'
