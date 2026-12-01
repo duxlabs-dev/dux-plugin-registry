@@ -13201,7 +13201,7 @@ WhatsApp provider for the Chat Manager plugin, linking as a companion device. Re
 
 Voice dictation: records your voice, transcribes it locally with whisper.cpp or faster-whisper (or a cloud AI model), and types the result at the cursor
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: whisperer
 - name: Whisperer
