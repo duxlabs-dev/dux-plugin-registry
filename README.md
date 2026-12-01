@@ -8256,7 +8256,7 @@ GPG/SSH passphrase entry with native DMS modal.
 
 Manage your Tailscale network: connect/disconnect, switch accounts, copy device IPs, pick exit nodes, manage routes, control DNS, and send/receive files with Taildrop
 
-<strong>requires DMS version</strong>: <em>>=1.4.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankscale
 - name: Dankscale
