@@ -8,7 +8,8 @@
   "category": "monitoring",
   "repo": "https://github.com/ayaOwO/ZmkBattery",
   "author": "ayak",
-  "description": "Shows central and peripheral battery levels for a ZMK split keyboard",
+  "description": "Shows central and peripheral battery levels for a ZMK split keyboard and and some USB devices",
+  "requires_dms": ">=2.0.0",
   "dependencies": [
     "bash",
     "busctl",
