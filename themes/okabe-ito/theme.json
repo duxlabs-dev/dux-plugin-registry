@@ -26,7 +26,6 @@
     "error": "#e86a0c",
     "warning": "#f0e442",
     "info": "#56b4e9",
-    "success": "#009e73",
     "matugen_type": "scheme-tonal-spot"
   },
   "light": {
@@ -51,7 +50,6 @@
     "error": "#b84c00",
     "warning": "#946200",
     "info": "#0067a3",
-    "success": "#007a59",
     "matugen_type": "scheme-tonal-spot"
   }
 }
