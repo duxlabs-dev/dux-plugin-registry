@@ -13518,12 +13518,12 @@
     "url": "https://github.com/Dukko/dms-skykeep-reminders"
   },
   "smartTimer": {
-    "date": "2026-12-01T11:03:37+01:00",
+    "date": "2026-12-01T15:23:01+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-ffdPUJRNMNHMY87owHmLyWyROF1d0FY2IywyljpjudI=",
+    "hash": "sha256-BZi4aaFKccpiippElsSm3F43POf2vn5qQmipfGHxyqs=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13550,12 +13550,12 @@
       "repo": "https://github.com/lung595/Sands",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://github.com/lung595/Sands/raw/main/docs/images/registry.png",
-      "version": "3.0.0"
+      "version": "3.0.1"
     },
-    "path": "/nix/store/pv9fxwmajfxxq17rm1rdbrbny037zprq-Sands",
-    "rev": "41cdb4bbc62e65aa56570a07f53aa294919d35af",
+    "path": "/nix/store/gqa5x71zr28f7xdm6d7x01lw3d7xxd02-Sands",
+    "rev": "5c4f85904e318e0284c02e98154914a17cd81124",
     "rootDir": "",
-    "sha256": "1lmrccx9ccic4cv5dl2xblw92v69idww1s6fcg6d2c2dji84zxvx",
+    "sha256": "1ayay5hprab889m7xgpnwwy3fpnwlv29ci4si9iclwaal5lvi605",
     "url": "https://github.com/lung595/Sands"
   },
   "splayerDesktopLyrics": {
