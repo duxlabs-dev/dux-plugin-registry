@@ -3559,6 +3559,36 @@ Shows RTSP camera streams via vlc/ffplay/mpv from the DankBar
 
 
 
+#### [ZMK Dongle Stats](https://github.com/ericklv/zmk-dongle-battery-dux-shell)
+
+Battery level of each half of a ZMK split keyboard that connects through a USB dongle. Reads the dongle's serial port over ZMK Studio RPC instead of BlueZ, and shows each half's outline in the popout. Needs the battery history module in the firmware.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: zmkDongleStats
+- name: ZMK Dongle Stats
+- author: eleve
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: python3
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/ericklv/zmk-dongle-battery-dux-shell/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [ZmkBattery](https://github.com/ayaOwO/ZmkBattery)
 
 Shows central and peripheral battery levels for a ZMK split keyboard
