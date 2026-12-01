@@ -2439,6 +2439,36 @@ Real-time UPS status widget via NUT (upsc).
 
 
 
+#### [DeepSeek](https://github.com/opigod/dux-deepseek)
+
+Peak/off-peak countdown for DeepSeek and Ollama Cloud with pricing-page drift checks, official API balance, and platform token usage/cost via a pasted browser session token on undocumented endpoints
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: deepseek
+- name: DeepSeek
+- author: opigod
+- compositors: any
+- capabilities: dankbar-widget, daemon
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/opigod/dux-deepseek/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [DeepSeek Balance](https://github.com/juliuswms/dms-deepseekbalance)
 
 Display your DeepSeek API account balance in the taskbar
