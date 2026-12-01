@@ -8684,7 +8684,7 @@ Search and retrieve KeePassXC credentials via Browser Integration and DMS clipbo
 
 #### [Dux Mail Unread](https://github.com/arqueon/dux-mail)
 
-Bar unread badge, per-account filter, and Inbox/Starred/Drafts triage popout for Dux Mail. Companion to the separate Dux Mail desktop app; requires its dmail daemon.
+Bar unread badge, per-account filter dots, and Inbox/Starred/Drafts triage popout — companion widget that requires the full Dux Mail desktop app (multi-account Gmail, Microsoft Graph & IMAP/SMTP client with Go daemon, Quickshell UI, rich composer, and native MCP server).
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
