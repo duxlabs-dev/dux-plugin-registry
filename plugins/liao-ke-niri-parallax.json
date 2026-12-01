@@ -1,0 +1,15 @@
+{
+    "id": "niriParallax",
+    "name": "Niri Parallax",
+    "capabilities": ["wallpaper"],
+    "category": "appearance",
+    "repo": "https://github.com/Liao-Ke/dms-niri-parallax",
+    "path": "NiriParallax",
+    "author": "Liao-Ke",
+    "description": "Image and video wallpaper parallax driven by active niri columns, with optional overview effects; scroll-only and per-workspace framing need a patched niri. Enable DMS Use external manager to activate; Fill mode only; Chinese-only UI.",
+    "dependencies": [],
+    "compositors": ["niri"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/Liao-Ke/dms-niri-parallax/main/assets/preview.png",
+    "requires_dms": ">=2.1.0"
+}
