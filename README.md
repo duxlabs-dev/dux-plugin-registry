@@ -6512,6 +6512,36 @@ Browse application launchers from user and system directories in a draggable flo
 
 
 
+#### [Audio Deck](https://github.com/something1529-jpg/dms-audio-deck)
+
+Pavucontrol-style per-app and per-device mixer with Control Center integration, input/capture controls, and an optional live Cava spectrum.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: audioDeck
+- name: Audio Deck
+- author: ghost
+- compositors: any
+- capabilities: dankbar-widget, control-center
+- dependencies: pipewire, pipewire-utils, cava
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/something1529-jpg/dms-audio-deck/main/screenshots/audio-deck.png)
+
+</details>
+
+
+
+
+
 #### [Audio Slots IPC](https://github.com/lpv11/dms-audio-slots)
 
 Daemon plugin for cycling saved output/input device slots and toggling focused-app mute via DMS IPC.
