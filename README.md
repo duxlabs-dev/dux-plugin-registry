@@ -13896,6 +13896,20 @@ Accessible themes conforming to the highest color-contrast standard (WCAG AAA)
 
 
 
+### Okabe-Ito
+
+Colorblind-safe theme built on the Okabe-Ito palette
+
+- **Author:** Loc Huynh
+- **ID:** `okabeIto` **Version:** `1.0.0`
+
+![WCAG AA](https://img.shields.io/badge/WCAG_contrast-AA-green)
+
+
+![Okabe-Ito](themes/okabe-ito/preview.svg)
+
+
+
 ### Oxeo
 
 Oxeo theme DMS port. https://github.com/specialfish9/oxeo-nvim
