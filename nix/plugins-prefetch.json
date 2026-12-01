@@ -1550,7 +1550,7 @@
       "dependencies": [
         "python3"
       ],
-      "description": "Translucent glass for Firefox-family browsers on niri (LibreWolf, Firefox, Zen, Floorp, Waterfox): the wallpaper shows blurred through the browser bars and page backgrounds, text, pictures and video stay sharp. Opacity, blur and colours follow DMS, light or dark. Needs DMS background blur on. Writes userChrome.css, userContent.css and user.js in each browser profile and adds an include line to the niri config.kdl. Optional Live control (off by default) installs a companion add-on and a native messaging host, and turns off add-on signature checks in those profiles. On Firefox release builds the page glass stays partial until the add-on is signed.",
+      "description": "Translucent glass for Firefox-family browsers on niri (LibreWolf, Firefox, Zen, Floorp, Waterfox): the wallpaper shows blurred through the browser bars and page backgrounds, text, pictures and video stay sharp. Opacity, blur and colours follow DMS, light or dark. Needs DMS background blur on. Writes userChrome.css, userContent.css and user.js in each browser profile and adds an include line to the niri config.kdl. Optional Live control (off by default) installs a companion add-on, signed by Mozilla, and a native messaging host, so the launcher's glass commands apply without a browser restart. If the signed add-on cannot be used (it no longer matches the plugin's extension/ files), an unsigned one is installed instead and add-on signature checks are turned off in the profiles that get it.",
       "distro": [
         "any"
       ],
@@ -7638,6 +7638,47 @@
     "sha256": "0j7yl61q01v97ap0rh0xqpk52kkd189p0hzv1hhi31y88xrv8qvp",
     "url": "https://github.com/JDKamalakar/DMS-GitHub_HeatMap"
   },
+  "githubHub": {
+    "date": "2026-11-20T11:58:07+08:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-E7hjUFlJX/XCH3dWs6JVNzicG5h8FsatdOKgv/g//IU=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "luckjokerwang",
+      "capabilities": [
+        "dankbar-widget"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "bash",
+        "curl",
+        "jq",
+        "gh",
+        "xdg-utils"
+      ],
+      "description": "Comprehensive personal GitHub center: classic 7-day bar pill, square 8-week heatmap with hover tooltips, user profile & real-time PR/Issue tracker. When unauthenticated, contribution data falls back to the third-party github-contributions-api.jogruber.de public API.",
+      "distro": [
+        "any"
+      ],
+      "id": "githubHub",
+      "name": "GitHub Hub",
+      "repo": "https://github.com/luckjokerwang/dms-githubhub",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/luckjokerwang/dms-githubhub/main/assets/screenshot.png",
+      "version": "1.1.5"
+    },
+    "path": "/nix/store/6298xh7xvpw9hyrcaq0rrzsafk97fcgn-dms-githubhub",
+    "rev": "06eb31211132661ad2f94b69ed48ba0f4da95b6d",
+    "rootDir": "",
+    "sha256": "11gw7zwbz872fjnwc5kwk0drqf1panib6mkp3z1gaps9b5867f0k",
+    "url": "https://github.com/luckjokerwang/dms-githubhub"
+  },
   "githubInbox": {
     "date": "2026-10-27T18:37:32+01:00",
     "deepClone": false,
@@ -7848,6 +7889,48 @@
     "rootDir": "",
     "sha256": "1zkv0i85rffx678hmbzar08xylkk1k28yf8f6h08zpf6b0b6mcdf",
     "url": "https://github.com/ChaoXu1997/glance"
+  },
+  "goodweSolar2": {
+    "date": "2026-11-09T18:15:05+11:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-zEkXuDPODQ0vmfLmmruk/eoiIWWfOJqq9lc8FwsD16M=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Dominik",
+      "capabilities": [
+        "dankbar-widget",
+        "control-center",
+        "dash-card",
+        "dash-tab"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "python3",
+        "python-goodwe"
+      ],
+      "description": "Real-time local GoodWe inverter telemetry, battery status, and power curves. Requires the user to install python-goodwe and run the included poller.py collector daemon as a user service.",
+      "distro": [
+        "any"
+      ],
+      "id": "goodweSolar2",
+      "name": "GoodWe Solar & Battery",
+      "path": "plugins/goodweSolar2",
+      "repo": "https://github.com/beobcode/goodwe-solar-dms",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/beobcode/goodwe-solar-dms/main/screenshot.png",
+      "version": "1.2.0"
+    },
+    "path": "/nix/store/mfyp6kh4yxwij614qxglchiz45pb8kgj-goodwe-solar-dms",
+    "rev": "1231bf80996a7631001dbf397b9f808c8bb39c78",
+    "rootDir": "",
+    "sha256": "18yp0c5ifg2pysm9lf4zclhj5spxljxrmrpjk4phs3ff6fw1fjfc",
+    "url": "https://github.com/beobcode/goodwe-solar-dms"
   },
   "gpuMonitor": {
     "date": "2026-10-10T15:30:31+03:00",
@@ -9204,6 +9287,45 @@
     "rootDir": "",
     "sha256": "11wf8nqdcfsr7kcs0a19v6hilk85d80vcybdlbc5icwqzlqk5vww",
     "url": "https://gitlab.com/noahpolimon/dms-plugin-livelyrics"
+  },
+  "liveWallpaperControl": {
+    "date": "2026-11-28T21:05:57+08:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-NGI0iJ/+Wt+1XFcqYqW8o3/xcCXpV/8sz9OnhLSsElI=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "qjs3",
+      "capabilities": [
+        "control-center",
+        "wallpaper"
+      ],
+      "category": "appearance",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "linux-wallpaperengine-gui",
+        "linux-wallpaperengine"
+      ],
+      "description": "Control Center tile for linux-wallpaperengine-gui: toggle live wallpapers, switch between them, and pick one from a cached, searchable library.",
+      "distro": [
+        "any"
+      ],
+      "id": "liveWallpaperControl",
+      "name": "Live Wallpaper Control",
+      "repo": "https://github.com/Qjs3/liveWallpaperControl",
+      "requires_dms": ">=2.1.0",
+      "screenshot": "https://raw.githubusercontent.com/Qjs3/liveWallpaperControl/main/screenshot.png",
+      "version": "1.1.1"
+    },
+    "path": "/nix/store/z5azynx78v71yv3h7b4hj9vs33r22kss-liveWallpaperControl",
+    "rev": "13f798d096867babfc6501cfa763165633fe4176",
+    "rootDir": "",
+    "sha256": "0lhjmjs899ykrwngymz94mqg2zx3pjjn4ajpbjsxynpyky438qil",
+    "url": "https://github.com/Qjs3/liveWallpaperControl"
   },
   "localServices": {
     "date": "2026-09-06T03:42:05+03:00",
@@ -13518,6 +13640,43 @@
     "sha256": "1fd01jialaggwvs9nhm03v2f2gkjdhsmxrfckw6qh50c99grns34",
     "url": "https://github.com/Dukko/dms-skykeep-reminders"
   },
+  "sleepTime": {
+    "date": "2026-11-29T18:09:21+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MZ3LXv6rI6XGk9aMqlNRrtekAnK0LfVDxaUG4QfOXBQ=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "jw2122-kiwi",
+      "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "ipc"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Scheduled wind-down mode with a fullscreen sleep overlay; extend awake time once a day via a hold-to-confirm duration picker.",
+      "distro": [
+        "any"
+      ],
+      "id": "sleepTime",
+      "name": "Sleep Time",
+      "repo": "https://github.com/jw2122-kiwi/SleepTime",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/jw2122-kiwi/SleepTime/main/screenshots/overlay.png",
+      "version": "1.5.1"
+    },
+    "path": "/nix/store/cnp5icg9psapc3l2nvxg0m7r40k35k67-SleepTime",
+    "rev": "9ef6a630bd931410cdbaeb1c88ba063726c93642",
+    "rootDir": "",
+    "sha256": "052wrq3y21m5qm1zabdlf81a9mxfa59sm36njg3aa8xbzrgcp79i",
+    "url": "https://github.com/jw2122-kiwi/SleepTime"
+  },
   "smartTimer": {
     "date": "2026-12-01T16:11:25+01:00",
     "deepClone": false,
@@ -16067,6 +16226,7 @@
       "name": "Whisperer",
       "path": "",
       "repo": "https://github.com/dwright134/dms-whisperer",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/dwright134/dms-whisperer/main/docs/popout.png",
       "version": "0.6.1"
     },
@@ -16400,5 +16560,42 @@
     "rootDir": "",
     "sha256": "144ahi2d4hyf9salrjgrfjvhbw9mkyda4x47f6ci8kmwvidp0fag",
     "url": "https://github.com/ayaOwO/ZmkBattery"
+  },
+  "zmkDongleStats": {
+    "date": "2026-11-10T23:22:02-05:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-ccPtjkkhRKNXzBe4Bv4D+qUA8fkwbjZuIFhDpq8dg5M=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "eleve",
+      "capabilities": [
+        "dankbar-widget"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "python3"
+      ],
+      "description": "Battery level of each half of a ZMK split keyboard that connects through a USB dongle. Reads the dongle's serial port over ZMK Studio RPC instead of BlueZ, and shows each half's outline in the popout. Needs the battery history module in the firmware.",
+      "distro": [
+        "any"
+      ],
+      "id": "zmkDongleStats",
+      "name": "ZMK Dongle Stats",
+      "repo": "https://github.com/ericklv/zmk-dongle-battery-dux-shell",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/ericklv/zmk-dongle-battery-dux-shell/main/assets/screenshot.png",
+      "version": "0.1.0"
+    },
+    "path": "/nix/store/b807rznwm4rczw51kqbijv8l0pfkp62h-zmk-dongle-battery-dux-shell",
+    "rev": "640fe97fd44ce6b9d8cee0bb4c68a645273eb948",
+    "rootDir": "",
+    "sha256": "14w33npschsq41p3cvihz7qh19gs0gz0df0pribs6i11967fvhvi",
+    "url": "https://github.com/ericklv/zmk-dongle-battery-dux-shell"
   }
 }
