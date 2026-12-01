@@ -12102,6 +12102,36 @@ Your iCloud Reminders in the bar, read from Skykeep's local library: overdue and
 
 
 
+#### [Sleep Time](https://github.com/jw2122-kiwi/SleepTime)
+
+Scheduled wind-down mode with a fullscreen sleep overlay; extend awake time once a day via a hold-to-confirm duration picker.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: sleepTime
+- name: Sleep Time
+- author: jw2122-kiwi
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/jw2122-kiwi/SleepTime/main/screenshots/overlay.png)
+
+</details>
+
+
+
+
+
 #### [Spotify](https://github.com/alcxyz/DankSpotify)
 
 Control Spotify playback and search tracks via ncspot
