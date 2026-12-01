@@ -179,7 +179,7 @@ Audio visualizer along a screen edge with eight styles, a glow that makes the br
 
 #### [Browser Glass](https://github.com/lung595/browserGlass)
 
-Translucent glass for Firefox-family browsers on niri (LibreWolf, Firefox, Zen, Floorp, Waterfox): the wallpaper shows blurred through the browser bars and page backgrounds, text, pictures and video stay sharp. Opacity, blur and colours follow DMS, light or dark. Needs DMS background blur on. Writes userChrome.css, userContent.css and user.js in each browser profile and adds an include line to the niri config.kdl. Optional Live control (off by default) installs a companion add-on and a native messaging host, and turns off add-on signature checks in those profiles. On Firefox release builds the page glass stays partial until the add-on is signed.
+Translucent glass for Firefox-family browsers on niri (LibreWolf, Firefox, Zen, Floorp, Waterfox): the wallpaper shows blurred through the browser bars and page backgrounds, text, pictures and video stay sharp. Opacity, blur and colours follow DMS, light or dark. Needs DMS background blur on. Writes userChrome.css, userContent.css and user.js in each browser profile and adds an include line to the niri config.kdl. Optional Live control (off by default) installs a companion add-on, signed by Mozilla, and a native messaging host, so the launcher's glass commands apply without a browser restart. If the signed add-on cannot be used (it no longer matches the plugin's extension/ files), an unsigned one is installed instead and add-on signature checks are turned off in the profiles that get it.
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
@@ -440,6 +440,36 @@ Animated wallpaper support using linux-wallpaperengine with Steam Workshop scene
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/sgtaziz/dms-wallpaperengine/refs/heads/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Live Wallpaper Control](https://github.com/Qjs3/liveWallpaperControl)
+
+Control Center tile for linux-wallpaperengine-gui: toggle live wallpapers, switch between them, and pick one from a cached, searchable library.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: liveWallpaperControl
+- name: Live Wallpaper Control
+- author: qjs3
+- compositors: any
+- capabilities: control-center, wallpaper
+- dependencies: linux-wallpaperengine-gui, linux-wallpaperengine
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Qjs3/liveWallpaperControl/main/screenshot.png)
 
 </details>
 
@@ -9120,6 +9150,36 @@ Display GitHub contribution heatmap with color-coded activity levels
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/JDKamalakar/DMS-GitHub_HeatMap/refs/heads/main/assets/POP_Up-UI.png)
+
+</details>
+
+
+
+
+
+#### [GitHub Hub](https://github.com/luckjokerwang/dms-githubhub)
+
+Comprehensive personal GitHub center: classic 7-day bar pill, square 8-week heatmap with hover tooltips, user profile & real-time PR/Issue tracker. When unauthenticated, contribution data falls back to the third-party github-contributions-api.jogruber.de public API.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: githubHub
+- name: GitHub Hub
+- author: luckjokerwang
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: bash, curl, jq, gh, xdg-utils
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/luckjokerwang/dms-githubhub/main/assets/screenshot.png)
 
 </details>
 
