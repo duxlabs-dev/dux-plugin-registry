@@ -1,7 +1,7 @@
 {
     "id": "dankmailUnread",
     "name": "Dux Mail Unread",
-    "version": "0.5.1",
+    "version": "0.7.1",
     "capabilities": [
         "dankbar-widget"
     ],
@@ -9,7 +9,7 @@
     "repo": "https://github.com/arqueon/dux-mail",
     "path": "dms-plugin",
     "author": "arqueon",
-    "description": "Bar unread badge, per-account filter, and Inbox/Starred/Drafts triage popout for Dux Mail. Companion to the separate Dux Mail desktop app; requires its dmail daemon.",
+    "description": "Bar unread badge, per-account filter dots, and Inbox/Starred/Drafts triage popout — companion widget that requires the full Dux Mail desktop app (multi-account Gmail, Microsoft Graph & IMAP/SMTP client with Go daemon, Quickshell UI, rich composer, and native MCP server).",
     "requires_dms": ">=2.0.0",
     "dependencies": [
         "dmail"
