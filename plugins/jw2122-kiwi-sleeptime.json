@@ -1,0 +1,22 @@
+{
+    "id": "sleepTime",
+    "name": "Sleep Time",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/jw2122-kiwi/SleepTime",
+    "author": "jw2122-kiwi",
+    "description": "Scheduled wind-down mode with a fullscreen sleep overlay; extend awake time once a day via a hold-to-confirm duration picker.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/jw2122-kiwi/SleepTime/main/screenshots/overlay.png",
+    "requires_dms": ">=2.0.0"
+}
