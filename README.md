@@ -2674,6 +2674,41 @@ Galaxy Buds battery, controls, desktop widgets, and event popups for Dux Shell. 
 
 
 
+#### [GoodWe Solar & Battery](https://github.com/beobcode/goodwe-solar-dms)
+
+Real-time local GoodWe inverter telemetry, battery status, and power curves. Requires the user to install python-goodwe and run the included poller.py collector daemon as a user service.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: goodweSolar2
+- name: GoodWe Solar & Battery
+- author: Dominik
+- compositors: any
+- capabilities: dankbar-widget, control-center, dash-card, dash-tab
+- dependencies: python3, python-goodwe
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [plugins/goodweSolar2](https://github.com/beobcode/goodwe-solar-dms/tree/main/plugins/goodweSolar2) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/beobcode/goodwe-solar-dms/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [HamQSL Propagation](https://github.com/devnullvoid/dms-hamqsl-propagation)
 
 Display HamQSL solar-terrestrial and ham radio propagation data in DankBar with compact bar modes and a detailed popout
