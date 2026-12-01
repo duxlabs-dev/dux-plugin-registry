@@ -3,7 +3,7 @@
   "name": "Okabe-Ito",
   "version": "1.0.0",
   "author": "Loc Huynh",
-  "description": "Colorblind-safe theme built on the Okabe-Ito palette with high-contrast dark and light modes",
+  "description": "Colorblind-safe theme built on the Okabe-Ito palette",
   "dark": {
     "primary": "#56b4e9",
     "primaryText": "#0b161e",
