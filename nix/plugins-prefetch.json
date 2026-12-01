@@ -862,6 +862,46 @@
     "sha256": "1q6b6nxqnnza5scsgz1z7pm7gb7fajrs7skvvmgp6sb0blnyij9f",
     "url": "https://github.com/mkoester/dms-attention-badges"
   },
+  "audioDeck": {
+    "date": "2026-11-07T11:45:22+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-CAkL1hq8wQNPrCV9GWooxd/B7PCMmUlhe2bR7a18XVI=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "ghost",
+      "capabilities": [
+        "dankbar-widget",
+        "control-center"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "pipewire",
+        "pipewire-utils",
+        "cava"
+      ],
+      "description": "Pavucontrol-style per-app and per-device mixer with Control Center integration, input/capture controls, and an optional live Cava spectrum.",
+      "distro": [
+        "any"
+      ],
+      "id": "audioDeck",
+      "name": "Audio Deck",
+      "repo": "https://github.com/something1529-jpg/dms-audio-deck",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/something1529-jpg/dms-audio-deck/main/screenshots/audio-deck.png",
+      "version": "1.0.3"
+    },
+    "path": "/nix/store/b9c62pr4aqdlb89qdmmk0vjzi6203yc1-dms-audio-deck",
+    "rev": "ba4312bb747a98ea6deabe84877bb5c864124f39",
+    "rootDir": "",
+    "sha256": "0ljxgjnyvlb6gdhlk6ccy3nc3py551m1jz95mi7h7hdw3bb0n288",
+    "url": "https://github.com/something1529-jpg/dms-audio-deck"
+  },
   "audioFx": {
     "date": "2026-10-27T09:58:35+01:00",
     "deepClone": false,
@@ -5059,6 +5099,42 @@
     "rootDir": "",
     "sha256": "0wzjf8hjwk4xzlhgb7kwvhz2zjfjclyq2ikaxajhabwfh958d7yw",
     "url": "https://github.com/smithyyang/dms-brightness-plugin"
+  },
+  "deepseek": {
+    "date": "2026-11-19T19:16:06+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-9nvWL4FUIdL0Tfb+jR/scLHnAHOcFWbKfWhI5CW/3Ls=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "opigod",
+      "capabilities": [
+        "dankbar-widget",
+        "daemon"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Peak/off-peak countdown for DeepSeek and Ollama Cloud with pricing-page drift checks, official API balance, and platform token usage/cost via a pasted browser session token on undocumented endpoints",
+      "distro": [
+        "any"
+      ],
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "repo": "https://github.com/opigod/dux-deepseek",
+      "requires_dms": ">=2.1.0",
+      "screenshot": "https://raw.githubusercontent.com/opigod/dux-deepseek/main/assets/screenshot.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/g0b09d6izv835fwkyraq8lsvg243nx11-dux-deepseek",
+    "rev": "e91075d173e4c7e09b6ef9a8086c4c03680fef93",
+    "rootDir": "",
+    "sha256": "1fywpwjy8j38gp56c5cwfc0fgcbhxhgqvzpn9psd48alh4pxcyzn",
+    "url": "https://github.com/opigod/dux-deepseek"
   },
   "deepseekBalance": {
     "date": "2026-05-27T01:09:08+02:00",
@@ -10839,6 +10915,42 @@
     "sha256": "06l5bkc6y9g0mmvh4cyhvlpxhcb1l9c1xnrfna9y3isjvk01qvqs",
     "url": "https://github.com/jdkamalakar/DMS-Niri_Display_Settings"
   },
+  "niriParallax": {
+    "date": "2026-12-01T20:46:24+08:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-Tm0l+Uslej0hci4OkGF4Rt5fKeajIbUg2unp+8qErLo=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Liao-Ke",
+      "capabilities": [
+        "wallpaper"
+      ],
+      "category": "appearance",
+      "compositors": [
+        "niri"
+      ],
+      "dependencies": [],
+      "description": "Image and video wallpaper parallax driven by active niri columns, with optional overview effects; scroll-only and per-workspace framing need a patched niri. Enable DMS Use external manager to activate; Fill mode only; Chinese-only UI.",
+      "distro": [
+        "any"
+      ],
+      "id": "niriParallax",
+      "name": "Niri Parallax",
+      "path": "NiriParallax",
+      "repo": "https://github.com/Liao-Ke/dms-niri-parallax",
+      "requires_dms": ">=2.1.0",
+      "screenshot": "https://raw.githubusercontent.com/Liao-Ke/dms-niri-parallax/main/assets/preview.png",
+      "version": "0.6.0"
+    },
+    "path": "/nix/store/g6fc94lhdyazxg0ds44vz5aamdi1fp0s-dms-niri-parallax",
+    "rev": "063630d79cd7877b315abca4a6ccb6b8d01e0b6e",
+    "rootDir": "",
+    "sha256": "1fmchk5gpsg9v8hba8d3wqlmzpj6g1hr03iff8hksyi59gwjavaf",
+    "url": "https://github.com/Liao-Ke/dms-niri-parallax"
+  },
   "niriScreenshot": {
     "date": "2026-02-19T22:00:20-05:00",
     "deepClone": false,
@@ -12385,6 +12497,41 @@
     "rootDir": "",
     "sha256": "1crbqphccdrlq62lk6qjx36qcrdfvpsim2x1zmad1y919c0pxa58",
     "url": "https://github.com/lildengzi/pureLyrics"
+  },
+  "pureLyricsPlus": {
+    "date": "2026-11-30T22:45:58+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-p+LLPXubxw/+h9JvckNl5xATQxsOsm8OdatSMJ5g4Us=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "lung595",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "media",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Synced lyrics as a desktop widget, built on a copy of DMS's lyrics view and on DMS's LyricsService: word-by-word fill in the theme colour, one colour and side per singer with a singer name chip, player buttons with a switch-source button when several players are open. Optional, off by default: follow the newest player, which also sets DMS's active player.",
+      "distro": [
+        "any"
+      ],
+      "id": "pureLyricsPlus",
+      "name": "Pure Lyrics+",
+      "repo": "https://github.com/lung595/pureLyrics",
+      "requires_dms": ">=2.1.2",
+      "screenshot": "https://raw.githubusercontent.com/lung595/pureLyrics/main/docs/media/hero-v2.png",
+      "version": "2.16.1"
+    },
+    "path": "/nix/store/af8dhrp5qlks6s6gik6d0yr1v972p8lq-pureLyrics",
+    "rev": "b7ea52a785c95ebe7d5233976791628e73f0416c",
+    "rootDir": "",
+    "sha256": "0jz1c2g30lmbfl76zchf3d1i6477cm1p4vyjhzz0ziwvgcywpqm7",
+    "url": "https://github.com/lung595/pureLyrics"
   },
   "quickCapture": {
     "date": "2026-11-29T00:11:08Z",
