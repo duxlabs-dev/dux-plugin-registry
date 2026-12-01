@@ -1646,6 +1646,36 @@ A minimal floating desktop widget that displays real-time synced lyrics from mul
 
 
 
+#### [Pure Lyrics+](https://github.com/lung595/pureLyrics)
+
+Synced lyrics as a desktop widget, built on a copy of DMS's lyrics view and on DMS's LyricsService: word-by-word fill in the theme colour, one colour and side per singer with a singer name chip, player buttons with a switch-source button when several players are open. Optional, off by default: follow the newest player, which also sets DMS's active player.
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: pureLyricsPlus
+- name: Pure Lyrics+
+- author: lung595
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lung595/pureLyrics/main/docs/media/hero-v2.png)
+
+</details>
+
+
+
+
+
 #### [Roon](https://github.com/NoaHimesaka1873/dms-plugin-roon)
 
 Roon zone control from the bar: now playing, seek, volume, queue, library browser and zones, launcher search, desktop now-playing card, dashboard tab and card, Roon lyrics, and an MPRIS bridge for media keys
