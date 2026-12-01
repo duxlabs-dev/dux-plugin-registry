@@ -1195,12 +1195,12 @@
     "url": "https://github.com/psyreactor/dms-awcc"
   },
   "backlightIdleActions": {
-    "date": "2026-09-30T23:38:14-07:00",
+    "date": "2026-12-01T23:58:52+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-bv6MjeIXzfNCz0w2ljEZzmpxLd614RsnE1IWWxKw2jQ=",
+    "hash": "sha256-i0U8AJmLnMjbKwmoOdwMNFFdb1lNe8UgYoxlkthD0fo=",
     "leaveDotGit": false,
     "meta": {
       "author": "nfrastack",
@@ -1221,12 +1221,12 @@
       "name": "Backlight Idle Actions",
       "repo": "https://github.com/nfrastack/dms-backlightIdleActions",
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-backlightIdleActions/refs/heads/main/img/settings.jpg",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
-    "path": "/nix/store/kzxqcvw7q4hqvfd9vr302ss2ci629lp4-dms-backlightIdleActions",
-    "rev": "f5ef5921cb52dacff7920a07919a66e3c12dd6d3",
+    "path": "/nix/store/ss64yrzj0520790bnr60aplyy0n4ja3i-dms-backlightIdleActions",
+    "rev": "fb49bffdbc9fe2fdac3b19f0ea976c1f9a3f0cac",
     "rootDir": "",
-    "sha256": "0d6sn095n5jj2ckipqdmvqnp2snf34qrcdjcrx1g7k8pwa6qrzkf",
+    "sha256": "1yni8gc94rccc8hcaysdb5pmsl9l1kf3ka095gdwi74bk403qicb",
     "url": "https://github.com/nfrastack/dms-backlightIdleActions"
   },
   "balooSearch": {
@@ -3005,12 +3005,12 @@
     "url": "https://github.com/alcxyz/DankAIUsage"
   },
   "dankActions": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3034,10 +3034,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-actions.png",
       "version": "1.0.5"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankAlbumWidget": {
@@ -3402,12 +3402,12 @@
     "url": "https://github.com/NordicsSys/dankCleaner"
   },
   "dankClight": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3435,10 +3435,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankClight/screenshot.png",
       "version": "1.0.1"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankConsoleSteam": {
@@ -3479,12 +3479,12 @@
     "url": "https://github.com/JessVolet/DankConsoleModeWithSteam"
   },
   "dankDesktopWeather": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3509,10 +3509,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-desktop-weather.png",
       "version": "1.0.1"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankDiskUsage": {
@@ -3588,12 +3588,12 @@
     "url": "https://github.com/schneik80/dms-geary-mail"
   },
   "dankGifSearch": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3622,10 +3622,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankGifSearch/screenshot.png",
       "version": "1.0.5"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankGithub": {
@@ -3702,12 +3702,12 @@
     "url": "https://github.com/huangkaile22-prog/dankhermes"
   },
   "dankHooks": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3731,19 +3731,19 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-hooks.png",
       "version": "1.0.9"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankHyprlandWindows": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3768,19 +3768,19 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankHyprlandWindows/screenshot.png",
       "version": "1.0.0"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankKDEConnect": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3810,19 +3810,19 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankKDEConnect/screenshot.png",
       "version": "3.1.0"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankLauncherKeys": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3847,10 +3847,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankLauncherKeys/screenshot.png",
       "version": "1.0.4"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankMenu": {
@@ -4000,12 +4000,12 @@
     "url": "https://github.com/Xn4m3d/dms-rss-widget"
   },
   "dankNotepadModule": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4032,10 +4032,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankNotepadModule/screenshot.png",
       "version": "1.0.0"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankObsidian": {
@@ -4113,12 +4113,12 @@
     "url": "https://github.com/pacman99/DankPinentry"
   },
   "dankPomodoroTimer": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4142,10 +4142,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-pomodoro.png",
       "version": "1.1.6"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankQuickSearch": {
@@ -4416,12 +4416,12 @@
     "url": "https://github.com/alcxyz/DankSpotify"
   },
   "dankStickerSearch": {
-    "date": "2026-11-30T16:13:13-05:00",
+    "date": "2026-12-01T10:13:36-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y8vBTGanLtpcCz9TXgMAvzudpTLszns1dobw/cCr7UA=",
+    "hash": "sha256-xdrjkkaByuyUFypgMLKdKs+9y0RdzqI1JTeUnx1lqp4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4449,10 +4449,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankStickerSearch/screenshot.png",
       "version": "1.0.5"
     },
-    "path": "/nix/store/3qzfl0g933kb7f4i75s8dlmr4byh1ax0-dux-plugins",
-    "rev": "b493ea1cc5e1bf0e2929589ae5a0815f7caaf519",
+    "path": "/nix/store/cwhlrpcdv6x7mjfjz0drlbiks2q1frnc-dux-plugins",
+    "rev": "f1a7714d97cca1da09d08ab488499a8d8a23794c",
     "rootDir": "",
-    "sha256": "0h7dmg0gvw46fqsppkpc6ajrsfxz001mwlrz1dfdlbm7cr6c3jv3",
+    "sha256": "17maclfrz51p4lss5kjx8k5vvkraknr30q1a2yafrjl18s9f7nn5",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankStopwatch": {
@@ -4833,41 +4833,42 @@
     "url": "https://github.com/augustocdias/dank-pinentry"
   },
   "dankmailUnread": {
-    "date": "2026-11-30T22:20:12-06:00",
+    "date": "2026-12-01T12:11:01-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-z7wt+CWgHHUvAEncNWrlk5OlPe48yPIagobJHi86IVk=",
+    "hash": "sha256-dZiXeJFIdfXgYEMT+tjSScIrjJ2k7uYnu6sXtQIoRzk=",
     "leaveDotGit": false,
     "meta": {
       "author": "arqueon",
       "capabilities": [
         "dankbar-widget"
       ],
-      "category": "utilities",
+      "category": "productivity",
       "compositors": [
         "any"
       ],
       "dependencies": [
         "dmail"
       ],
-      "description": "Bar unread badge, per-account filter dots, and Inbox/Starred/Drafts triage popout \u2014 companion widget that requires the full Dux Mail desktop app (multi-account Gmail, Microsoft Graph & IMAP/SMTP client with Go daemon, Quickshell UI, rich composer, and native MCP server).",
+      "description": "Brings the Dux Mail desktop client into DankBar with live unread counts, per-account filters, and an Inbox/Starred/Drafts triage popout. Requires the Dux Mail app (multi-account Gmail, Microsoft Graph, and IMAP/SMTP mail client with native MCP server).",
       "distro": [
         "any"
       ],
       "id": "dankmailUnread",
-      "name": "Dux Mail Unread",
+      "name": "Dux Mail",
       "path": "dms-plugin",
       "repo": "https://github.com/arqueon/dux-mail",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png",
-      "version": "0.7.1"
+      "startupCheck": "./StartupCheck.qml",
+      "version": "0.7.2"
     },
-    "path": "/nix/store/fvvd12sl4abx3zivcbhdyz5bjxw70xbk-dux-mail",
-    "rev": "42ad6577716f8504241eb0578d203567ef348c29",
+    "path": "/nix/store/5dw23k4lfqzm5438fim1gz312g2wkkzg-dux-mail",
+    "rev": "0d1a0efd7cdccda60ff06c677f1fd8049dc7eb0e",
     "rootDir": "",
-    "sha256": "0n9178pixjc6h8dg5j1wxqysb4wkwmm3bp2900ppa7504pw2vg6g",
+    "sha256": "0fa7501ba5xbpckydvm4kn62phj9sbcgl4s3c3hgaxa8j5w9g63m",
     "url": "https://github.com/arqueon/dux-mail"
   },
   "dankscale": {
@@ -6460,12 +6461,12 @@
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-DockerDashboard"
   },
   "dockerManager": {
-    "date": "2026-09-25T09:14:53-03:00",
+    "date": "2026-12-01T13:59:50-03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-KEj0d1K0+ZOxbQ9FLzapWZ82i31hbpEHUAOZfJF8IGs=",
+    "hash": "sha256-6S78NAbcrHifUe+UMtHS9+dyR/eE/SCs0R6H0oeaERo=",
     "leaveDotGit": false,
     "meta": {
       "author": "LuckShiba",
@@ -6489,12 +6490,12 @@
       "repo": "https://github.com/LuckShiba/DmsDockerManager",
       "requires_dms": ">=0.3.0",
       "screenshot": "https://raw.githubusercontent.com/LuckShiba/DmsDockerManager/main/assets/screenshot.png",
-      "version": "1.3.3"
+      "version": "1.4.0"
     },
-    "path": "/nix/store/02mmqp9j6c57cr1qkkyqypyqwxhlwki7-DmsDockerManager",
-    "rev": "f6f7d94c84510da098980a2bb733137e90f98fd8",
+    "path": "/nix/store/g54wz704y301zx1d5v5192ak16dysmf8-DmsDockerManager",
+    "rev": "65a705b57639822720893123b5af88142291dde4",
     "rootDir": "",
-    "sha256": "0sr0gj8pr683a03r2vk1gn5kd7srm4v2yi8gdnqr7ydla9vz8j18",
+    "sha256": "06hika3x51qys6n21zc4yx3p5rzpsb8k557ga6gpib6w0qsgqbp9",
     "url": "https://github.com/LuckShiba/DmsDockerManager"
   },
   "dolarBlue": {
@@ -10546,12 +10547,12 @@
     "url": "https://github.com/myNicole98/NexusAI-DMS"
   },
   "nightModeControl": {
-    "date": "2026-09-30T23:41:40-07:00",
+    "date": "2026-12-01T23:58:52+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-lITzlmz+RwRgDTaeHEONR5xbYCt4ZcOi/fT8VcJK7oU=",
+    "hash": "sha256-Z5C6EqS2Ek0MXNHVxvuR+lM1yOoymZOFATzq8u9nmm4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Nfrastack",
@@ -10574,12 +10575,12 @@
       "name": "Night Mode Control",
       "repo": "https://github.com/nfrastack/dms-nightModeControl",
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-nightModeControl/refs/heads/main/img/overview.jpg",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
-    "path": "/nix/store/d27kblpcxyd4ffxk0hiy9s8i93qms881-dms-nightModeControl",
-    "rev": "45f7fd1c459b7c92f83ef9cc6ca83360554736a8",
+    "path": "/nix/store/vhpy0fjf245kn5g3y8i60znpj4djsz5q-dms-nightModeControl",
+    "rev": "526db8df147163943a95889eec00ade40a360562",
     "rootDir": "",
-    "sha256": "11gf9b15bz7lznic6rbq5dh5p727im1ir7in1mh08izydjbg714l",
+    "sha256": "0vlsczpz5siw062r769jxb43alzsj7xwdmfibh64s4mnlh9bm437",
     "url": "https://github.com/nfrastack/dms-nightModeControl"
   },
   "nipeControl": {
@@ -13518,12 +13519,12 @@
     "url": "https://github.com/Dukko/dms-skykeep-reminders"
   },
   "smartTimer": {
-    "date": "2026-12-01T15:23:01+01:00",
+    "date": "2026-12-01T16:11:25+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-BZi4aaFKccpiippElsSm3F43POf2vn5qQmipfGHxyqs=",
+    "hash": "sha256-WO9r4E7733nZ1gXgL6HMhcbOY5Khu7PmhQGK7oERqdk=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13550,12 +13551,12 @@
       "repo": "https://github.com/lung595/Sands",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://github.com/lung595/Sands/raw/main/docs/images/registry.png",
-      "version": "3.0.1"
+      "version": "3.0.2"
     },
-    "path": "/nix/store/gqa5x71zr28f7xdm6d7x01lw3d7xxd02-Sands",
-    "rev": "5c4f85904e318e0284c02e98154914a17cd81124",
+    "path": "/nix/store/yqszxbmp9ya846w7xg5xbb6k78ajinsk-Sands",
+    "rev": "a5fa54bb3a10d9d8b72dfe56e52f84d0bf2e251e",
     "rootDir": "",
-    "sha256": "1ayay5hprab889m7xgpnwwy3fpnwlv29ci4si9iclwaal5lvi605",
+    "sha256": "1nd9260yx2h1hpkb7fx1j9iwxil5rjhjzq05svcpkpzv9vh6pvsq",
     "url": "https://github.com/lung595/Sands"
   },
   "splayerDesktopLyrics": {
@@ -14439,12 +14440,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "tlpControl": {
-    "date": "2026-09-30T23:40:12-07:00",
+    "date": "2026-12-01T23:58:52+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-xEN94kZ2wnWnxWagY48SE+jmcd26DWHrWxKOlQgVKsI=",
+    "hash": "sha256-YaL9QLXwYmIoRxnJ2DMf+HWScQqF0sfBfKEBCxwlKdY=",
     "leaveDotGit": false,
     "meta": {
       "author": "nfrastack",
@@ -14469,12 +14470,12 @@
       "name": "TLP Control",
       "repo": "https://github.com/nfrastack/dms-tlpControl",
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-tlpControl/refs/heads/main/img/overview.jpg",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
-    "path": "/nix/store/wiw6769sc0bbg4kd0rd9b3ld87qq45pa-dms-tlpControl",
-    "rev": "0b59c5b86ae9d864528c02bd670b6f75800714c5",
+    "path": "/nix/store/8ps8i2ks1mwc5krrq4321k76dvqv3hnq-dms-tlpControl",
+    "rev": "2c98a097a5c03be5b781cbb6aa839381da265e6f",
     "rootDir": "",
-    "sha256": "1hia2l49b3hjbgmn23dsvmqyds0k2a7n7836qnkpbhkn8vi7shy4",
+    "sha256": "1mi94lf0n0d1gk0wgll519qr4xgq3wrxij8r8wl64qphnm0gv8k1",
     "url": "https://github.com/nfrastack/dms-tlpControl"
   },
   "tlpPowerProfile": {
@@ -16034,12 +16035,12 @@
     "url": "https://github.com/by-architect/DMS-Plugins"
   },
   "whisperer": {
-    "date": "2026-10-30T16:36:44-05:00",
+    "date": "2026-12-01T11:48:48-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-lvURrB9gs7u4OmgpyiLZMNQJYyCL5RsRl3xsgMt6+jc=",
+    "hash": "sha256-jrsGasUNiqLbr4cST7XsL056OMOEfwRQioJ81hb64w4=",
     "leaveDotGit": false,
     "meta": {
       "author": "dwright134",
@@ -16067,12 +16068,12 @@
       "path": "",
       "repo": "https://github.com/dwright134/dms-whisperer",
       "screenshot": "https://raw.githubusercontent.com/dwright134/dms-whisperer/main/docs/popout.png",
-      "version": "0.5.4"
+      "version": "0.6.1"
     },
-    "path": "/nix/store/1l7lv84w6hpw7m8i2yb1ihgpcbhg70xc-dms-whisperer",
-    "rev": "166860a8b640ac0edce7f7e96faaf344cead43b7",
+    "path": "/nix/store/bfvnmbdsdhgx334ywpxbspkk6lcwbf29-dms-whisperer",
+    "rev": "b9c4b8510a8e563b1278d691ecd4537e62c1bd33",
     "rootDir": "",
-    "sha256": "0dzsgb5q0v3wjw8iprcb41ihkm1hv4iclab87awbpcv03yn13xcn",
+    "sha256": "03p3z8bdcz42i9808zw4qcw7lkigxjsly4l7mzds52hdqmm0dfwf",
     "url": "https://github.com/dwright134/dms-whisperer"
   },
   "widgetGroup": {
@@ -16325,12 +16326,12 @@
     "url": "https://github.com/satoshoe-dev/dms-xray-wallpaper"
   },
   "zerotierManager": {
-    "date": "2026-09-30T23:39:14-07:00",
+    "date": "2026-12-01T23:58:52+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-7EXrASU78C82/dcVFXf7ABL/ZVnUQe5dcHukfvGcn14=",
+    "hash": "sha256-u9MpoCnb2xNpcyUCTfKct8TzQ+Ed0Gq4WYi5OA0tTmI=",
     "leaveDotGit": false,
     "meta": {
       "author": "nfrastack",
@@ -16353,12 +16354,12 @@
       "name": "ZeroTier Manager",
       "repo": "https://github.com/nfrastack/dms-zerotierManager",
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-zerotierManager/refs/heads/main/img/overview.jpg",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
-    "path": "/nix/store/wzsnjcz1p2v734nx6y6hcpn6cg6296ak-dms-zerotierManager",
-    "rev": "75a7065cb5f37f3af868b25c70df48df21d6e116",
+    "path": "/nix/store/82n84y6rdnb47vgjpivzs97i5sjlqx7f-dms-zerotierManager",
+    "rev": "d1aa0c2f34c8b1e3f7fa6abd8e277cb74122aca9",
     "rootDir": "",
-    "sha256": "0plzkkqpx93vf1fywhflb5jzy4h0zdvia5fpzlv2zw1v4l0ynigc",
+    "sha256": "0qjf5l6kifc8b6w6ml0xw51z7i5pkkr4s0i5fdli7nyv56h2klxv",
     "url": "https://github.com/nfrastack/dms-zerotierManager"
   },
   "zmkBattery": {
