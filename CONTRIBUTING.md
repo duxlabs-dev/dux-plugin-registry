@@ -308,7 +308,7 @@ Thank you for contributing a theme to the Dux Shell registry!
 - **selectedContainer**, **onSelectedContainer**: the fill and text behind the selected item of every list. Otherwise `secondaryContainer` when it is set and readable, else a 20% `primary` tint on `surfaceContainerHigh` that keeps `surfaceText` at 4.5:1
 - **accentOnSelectedContainer**, **accentOnPrimaryContainer**: accent glyphs on those containers, otherwise `primary` when it reads at 3:1
 - **accents**: categorical badge hues, see the [theme docs](https://duxlabs.dev/docs/dms/custom-themes#accents)
-- **matugen_type**: optional matugen scheme string (e.g., `scheme-tonal-spot`, `scheme-fidelity`, `scheme-expressive`, `scheme-neutral`, `scheme-monochrome`) used when generating app themes
+- **matugen_type**: optional matugen scheme string used when generating app themes (defaults to `scheme-tonal-spot`; supported values: `scheme-tonal-spot`, `scheme-vibrant`, `scheme-content`, `scheme-expressive`, `scheme-fidelity`, `scheme-fruit-salad`, `scheme-monochrome`, `scheme-neutral`, `scheme-rainbow`, `scheme-smart`)
 
 DMS never adjusts a color you set, even one that fails a contrast check. Derivation only fills gaps. The one exception is `onPrimaryContainer` without `softPrimaryContainer`, as noted above.
 
