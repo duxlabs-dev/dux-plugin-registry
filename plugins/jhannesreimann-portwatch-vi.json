@@ -5,7 +5,7 @@
     "category": "monitoring",
     "repo": "https://github.com/jhannesreimann/dux-portwatch",
     "author": "jhannesreimann",
-    "description": "Track GTA VI PC port progress in DankBar with data from 4lwayz/portwatch-vi on GitHub and the portwatch-vi.xyz Lab API: PortWatch Lab community scores with RT on/off, builds that need testers, ranked and nominated builds, the repo tracker with GPU filters and pros/cons, team builds, news, and PortWatch's pinned message.",
+    "description": "Track GTA VI PC port progress in DankBar with data from 4lwayz/portwatch-vi on GitHub and the portwatch-vi.xyz Lab API: PortWatch Lab community scores with RT on/off, ranked builds, builds that need more reports and the points a report earns, Windows/Linux and GPU labels, nominated builds and builds taken off GitHub, the repo tracker with GPU filters and pros/cons, team builds, news, and PortWatch's pinned message.",
     "dependencies": [],
     "compositors": ["any"],
     "distro": ["any"],
