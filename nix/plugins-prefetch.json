@@ -1235,12 +1235,12 @@
     "url": "https://github.com/psyreactor/dms-awcc"
   },
   "backlightIdleActions": {
-    "date": "2026-12-01T23:58:52+07:00",
+    "date": "2026-12-02T09:42:31+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-i0U8AJmLnMjbKwmoOdwMNFFdb1lNe8UgYoxlkthD0fo=",
+    "hash": "sha256-Z8OLFtsJbBg2M+TzAWyC80aVaigQwTF4Wcz5c1OiS18=",
     "leaveDotGit": false,
     "meta": {
       "author": "nfrastack",
@@ -1261,12 +1261,12 @@
       "name": "Backlight Idle Actions",
       "repo": "https://github.com/nfrastack/dms-backlightIdleActions",
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-backlightIdleActions/refs/heads/main/img/settings.jpg",
-      "version": "1.1.1"
+      "version": "1.1.3"
     },
-    "path": "/nix/store/ss64yrzj0520790bnr60aplyy0n4ja3i-dms-backlightIdleActions",
-    "rev": "fb49bffdbc9fe2fdac3b19f0ea976c1f9a3f0cac",
+    "path": "/nix/store/xdglk8zpz90kzl63sd8pkwkbwnb8j4va-dms-backlightIdleActions",
+    "rev": "3a5534a49a12e66ba621bf8b5050e2e5c3013589",
     "rootDir": "",
-    "sha256": "1yni8gc94rccc8hcaysdb5pmsl9l1kf3ka095gdwi74bk403qicb",
+    "sha256": "0psbl99p7yfcb5w33h8h51m9aipkh9n03wz46cv1hv09vcb8phv7",
     "url": "https://github.com/nfrastack/dms-backlightIdleActions"
   },
   "balooSearch": {
@@ -1568,12 +1568,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "browserGlass": {
-    "date": "2026-11-28T23:06:51+01:00",
+    "date": "2026-12-02T06:28:33+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Mqum0AiE8iiK21RyhzBScMt8hGKdoIPMcOB6Egpfhvg=",
+    "hash": "sha256-IX98osQ10+bS6G4/XjhLR1TSzwlNOLphGPFzRn5DulE=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -1599,12 +1599,12 @@
       "repo": "https://github.com/lung595/browserGlass",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png",
-      "version": "1.4.5"
+      "version": "1.5.1"
     },
-    "path": "/nix/store/lm4p20d4wxhfyv4223qzcbp35g3d4hl6-browserGlass",
-    "rev": "b3eb6a8cce17ef0b84ed705de9212019e832080b",
+    "path": "/nix/store/pndnmmfgi7pngxa9nnb833g0da42y3qw-browserGlass",
+    "rev": "2b498a711bd8ae2c3e42a20d8b976e5d5b71b04c",
     "rootDir": "",
-    "sha256": "1y46bw514yp0f368784xca27rjvha8q8fwjlvf52iwl4138adarj",
+    "sha256": "0lds8dz4cwzi31hvlf2d177x4m279cw5wgvfx39fdlrmqji7qzr1",
     "url": "https://github.com/lung595/browserGlass"
   },
   "caffeineRedesigned": {
@@ -4873,12 +4873,12 @@
     "url": "https://github.com/augustocdias/dank-pinentry"
   },
   "dankmailUnread": {
-    "date": "2026-12-01T12:11:01-06:00",
+    "date": "2026-12-01T22:42:16-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-dZiXeJFIdfXgYEMT+tjSScIrjJ2k7uYnu6sXtQIoRzk=",
+    "hash": "sha256-3ysKpWoVyUOkXdFSFOsLduwZndIRCMoXrM6JkQJoH5Y=",
     "leaveDotGit": false,
     "meta": {
       "author": "arqueon",
@@ -4903,12 +4903,12 @@
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png",
       "startupCheck": "./StartupCheck.qml",
-      "version": "0.7.2"
+      "version": "0.7.3"
     },
-    "path": "/nix/store/5dw23k4lfqzm5438fim1gz312g2wkkzg-dux-mail",
-    "rev": "0d1a0efd7cdccda60ff06c677f1fd8049dc7eb0e",
+    "path": "/nix/store/8b1aad38wx352fr6nfp5s4cmzv4mssr5-dux-mail",
+    "rev": "31373cc530fa338cb9b1809c7a6f35c6ff039fe5",
     "rootDir": "",
-    "sha256": "0fa7501ba5xbpckydvm4kn62phj9sbcgl4s3c3hgaxa8j5w9g63m",
+    "sha256": "15hzd01932ffmhbwl20isafikv3n1gmi8lnibnj47j8mdajhlayz",
     "url": "https://github.com/arqueon/dux-mail"
   },
   "dankscale": {
@@ -7631,12 +7631,12 @@
     "url": "https://github.com/JessVolet/Gbuds-Widget"
   },
   "githubHeatmapPlus": {
-    "date": "2026-09-30T11:03:18+08:00",
+    "date": "2026-12-02T09:32:32+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-1A7bw/NHEyvj7ngCnLAQzTBiwX/oC7J4qaM/sylsb2o=",
+    "hash": "sha256-o3p2Wnyb7fI1I/655f7B2UnEqqTO883oAJygtwE/4MI=",
     "leaveDotGit": false,
     "meta": {
       "author": "maxlen727",
@@ -7665,10 +7665,10 @@
       "screenshot": "https://raw.githubusercontent.com/maxlen727/DMS-GitHub_HeatMap_Plus/refs/heads/main/assets/Overall.png",
       "version": "2.1.0"
     },
-    "path": "/nix/store/y3ngav34nnxbw8s03qr73aa6i8rrjhng-DMS-GitHub_HeatMap_Plus",
-    "rev": "0ad3146b8f602be957078c3423e8ae8e4c63756a",
+    "path": "/nix/store/ppdaw7npy4lsmvy2a5kwmi76jqdcy0zc-DMS-GitHub_HeatMap_Plus",
+    "rev": "848228ea22fb286e065cffc3aca876ffb71f2ca8",
     "rootDir": "",
-    "sha256": "0skgdhlv6gx3m5wb42z8gz0n4c6d22q9q0kqxvijn4s7yg1xn3nl",
+    "sha256": "1hp07w0vg84w03lcvwyfljmc8jfrq7zfbfgy4csz5vcvgid7cym3",
     "url": "https://github.com/maxlen727/DMS-GitHub_HeatMap_Plus"
   },
   "githubHeatmapRevive": {
@@ -10745,12 +10745,12 @@
     "url": "https://github.com/myNicole98/NexusAI-DMS"
   },
   "nightModeControl": {
-    "date": "2026-12-01T23:58:52+07:00",
+    "date": "2026-12-02T09:42:40+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Z5C6EqS2Ek0MXNHVxvuR+lM1yOoymZOFATzq8u9nmm4=",
+    "hash": "sha256-2Ouys45ncdHOsN+ZVWXQUIkRug5I1dGc3tBnvTRUJdo=",
     "leaveDotGit": false,
     "meta": {
       "author": "Nfrastack",
@@ -10775,10 +10775,10 @@
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-nightModeControl/refs/heads/main/img/overview.jpg",
       "version": "1.1.1"
     },
-    "path": "/nix/store/vhpy0fjf245kn5g3y8i60znpj4djsz5q-dms-nightModeControl",
-    "rev": "526db8df147163943a95889eec00ade40a360562",
+    "path": "/nix/store/zqg2snyq076ssqs5g2bb184a4bxbcsgb-dms-nightModeControl",
+    "rev": "3d769e757e10c06fb37c527186c8ddf155edd6b2",
     "rootDir": "",
-    "sha256": "0vlsczpz5siw062r769jxb43alzsj7xwdmfibh64s4mnlh9bm437",
+    "sha256": "1ni5ahsbsryhvsfd3ma81sx132ahs1jmb6fzn37d2wb7isrv5syq",
     "url": "https://github.com/nfrastack/dms-nightModeControl"
   },
   "nipeControl": {
@@ -10989,12 +10989,12 @@
     "url": "https://github.com/jfchenier/dms-niri-screenshot"
   },
   "niriWindows": {
-    "date": "2026-09-09T11:46:54+01:00",
+    "date": "2026-12-01T19:34:33Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-+Ju8cbw1yWWW2K2Gpl7nTdkjINqXBD4ktl5g8OhuIEg=",
+    "hash": "sha256-aN5O9gJYJm1exNCeBkpqGOfnybf7HryZdyHLGoEE0P4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Bruno Cesar Rocha",
@@ -11017,10 +11017,10 @@
       "screenshot": "https://github.com/rochacbruno/DankNiriWindows/raw/main/screenshot.png",
       "version": "1.2.0"
     },
-    "path": "/nix/store/h6cbw026vj0dr9mbd1j92pjib2sqacla-DankNiriWindows",
-    "rev": "411d5ee9f7707029f4c12c824ec3b24ca6756a0d",
+    "path": "/nix/store/6jmzqinmqx2a44zp34l6cp7bpmq22jrm-DankNiriWindows",
+    "rev": "92855e83c70ba8f5134b3c56fae5b97d0ae7587f",
     "rootDir": "",
-    "sha256": "0j10dvlg0q2ynqj3w14pv8h27nadwxgad1mdv2b6bj9mpiqvr6zq",
+    "sha256": "1znh0j0imjr1fycvq7pvnz4ygrqqd950d7nhqig6s9jq0bv4xpk8",
     "url": "https://github.com/rochacbruno/DankNiriWindows"
   },
   "niriWorkspaceBar": {
@@ -12266,12 +12266,12 @@
     "url": "https://github.com/Mithgroth/dms-process-list"
   },
   "protonPass": {
-    "date": "2026-11-27T11:04:54+01:00",
+    "date": "2026-12-01T22:55:25+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-CGTJZgpJ5R4KCAl4kX798JeBzwskXhxwfCxz4SoAYdQ=",
+    "hash": "sha256-/hPlZkGthn1M9MYaGdAthHlRjCJQZMnQ1haEETVAs+A=",
     "leaveDotGit": false,
     "meta": {
       "author": "Ulther Ego",
@@ -12297,12 +12297,12 @@
       "repo": "https://github.com/ultherego/dms-proton-pass",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/ultherego/dms-proton-pass/main/screenshot.png",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
-    "path": "/nix/store/hq2d9gx7vyqvq0syjxc110jwadmp09i1-dms-proton-pass",
-    "rev": "c6a29f492e0f4b2810396fdd6d5fc6eded0163ef",
+    "path": "/nix/store/wx43ih481s16y614249qbf8q9h4njh36-dms-proton-pass",
+    "rev": "0484f19261f653b1e5f6e87728938c19951095bd",
     "rootDir": "",
-    "sha256": "1m3100mf2wrcgiq1qpi41g7q35zhzmz92y091051xra919kcjr08",
+    "sha256": "1q5k80si310nsv8cjr2h4a652yc45p81j6n6yi67v1md85kfa4zy",
     "url": "https://github.com/ultherego/dms-proton-pass"
   },
   "protonVPN": {
@@ -14746,12 +14746,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "tlpControl": {
-    "date": "2026-12-01T23:58:52+07:00",
+    "date": "2026-12-02T09:42:45+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-YaL9QLXwYmIoRxnJ2DMf+HWScQqF0sfBfKEBCxwlKdY=",
+    "hash": "sha256-RrOrwKynX/Q5RP9JvtRFj/OQMGuGSjMnZXUvA5QgT5E=",
     "leaveDotGit": false,
     "meta": {
       "author": "nfrastack",
@@ -14778,10 +14778,10 @@
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-tlpControl/refs/heads/main/img/overview.jpg",
       "version": "1.1.1"
     },
-    "path": "/nix/store/8ps8i2ks1mwc5krrq4321k76dvqv3hnq-dms-tlpControl",
-    "rev": "2c98a097a5c03be5b781cbb6aa839381da265e6f",
+    "path": "/nix/store/gs5q3ac40imwkk2031pngdvhc9kcfrdb-dms-tlpControl",
+    "rev": "3006ab92c5a14d113d4574c4b94877518f258c16",
     "rootDir": "",
-    "sha256": "1mi94lf0n0d1gk0wgll519qr4xgq3wrxij8r8wl64qphnm0gv8k1",
+    "sha256": "14ag42a06bvmclkk6jl6dcq91wwg8pabwjgz8hwz8px7mk0apcs6",
     "url": "https://github.com/nfrastack/dms-tlpControl"
   },
   "tlpPowerProfile": {
@@ -16529,12 +16529,12 @@
     "url": "https://github.com/AleBles/dms-plugins"
   },
   "worldClock": {
-    "date": "2026-10-01T12:29:21+01:00",
+    "date": "2026-12-01T19:34:15Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-viSYL1xTveYLBCwCFVcPPvW0PaQCZeFjaZNZf/O0oLw=",
+    "hash": "sha256-/xIvOTrqrlFzEqh/MEj78BSZJqmNo3Z1OtFyHnMmlAw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Bruno Cesar Rocha",
@@ -16557,10 +16557,10 @@
       "screenshot": "https://github.com/rochacbruno/WorldClock/raw/main/screenshot.png",
       "version": "1.3.1"
     },
-    "path": "/nix/store/n7iishfncjd0jpa1vj87lr4wb7y5m7mr-WorldClock",
-    "rev": "92dafcd81244dc128c1efc26589c5db17b0c3c16",
+    "path": "/nix/store/x6fmwm3z0bdr33mv23pf4323q5df1713-WorldClock",
+    "rev": "1d516ad29ec8cd8fa6fdca4e64335604cc8c00d3",
     "rootDir": "",
-    "sha256": "1g50nkrpynckd5iy2r82lhyv9x9y1xbia0ic0h5ydgakbhprh95y",
+    "sha256": "034l4rriwwni79spd8wdm4k9j57hzd430zx829rm3bpa78wjy4pz",
     "url": "https://github.com/rochacbruno/WorldClock"
   },
   "worldClockMulti": {
@@ -16633,12 +16633,12 @@
     "url": "https://github.com/satoshoe-dev/dms-xray-wallpaper"
   },
   "zerotierManager": {
-    "date": "2026-12-01T23:58:52+07:00",
+    "date": "2026-12-02T09:42:49+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-u9MpoCnb2xNpcyUCTfKct8TzQ+Ed0Gq4WYi5OA0tTmI=",
+    "hash": "sha256-DEVD4rRHXyG5iiV8Bi7WXk2IyXd1CSxyjkS9kzpvUro=",
     "leaveDotGit": false,
     "meta": {
       "author": "nfrastack",
@@ -16663,19 +16663,19 @@
       "screenshot": "https://raw.githubusercontent.com/nfrastack/dms-zerotierManager/refs/heads/main/img/overview.jpg",
       "version": "1.1.1"
     },
-    "path": "/nix/store/82n84y6rdnb47vgjpivzs97i5sjlqx7f-dms-zerotierManager",
-    "rev": "d1aa0c2f34c8b1e3f7fa6abd8e277cb74122aca9",
+    "path": "/nix/store/wa1z0q6vxp4iyflfhfal3hjb4zl0y2p6-dms-zerotierManager",
+    "rev": "fee04c992cc52e15499476684142236c98c45b3c",
     "rootDir": "",
-    "sha256": "0qjf5l6kifc8b6w6ml0xw51z7i5pkkr4s0i5fdli7nyv56h2klxv",
+    "sha256": "1fjjdwx97ga4irr2q2bmfz4qhkaysqp0cz15iawj2ps7nki46i8c",
     "url": "https://github.com/nfrastack/dms-zerotierManager"
   },
   "zmkBattery": {
-    "date": "2026-10-25T15:16:12+02:00",
+    "date": "2026-12-01T22:16:41+02:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-TzlwW9y8ThSZcYd0opqfNfEFt3T5yUyVTs5D0kSEipA=",
+    "hash": "sha256-57EtSOq4XCtrMCnXld78FH0/+7f8LLNHkuYWOsO8MUA=",
     "leaveDotGit": false,
     "meta": {
       "author": "ayak",
@@ -16700,12 +16700,12 @@
       "name": "ZmkBattery",
       "repo": "https://github.com/ayaOwO/ZmkBattery",
       "screenshot": "https://raw.githubusercontent.com/ayaOwO/ZmkBattery/main/screenshot.png",
-      "version": "1.4.0"
+      "version": "2.0.0"
     },
-    "path": "/nix/store/dzw992wvjfr911a3laksignlb40m3hg1-ZmkBattery",
-    "rev": "ed7ba5404e1f27bb9001889b546118451f7187da",
+    "path": "/nix/store/4m1l9mmy1l8i67vgpcwmy66y7nnd3g2b-ZmkBattery",
+    "rev": "765cf411a8cd1d58d3e961c1974f10998e9b6a34",
     "rootDir": "",
-    "sha256": "144ahi2d4hyf9salrjgrfjvhbw9mkyda4x47f6ci8kmwvidp0fag",
+    "sha256": "0h1ipk1kl5p6j93v6b7wnzxkyz8lzkg9bmr961mjnp5qx942vcg7",
     "url": "https://github.com/ayaOwO/ZmkBattery"
   },
   "zmkDongleStats": {
