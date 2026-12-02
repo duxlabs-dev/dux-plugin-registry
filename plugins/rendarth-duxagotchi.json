@@ -1,0 +1,13 @@
+{
+    "id": "duxagotchi",
+    "name": "Duxagotchi",
+    "capabilities": ["daemon", "dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/rendarth/dms-duxagotchi",
+    "author": "rendarth",
+    "description": "It's a 1-bit desktop pet in your bar: feed it, scrub it, cuddle it, and let it roam and climb your windows.",
+    "dependencies": ["pw-play"],
+    "compositors": ["niri", "hyprland", "mango", "sway", "labwc", "miracle"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/rendarth/dms-duxagotchi/main/screenshot.png"
+}
