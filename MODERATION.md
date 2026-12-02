@@ -35,7 +35,7 @@ Purging a plugin removes its entry from the registry, breaking existing installa
 | **1** | **Emergency** | Malware, security exploits, unauthorized exfiltration, or legal/DMCA takedowns | **None** | Immediate deletion by maintainers |
 | **2** | **Dead Upstream** | Repo deleted or returns 404/410/451 across 3 consecutive daily automated check runs | **3 daily strikes** | Automated removal PR opened for moderator review; merged or closed manually (never auto-merged) |
 | **3** | **Obsolete / Broken** | Flagged `/broken` or `/unmaintained` > 6 months with no upstream activity, or superseded by built-in DMS features | **60 days** | Purge only after adoption period expires |
-| **4** | **Author Request** | Verified request from original author | **14–30 days** | Advance notice before removal; community may fork and retain entry |
+| **4** | **Author Request** | Verified request from original author | **30 days** | Advance notice before removal; community may fork and retain entry |
 
 ### Process for Obsolete Plugins (Tier 3)
 
