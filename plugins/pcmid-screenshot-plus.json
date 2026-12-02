@@ -17,5 +17,5 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/pcmid/dms-screenshot-plus/main/screenshots/screenshot.png",
-    "requires_dms": ">=1.6.0"
+    "requires_dms": ">=2.0.0"
 }
