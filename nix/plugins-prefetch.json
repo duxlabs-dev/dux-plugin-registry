@@ -863,12 +863,12 @@
     "url": "https://github.com/mkoester/dms-attention-badges"
   },
   "audioDeck": {
-    "date": "2026-11-07T11:45:22+01:00",
+    "date": "2026-12-02T22:30:24+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-CAkL1hq8wQNPrCV9GWooxd/B7PCMmUlhe2bR7a18XVI=",
+    "hash": "sha256-udexQ+fbPk94YBfZsdzB7nKaG24kbIhAqXENNFlgJVg=",
     "leaveDotGit": false,
     "meta": {
       "author": "ghost",
@@ -894,12 +894,12 @@
       "repo": "https://github.com/something1529-jpg/dms-audio-deck",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/something1529-jpg/dms-audio-deck/main/screenshots/audio-deck.png",
-      "version": "1.0.3"
+      "version": "1.0.5"
     },
-    "path": "/nix/store/b9c62pr4aqdlb89qdmmk0vjzi6203yc1-dms-audio-deck",
-    "rev": "ba4312bb747a98ea6deabe84877bb5c864124f39",
+    "path": "/nix/store/smz5dmbc4vxss74gr601al3z6zp2nklq-dms-audio-deck",
+    "rev": "44f7abd56948d377096af4c12ee476c0d870280f",
     "rootDir": "",
-    "sha256": "0ljxgjnyvlb6gdhlk6ccy3nc3py551m1jz95mi7h7hdw3bb0n288",
+    "sha256": "0n15c1ck83bim508hv14dqdrlwpfq7fb3n8pc1w4ygnvwx1v3mxr",
     "url": "https://github.com/something1529-jpg/dms-audio-deck"
   },
   "audioFx": {
@@ -1568,12 +1568,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "browserGlass": {
-    "date": "2026-12-02T19:13:42+01:00",
+    "date": "2026-12-02T21:48:21+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-DAhPs/vhCRWrwjzsLOkGEAczvW5Ikd1FQuhInq4KMw4=",
+    "hash": "sha256-7L4fQYqFQrjyG6oMrdLZdy0A16cPNoaDyKkfw/i7NW8=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -1599,12 +1599,12 @@
       "repo": "https://github.com/lung595/browserGlass",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png",
-      "version": "1.5.2"
+      "version": "1.5.3"
     },
-    "path": "/nix/store/vcg1mmbk0kzjv3hb6s3h0m67qkyfzkqr-browserGlass",
-    "rev": "4baa293853ec10e3445063dfa5f6c6ecea60b493",
+    "path": "/nix/store/wdlhnyprlwq9695p2mprl0cx539q4s9w-browserGlass",
+    "rev": "a1eb7ea07f81dc7fca894066f70fb6ddce3109fc",
     "rootDir": "",
-    "sha256": "03ik1ap9wj78892xv4a8dsyk61qh0vljrv1wqamia2g1zfrly20c",
+    "sha256": "0vrmpgwc67x9r21qcdhglzbh0bbpv79as35a3grbhhl5i90izgpc",
     "url": "https://github.com/lung595/browserGlass"
   },
   "caffeineRedesigned": {
@@ -10633,12 +10633,12 @@
     "url": "https://github.com/mijiaoqvq/dms-netease-lyrics"
   },
   "networkIndicator": {
-    "date": "2026-10-24T00:39:23+03:00",
+    "date": "2026-12-03T00:31:25+02:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-7jHb/wiYSYFQkmS8LgpawB6SkfjY/sN5pWg3oj1Q7Q8=",
+    "hash": "sha256-WfG4T5O30TrHPKDox1ZLCeeXk60DU2A9fVeQxUUQu90=",
     "leaveDotGit": false,
     "meta": {
       "author": "gemb0_0",
@@ -10664,10 +10664,10 @@
       "screenshot": "https://raw.githubusercontent.com/gemb0-0/Network-Indicator/refs/heads/main/screenshot.png",
       "version": "1.5.6"
     },
-    "path": "/nix/store/bflk94jrks2dagy3496x61k4fh9firn7-Network-Indicator",
-    "rev": "7f5062350532495063e6c281e947d90cfecbeb37",
+    "path": "/nix/store/gcrsf24vqn7akhlkq910m9lcsjdkppvh-Network-Indicator",
+    "rev": "93c80fafdd22483d0dd5381da5af0c2a3fa60874",
     "rootDir": "",
-    "sha256": "03zda0ys4dv8lmww7znqz28r47n0b852xg34j9882jcq13zxncgf",
+    "sha256": "1pdv212wb42pglyn0lq3mn9rgrq99dbcgs507k3kmldpjd7viwar",
     "url": "https://github.com/gemb0-0/Network-Indicator.git"
   },
   "nextBootSelector": {
@@ -11671,12 +11671,12 @@
     "url": "https://github.com/orangedeck-dev/dms-plugin"
   },
   "orbitBluetooth": {
-    "date": "2026-11-30T20:32:57+01:00",
+    "date": "2026-12-02T21:58:53+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-JXpZBn/+8aY6geBI2KDT8E7D00/kTUdaEwY/3B7S9/c=",
+    "hash": "sha256-R6SOjjQq7qHY3NZvDB73gjMmOkvG6OTPsWNaDSDA7vY=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -11708,12 +11708,12 @@
       "repo": "https://github.com/lung595/orbitBluetooth",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://github.com/lung595/orbitBluetooth/raw/main/screenshots/registry.png",
-      "version": "3.0.1"
+      "version": "3.0.2"
     },
-    "path": "/nix/store/fmyxg0212phhhqa037dbhaicw0dqqrz7-orbitBluetooth",
-    "rev": "b26b9613eb7db2f4a5093b27f844f40a35b6d969",
+    "path": "/nix/store/i7lbvk430b5qq2qnikrfkx1slfy62a8s-orbitBluetooth",
+    "rev": "47d80565541ef040a4ea80d932d8eab22111b373",
     "rootDir": "",
-    "sha256": "1xzps8gdqgq62dd4fkg49z9w6kphsfhdhj70h4xadwgygw35jyi5",
+    "sha256": "1xpfq0h0snk3n77y9s669cx2ccw2ywg0qvynvkca3via6j78x927",
     "url": "https://github.com/lung595/orbitBluetooth"
   },
   "pangolinWidget": {
@@ -11862,12 +11862,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "personalDictionary": {
-    "date": "2026-06-19T18:03:53+03:00",
+    "date": "2026-12-03T00:37:28+02:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-mjY3D3no3IyJ2lc/nxiko4ql3xs6L+UT4uLLnKJtfUA=",
+    "hash": "sha256-vpZI9OSWE9g0989Nq7kh14iJChQR3Jn4kFJQyBvRImw=",
     "leaveDotGit": false,
     "meta": {
       "author": "gemb0_0",
@@ -11892,10 +11892,10 @@
       "screenshot": "https://raw.githubusercontent.com/gemb0-0/Personal-Dictionary/refs/heads/master/screenshot2.png",
       "version": "1.0.0"
     },
-    "path": "/nix/store/iwdd4fnlpzm1xwkixh0h73c3i2k5bk77-Personal-Dictionary",
-    "rev": "5f7a3ce7bd83ee606e697522ca6d371b05c7e246",
+    "path": "/nix/store/kx2bn6qmy5gp4kqih215113f50d0wvbc-Personal-Dictionary",
+    "rev": "04e2ea953bdfdf79bbb229816d956200f0859261",
     "rootDir": "",
-    "sha256": "0h3xdni9rjz2w89yabrs3ggsb2m3lhc9ygspva4qrp78g47kfdls",
+    "sha256": "0v12s4dwhl2jj3w9kp0i2h58k26p46wsnkfgywsdh4wnwks4i5my",
     "url": "https://github.com/gemb0-0/Personal-Dictionary"
   },
   "pinyinAppSearch": {
@@ -13363,7 +13363,7 @@
       "id": "screenshotPlus",
       "name": "Screenshot+",
       "repo": "https://github.com/pcmid/dms-screenshot-plus",
-      "requires_dms": ">=1.6.0",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/pcmid/dms-screenshot-plus/main/screenshots/screenshot.png",
       "version": "0.6.0"
     },
