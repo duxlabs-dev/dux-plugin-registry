@@ -22,5 +22,5 @@
     ],
     "screenshot": "https://raw.githubusercontent.com/something1529-jpg/dms-audio-deck/main/screenshots/audio-deck.png",
     "requires_dms": ">=2.0.0",
-    "version": "1.0.3"
+    "version": "1.0.5"
 }
