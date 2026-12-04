@@ -1,0 +1,13 @@
+{
+    "id": "attacksharkBattery",
+    "name": "Attack Shark X3 Battery",
+    "capabilities": ["dankbar-widget"],
+    "category": "monitoring",
+    "repo": "https://github.com/ApollieKastro/dms-attackshark-battery",
+    "author": "AKE (Voix)",
+    "description": "Attack Shark X3 mouse battery in the bar as digits with a state-coloured icon, shown only when it reaches the set threshold",
+    "dependencies": ["python3"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/ApollieKastro/dms-attackshark-battery/main/assets/screenshot.png"
+}
