@@ -1568,12 +1568,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "browserGlass": {
-    "date": "2026-12-02T21:48:21+01:00",
+    "date": "2026-12-04T12:11:10+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-7L4fQYqFQrjyG6oMrdLZdy0A16cPNoaDyKkfw/i7NW8=",
+    "hash": "sha256-bcu2snC/2tsoiGdBNsT5Zc7GEhmoot8/BukGERQFt6Y=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -1599,12 +1599,12 @@
       "repo": "https://github.com/lung595/browserGlass",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png",
-      "version": "1.5.3"
+      "version": "1.6.0"
     },
-    "path": "/nix/store/wdlhnyprlwq9695p2mprl0cx539q4s9w-browserGlass",
-    "rev": "a1eb7ea07f81dc7fca894066f70fb6ddce3109fc",
+    "path": "/nix/store/sc2a9k3kshs1q31lwf3i3b85mrv66k4j-browserGlass",
+    "rev": "28c0ce29cc9f9f67a7b2ade79362012094099f0c",
     "rootDir": "",
-    "sha256": "0vrmpgwc67x9r21qcdhglzbh0bbpv79as35a3grbhhl5i90izgpc",
+    "sha256": "19mp0la121p90qzxz8m8349cdkk5z723chb7i0ldpnmzf2rbdjvd",
     "url": "https://github.com/lung595/browserGlass"
   },
   "caffeineRedesigned": {
@@ -7967,12 +7967,12 @@
     "url": "https://github.com/ChaoXu1997/glance"
   },
   "goodweSolar2": {
-    "date": "2026-12-03T21:23:07+11:00",
+    "date": "2026-12-04T13:13:40+11:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-HbBUxsL8evMQWX2edIeAk2jW6jSnehsh9ol635OSn3Y=",
+    "hash": "sha256-N13AQhFBomoDU/VqdcoOAprFlZO34/tYqes2xI9UJ54=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dominik",
@@ -8000,12 +8000,12 @@
       "repo": "https://github.com/beobcode/goodwe-solar-dms",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/beobcode/goodwe-solar-dms/main/screenshot.png",
-      "version": "1.3.0"
+      "version": "1.4.0"
     },
-    "path": "/nix/store/5mr36n9ky7gsmiaxidya20axf20w6q43-goodwe-solar-dms",
-    "rev": "d01f22909ad954d807cd78cd12cd971c0fccc675",
+    "path": "/nix/store/a69qglhvr7nww9nbfgnapyqi5sjhmvjd-goodwe-solar-dms",
+    "rev": "d8b81dee7c9a0474a42f1100b46892969bed33f5",
     "rootDir": "",
-    "sha256": "0xlzja9xyyl9yqhinym76kmdcs4kh23p97kxb48g6ypwqb359c0x",
+    "sha256": "17i7aj7w8dpbm5cgpqxpjfawb6h21v57aspmac1nm8j1251c0p9p",
     "url": "https://github.com/beobcode/goodwe-solar-dms"
   },
   "gpuMonitor": {
@@ -9480,12 +9480,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "lyricsEmbed": {
-    "date": "2026-11-03T18:04:06+08:00",
+    "date": "2026-12-04T14:56:39+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-TYewX4gCQVncyhGcucU4SUUqO0yA/HHU3C1dBPRK2b4=",
+    "hash": "sha256-jdY4uaypxY/CtOYLUiRnbusiRIif93z8HQ2qGJRb9/k=",
     "leaveDotGit": false,
     "meta": {
       "author": "lemonmon",
@@ -9509,10 +9509,10 @@
       "screenshot": "https://raw.githubusercontent.com/Lemon-mon-254/dms-plugin-Lyrics/main/docs/screenshot.png",
       "version": "1.8.2"
     },
-    "path": "/nix/store/y6xgd3jr7kiykgrs7khhjc8w00mvy0vc-dms-plugin-Lyrics",
-    "rev": "1721609b084045a439da97784f4cf96abb9a0316",
+    "path": "/nix/store/c3pihg9hiw0nd4axahna6479knbmahrr-dms-plugin-Lyrics",
+    "rev": "d46b1c2d5eead9d665a79123f208f8a9a1e41afd",
     "rootDir": "",
-    "sha256": "1gnr9bs08p9dvka73z409hxjlia9732vk70irbf5jh82i1gv11sd",
+    "sha256": "1ygpbfa1iahd3py7rxwzi1225svfcwj542z6nk18zid9mjwkimld",
     "url": "https://github.com/Lemon-mon-254/dms-plugin-Lyrics"
   },
   "lyricsOnPanel": {
@@ -11330,12 +11330,12 @@
     "url": "https://github.com/TEJASJONDHALE/dms-nvidia-gpu-monitor"
   },
   "obsbot4linuxDux": {
-    "date": "2026-12-03T21:25:59+01:00",
+    "date": "2026-12-04T11:57:59+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-oMa1G1/7Ygtjd0C/KJDPbMKQPK2cnBOxBezV1MZ5350=",
+    "hash": "sha256-dFKhVWRleYVC+UzvdXlpNf0dfbC1ZSQvilJtq24pqVA=",
     "leaveDotGit": false,
     "meta": {
       "author": "nofuturekid",
@@ -11361,12 +11361,12 @@
       "repo": "https://github.com/hellwand/obsbot4linux-dux",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/hellwand/obsbot4linux-dux/main/assets/screenshot.png",
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
-    "path": "/nix/store/w0p10bvsjlqpg63d4piaa6cin93wzsnz-obsbot4linux-dux",
-    "rev": "9a6e5aee63767964855bfcb2b30c19d8f0e04bff",
+    "path": "/nix/store/w5gcapz1alfk1lphddk1l6gk3dag5n6y-obsbot4linux-dux",
+    "rev": "9cf795fefdad621c11b7fa68bacb168f505cd3da",
     "rootDir": "",
-    "sha256": "17fzg73d9mgc0nqi774wmly91hkcry82igs0fxihnqpvbwdvbim0",
+    "sha256": "0l5955panvaji8pj8rdmn1yivz9md5wpbvscz518ayb5cias2lkl",
     "url": "https://github.com/hellwand/obsbot4linux-dux"
   },
   "obsidianCapture": {
@@ -11559,12 +11559,12 @@
     "url": "https://github.com/FengYing1314/dms-open-orpheus-lyrics"
   },
   "openTrackerBar": {
-    "date": "2026-12-03T13:27:07+01:00",
+    "date": "2026-12-04T04:07:53+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-GA/6XHW+0QCf3n2ELJIvuUsMJVsg2dax9wPjf3rDqEY=",
+    "hash": "sha256-4d57PY4kUWN97WJdtikMNAIzo8qWex/DnSo/6flNbdU=",
     "leaveDotGit": false,
     "meta": {
       "author": "smajt",
@@ -11588,10 +11588,10 @@
       "screenshot": "https://raw.githubusercontent.com/wsmajt/OpenTrackerBar/refs/heads/main/Screenshot.png",
       "version": "1.6.1"
     },
-    "path": "/nix/store/w5zn94ic8x8wbrg9fzfvslivxhsn5cvd-OpenTrackerBar",
-    "rev": "b7ac121fe0fadc055fa114223d32758bc5c94304",
+    "path": "/nix/store/ircn39v58p20050v49fjy1r9714d5q1a-OpenTrackerBar",
+    "rev": "26ce7e57913a5f2f4d72c0b401509302e4b9b51d",
     "rootDir": "",
-    "sha256": "0im8qdx7zqq3yyqxdn90bcjhqjxr5y92r13xvsgh1ldyfmfgl3qq",
+    "sha256": "1mbd9pwyjgrakp1iyywnraik60il1hlvcpb2xmyn6l94iqypppp1",
     "url": "https://github.com/wsmajt/OpenTrackerBar"
   },
   "openrgbThemeSync": {
@@ -12352,12 +12352,12 @@
     "url": "https://github.com/JDKamalakar/DMS-Proton_VPN"
   },
   "proxyTraffic": {
-    "date": "2026-10-20T13:45:19+08:00",
+    "date": "2026-12-04T14:57:09+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-BPiCbEVS9+yqhu/9HoYerV2KYPpMpvsfebdpzMJjECY=",
+    "hash": "sha256-OrMUlLGbdKXXS8PL6EdkUYcM8PzMh6h/uVf6bKP4wM8=",
     "leaveDotGit": false,
     "meta": {
       "author": "lemonmon",
@@ -12381,10 +12381,10 @@
       "screenshot": "https://raw.githubusercontent.com/Lemon-mon-254/dms-proxy-traffic/main/screenshots/1.png",
       "version": "1.5.4"
     },
-    "path": "/nix/store/8f2z3baknm9clqnzqk4h33mq7c3fn5n1-dms-proxy-traffic",
-    "rev": "3b70faf2d57833c7de7dc63336fca40766c04967",
+    "path": "/nix/store/ql2140n0r343ilknk0q97nngkjbymyaz-dms-proxy-traffic",
+    "rev": "5671c41ba89a27c6461f81ceda86a892c59ba7ef",
     "rootDir": "",
-    "sha256": "09hhcg1cqsdpg4gzp9jcz9h8lpdd3s31xzgghsmfrxsj8mn85y04",
+    "sha256": "1ky0z2inryjpp5zsi1yczkq0r1sici3yijy39gbsax4vn6a19crs",
     "url": "https://github.com/Lemon-mon-254/dms-proxy-traffic"
   },
   "pullWindow": {
@@ -12872,12 +12872,12 @@
     "url": "https://github.com/lucianosrp/DmsRogControl"
   },
   "roon": {
-    "date": "2026-11-29T16:22:32+09:00",
+    "date": "2026-12-04T17:36:30+09:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-/lmJiR7Pkq41c5HUaUKtflhmi2w1DIkdm4pIsz7eYS0=",
+    "hash": "sha256-5JS/GAC7AlDaMcyszmW0ABjGtw/RgEUoUB4u5t3E1+o=",
     "leaveDotGit": false,
     "meta": {
       "author": "Noa Himesaka",
@@ -12906,12 +12906,12 @@
       "repo": "https://github.com/NoaHimesaka1873/dms-plugin-roon",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/NoaHimesaka1873/dms-plugin-roon/refs/heads/senpai/screenshots/popout.png",
-      "version": "0.3.0"
+      "version": "0.4.0"
     },
-    "path": "/nix/store/975li9jjhz4clkig1xw6b1gr1asphhij-dms-plugin-roon",
-    "rev": "a696504e35efef0bff0efc6fc384c7a892b870b9",
+    "path": "/nix/store/gnvcl1j0nrllgh854qdn8fv9isgysgjf-dms-plugin-roon",
+    "rev": "69a8e10bb39a54251a40c6bb45e5fc069585a0f5",
     "rootDir": "",
-    "sha256": "0bb1vqzb6j4akcfqj31mdj5ncn3ymm16km4ifcssx4ng3s4qjngy",
+    "sha256": "1snpqkfycbhya0l4b06i1yvwc600nijwxb6c67d500mv00cbz574",
     "url": "https://github.com/NoaHimesaka1873/dms-plugin-roon"
   },
   "roundedCorners": {
@@ -13182,12 +13182,12 @@
     "url": "https://github.com/arqueon/dms-screen-recorder"
   },
   "screenRecorderX": {
-    "date": "2026-11-09T12:38:06+08:00",
+    "date": "2026-12-04T18:03:12+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-0nGP5jZy4YdV9MqihVbrMLeQsSmOk2f84jE1xczuIsU=",
+    "hash": "sha256-niQqLttK98xRsMEzqgcmzA/Zl1V+Jr5jf0xW8aQucEc=",
     "leaveDotGit": false,
     "meta": {
       "author": "crowforkotlin",
@@ -13212,12 +13212,12 @@
       "name": "Screen Recorder X",
       "repo": "https://github.com/crowforkotlin/dms-screen-recorder",
       "screenshot": "https://raw.githubusercontent.com/crowforkotlin/dms-screen-recorder/main/Screenshot.png",
-      "version": "1.6.0"
+      "version": "1.7.0"
     },
-    "path": "/nix/store/rhc7b54bg4ppjma7bi5g2agv9kqz1vml-dms-screen-recorder",
-    "rev": "c4bdebe42ff481417daf75e0c0d5e9c8cf2714ef",
+    "path": "/nix/store/gpf498dh8f155bx4mxy0y9bm8bnby32r-dms-screen-recorder",
+    "rev": "5c98407d4962f537fb121fc63d931d1a04845620",
     "rootDir": "",
-    "sha256": "1i92xv6cad9iwby6g4wf56qr1drhxdb8b8nayiaqgqbj6vk8ywfj",
+    "sha256": "0ivh5sjg2mjcgxivw9kyanbxj3yc4q3slcy1n18wrxsavcp2l94y",
     "url": "https://github.com/crowforkotlin/dms-screen-recorder"
   },
   "screenRecorderYS": {
@@ -14928,12 +14928,12 @@
     "url": "https://github.com/kerojiang/dms-transBin"
   },
   "tsMonitor": {
-    "date": "2026-10-25T15:46:03+08:00",
+    "date": "2026-12-04T14:56:55+08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-gn/md8cfDJSl86JqD2dDiL2pwLxFpN+wx4XEkgA+DFs=",
+    "hash": "sha256-7JkFxtB1m8/TllL/zCAg3cWqeJ6POGKUb7XM2a0rwx8=",
     "leaveDotGit": false,
     "meta": {
       "author": "Lemon-mon-254",
@@ -14957,10 +14957,10 @@
       "screenshot": "https://raw.githubusercontent.com/Lemon-mon-254/dms-plugin-TS6Monitor/main/screenshots/ts.png",
       "version": "0.4.1"
     },
-    "path": "/nix/store/7kxriws1nljwwrpjq6m9ffgg7nn9wb0m-dms-plugin-TS6Monitor",
-    "rev": "d082595d7dd67ae67ceacaab2f24f4fa605158f2",
+    "path": "/nix/store/3ml6jc1rikral797j3mjwpzimmw2z7gi-dms-plugin-TS6Monitor",
+    "rev": "73cc60acecad5060ac5eb505a46fe8d7a6faf94a",
     "rootDir": "",
-    "sha256": "0nqc7q095i45qyqdz925pk0akgc88dkhysm2yfjr830zqxvyczw2",
+    "sha256": "07y35fnxkk5mdya64f4gkrwamifx40hcrzsjjv9wz6vms330b6gc",
     "url": "https://github.com/Lemon-mon-254/dms-plugin-TS6Monitor"
   },
   "typingSounds": {
