@@ -1,0 +1,13 @@
+{
+    "id": "barVolumeScroll",
+    "name": "Bar Volume Scroll",
+    "capabilities": ["dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/gcsvieira/dms-bar-volume-scroll",
+    "author": "gcsvieira",
+    "description": "Adjust the default output volume by scrolling vertically anywhere on the bar.",
+    "dependencies": [],
+    "compositors": ["niri"],
+    "distro": ["arch"],
+    "screenshot": "https://raw.githubusercontent.com/gcsvieira/dms-bar-volume-scroll/main/screenshot.png"
+}
