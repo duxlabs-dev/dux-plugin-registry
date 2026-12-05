@@ -1,0 +1,14 @@
+{
+    "id": "dmsSpotlight",
+    "name": "Spotlight",
+    "capabilities": ["daemon", "dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/rendarth/dms-spotlight",
+    "author": "rendarth",
+    "description": "A Raycast-style command palette for launching apps, switching windows, searching files & clipboard, calculating, converting currencies (via api.frankfurter.dev), web autosuggest (Google/Kagi), and optional AI queries with structured artifacts (mapmap.ai, curl).",
+    "requires_dms": ">=2.1.0",
+    "dependencies": ["python3"],
+    "compositors": ["niri", "hyprland", "mango", "sway", "labwc", "miracle"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/rendarth/dms-spotlight/main/screenshot.png"
+}
