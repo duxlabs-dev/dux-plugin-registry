@@ -147,6 +147,41 @@ Control Center tile and settings for Aibou, small companions that live behind yo
 
 
 
+#### [App Glass](https://github.com/lung595/appGlass)
+
+Translucent glass backgrounds for desktop apps on niri: terminals, GTK3, GTK4, Qt 6 and some Electron and WebKitGTK apps. The level follows the DMS window opacity, text and icons stay opaque. Per-app switches and a bar pill with a pause. Writes the apps' own colour files, launchers in ~/.local/share/applications, a niri rule file, a matugen hook and user systemd units (a path unit, a daily timer and the verify service); every write is backed up and uninstalling from DMS puts the files back. Forced routes are on by default: for apps with no theme hook it compiles small C/C++ shims with gcc/g++ (pkg-config, Qt 6 moc) and LD_PRELOADs them, or injects a JS hook (which adds the glass CSS) into VSCodium and Feishin through a Node inspector on 127.0.0.1, random port, closed after injection (if closing fails it stays open on 127.0.0.1 while the app runs). Each Forced app is first launched by appglass-verify.service in a hidden headless session (gamescope, bwrap with no network, dbus-run-session, ffmpeg); without those tools Forced routes stay plain. Discord (Mod route, on by default once Vencord is installed): merges its keys into Vencord's settings.json, adds a theme file and, after a Discord update, re-runs the VencordInstallerCli-linux you put in ~/.local/share/appglass against Discord's app-* folder. Optional: gsettings, flatpak.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: appGlass
+- name: App Glass
+- author: lung595
+- compositors: niri
+- capabilities: daemon, dankbar-widget
+- dependencies: python3, jq, flock
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [dms-plugin](https://github.com/lung595/appGlass/tree/main/dms-plugin) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lung595/appGlass/master/docs/media/hero-v2.png)
+
+</details>
+
+
+
+
+
 #### [AudioFX](https://github.com/satoshoe-dev/dms-audiofx)
 
 Audio visualizer along a screen edge with eight styles, a glow that makes the bright spots of the wallpaper pulse to the music, and a round player disc desktop widget. By default cava only runs while something plays.
