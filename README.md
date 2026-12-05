@@ -12041,14 +12041,14 @@ Start, stop, and configure screen captures with gpu-screen-recorder on any Wayla
 
 Record screen or selected area using wf-recorder with configurable codec, framerate, quality, resolution, format and save path
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: screenRecorderX
 - name: Screen Recorder X
 - author: crowforkotlin
 - compositors: niri, hyprland, sway
 - capabilities: dankbar-widget
-- dependencies: wf-recorder, zenity
+- dependencies: wf-recorder, slurp, zenity, ffmpeg
 - distro: any
 
 
