@@ -4,6 +4,7 @@
   "capabilities": ["daemon"],
   "category": "utilities",
   "repo": "https://github.com/fredjunior54/dux-gotify-plugin",
+  "requires_dms": ">=2.1.2",
   "author": "fredjunior54",
   "description": "Live Gotify notifications and message history",
   "dependencies": ["qt6-websockets"],
