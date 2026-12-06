@@ -6,7 +6,7 @@
   "repo": "https://github.com/qedi-r/dms-haWeather",
   "author": "qedi-r",
   "description": "Weather provider using Home Assistant Forecast and Sensor components for the DMS weather panel",
-  "dependencies": ["python3"],
+  "dependencies": ["python >= 3.12"],
   "compositors": ["any"],
   "distro": ["any"],
   "screenshot": "https://raw.githubusercontent.com/qedi-r/dms-haWeather/master/screenshot.png",
