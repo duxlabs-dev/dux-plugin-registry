@@ -1,0 +1,13 @@
+{
+  "id": "gotify",
+  "name": "Gotify",
+  "capabilities": ["daemon"],
+  "category": "utilities",
+  "repo": "https://github.com/fredjunior54/dux-gotify-plugin",
+  "author": "fredjunior54",
+  "description": "Live Gotify notifications and message history",
+  "dependencies": ["qt6-websockets"],
+  "compositors": ["any"],
+  "distro": ["any"],
+  "screenshot": "https://raw.githubusercontent.com/fredjunior54/dux-gotify-plugin/v0.1.10/assets/screenshots/screenshot-central.jpg"
+}
