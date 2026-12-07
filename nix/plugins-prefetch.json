@@ -42,12 +42,12 @@
     "url": "https://github.com/jtcarrasco/audiobookshelf-player"
   },
   "acerSense": {
-    "date": "2026-07-29T01:04:56-03:00",
+    "date": "2026-12-06T13:49:23-03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-cTFirXSsZKcVA5eFN+eBHgKgm0Kuqe3B6vaL96oXjy8=",
+    "hash": "sha256-E5jzFpu4uJEtTsyQvDAjFHkDJyLE3XPRUWaB9SD7oJ4=",
     "leaveDotGit": false,
     "meta": {
       "author": "raphamzn",
@@ -71,10 +71,10 @@
       "screenshot": "https://raw.githubusercontent.com/raphamzn/dms-acer-sense/main/screenshot.png",
       "version": "1.2.1"
     },
-    "path": "/nix/store/jw9jq858fb35kil9pnw44sinbw302yq8-dms-acer-sense",
-    "rev": "f75a62bbe5c0e7772569d16e1dd05ec4e54a6f95",
+    "path": "/nix/store/yiv3zj9815mdph70cwmnrzvw9d33whyd-dms-acer-sense",
+    "rev": "a58a472ab27ece98eb2a1d6be188108b30e5d45d",
     "rootDir": "",
-    "sha256": "0bwg2ymgg2znxb0yvadf8ads00hyh7kkg1cp0casfr5cfjnn4cbi",
+    "sha256": "17m0zchgb0b6a78p7pf448kh6y8l4cqbr46c9qnr3f5qkcbg760k",
     "url": "https://github.com/raphamzn/dms-acer-sense"
   },
   "acerSensePro": {
@@ -233,12 +233,12 @@
     "url": "https://github.com/Crambeary/dms-aerox3-battery-widget"
   },
   "aiAssistant": {
-    "date": "2026-11-15T20:18:55-05:00",
+    "date": "2026-12-06T01:33:21-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-x6qhCQ+YJZJwg1IhB9/kWiuVqzMFKbH4Muqe5bfdvSI=",
+    "hash": "sha256-UQkiyePu6gqBQ5ZvES1ygxYDsEOTmzlgPJRs2Rn2yIc=",
     "leaveDotGit": false,
     "meta": {
       "author": "devnullvoid",
@@ -264,12 +264,12 @@
       "repo": "https://github.com/devnullvoid/dms-ai-assistant",
       "requires_dms": ">=1.4.0",
       "screenshot": "https://github.com/devnullvoid/dms-ai-assistant/blob/main/screenshots/AI_ASSISTANT_SCREENSHOT_CURRENT_1.png?raw=true",
-      "version": "1.9.0"
+      "version": "1.9.1"
     },
-    "path": "/nix/store/l2parvg3y2hlrj2qhgy87zswvf7jl745-dms-ai-assistant",
-    "rev": "cd7cee1590d5abcf0c2e83cc739abed4d145967e",
+    "path": "/nix/store/bf7675zshnkw6qdjzrn0p4lsdvlwbs3h-dms-ai-assistant",
+    "rev": "0826069c70e07cd4fc983bffbde8ddd3a9e879a4",
     "rootDir": "",
-    "sha256": "08mxvnvyb7pa6bwb2a856fmraasswkghf8ajhdq949cq1w4s3an7",
+    "sha256": "11y8yqcxjv4l7ih3k6wk8fq065l3f8ni2vwn8f0hmspfwg4j42ai",
     "url": "https://github.com/devnullvoid/dms-ai-assistant"
   },
   "aiOverviewControl": {
@@ -740,12 +740,12 @@
     "url": "https://github.com/kkolsut/ApodWallpaper"
   },
   "appGlass": {
-    "date": "2026-12-04T20:59:36+01:00",
+    "date": "2026-12-06T14:08:00+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-3OoX1SsSJzataKAroZYZaMRCKm0FhWIc8UnwvAjaZHo=",
+    "hash": "sha256-W44+Zqg1iX9QXW5p5akW2txlgKvQ2KavzBTzUNB+pk0=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -772,12 +772,12 @@
       "repo": "https://github.com/lung595/appGlass",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/appGlass/master/docs/media/hero-v2.png",
-      "version": "0.1.9"
+      "version": "0.1.10"
     },
-    "path": "/nix/store/j5z321z4df0nb28m7vi5kgymsnckwk7c-appGlass",
-    "rev": "e5beed510375fb8bfd1be03b79bf6e1a4018573c",
+    "path": "/nix/store/j2nqzfa4y926n8binnhx7a7lrv7v5paf-appGlass",
+    "rev": "dfd576ff1184f280796c2cce24c67f0ac92c869e",
     "rootDir": "",
-    "sha256": "0yk4v84brw29y4f65185dlm45i3836ba2ax0d2nkc9qj5gaigsnw",
+    "sha256": "0kd6gv851wqlrjpsdn6hmf06bp6s2slyasbfbm87z29mm1k3x3jv",
     "url": "https://github.com/lung595/appGlass"
   },
   "appMenuEditor": {
@@ -2675,12 +2675,12 @@
     "url": "https://github.com/Wang-Yang-source/niri-Duo"
   },
   "commandRunner": {
-    "date": "2026-10-03T03:38:18-04:00",
+    "date": "2026-12-06T01:33:22-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-EmYYvPvSwG7ELTgRS6tcVEqFgyk8uYiB491Gp7nkPvs=",
+    "hash": "sha256-3lIvO2Zr1l5TCFZV/AmnL7CiApb2JHA4OXLT5l/eSk0=",
     "leaveDotGit": false,
     "meta": {
       "author": "devnullvoid",
@@ -2700,12 +2700,12 @@
       "name": "Command Runner",
       "repo": "https://github.com/devnullvoid/dms-command-runner",
       "screenshot": "https://github.com/devnullvoid/dms-command-runner/blob/main/screenshot.png?raw=true",
-      "version": "1.4.2"
+      "version": "1.4.3"
     },
-    "path": "/nix/store/36w4bdsd7c65ixmkcgb9rz0j8i6nxk07-dms-command-runner",
-    "rev": "ea59490eede60d7dc87697b670f1eccc6ad54593",
+    "path": "/nix/store/nnxvv2rnlprgaqwx36ypli6vrv0h6sb8-dms-command-runner",
+    "rev": "15975a120e36788b072bfee43ebe3edff1502f4f",
     "rootDir": "",
-    "sha256": "1yrywjwsfinxwf0qif9w561qajjlbjmln49q5p26xh6jzfy1hrhj",
+    "sha256": "0kaavrgydlvj74w7097njq1a5c1glw4zqman119mxmkbcqxjylny",
     "url": "https://github.com/devnullvoid/dms-command-runner"
   },
   "controlD": {
@@ -8085,13 +8085,50 @@
     "sha256": "04vvmm08sb0dh4yx08sb4f5v9pqga4phkm7p1rdw8v81jlyp03xd",
     "url": "https://github.com/rollecode/dms-gpu-monitor"
   },
-  "hamqslPropagation": {
-    "date": "2026-07-04T00:28:51-04:00",
+  "haWeather": {
+    "date": "2026-12-06T09:51:19-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-WGbbTv3mAMIBpsg76Ro+cJqVX/gQOBZnMjry6MuHfIM=",
+    "hash": "sha256-J7Gwki3X6bTo3bUitJxqtWbK4HQnsqSpC9AVqB2IqUQ=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "qedi-r",
+      "capabilities": [
+        "weather-provider"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "python >= 3.12"
+      ],
+      "description": "Weather provider using Home Assistant Forecast and Sensor components for the DMS weather panel",
+      "distro": [
+        "any"
+      ],
+      "id": "haWeather",
+      "name": "Home Assistant Weather",
+      "repo": "https://github.com/qedi-r/dms-haWeather",
+      "requires_dms": ">=2.1.0",
+      "screenshot": "https://raw.githubusercontent.com/qedi-r/dms-haWeather/master/screenshot.png",
+      "version": "1.2.0"
+    },
+    "path": "/nix/store/var1zp9gn96smly3z9c3hb9b474kzsan-dms-haWeather",
+    "rev": "84b72257088824e4a8a004ceaf6648516e4c7f05",
+    "rootDir": "",
+    "sha256": "0i59i0fsh5fh1fls9ci7fkhclrmmdafb88mmvplb9sfp5n9b1c97",
+    "url": "https://github.com/qedi-r/dms-haWeather"
+  },
+  "hamqslPropagation": {
+    "date": "2026-12-06T01:33:23-05:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-6WTyGuiw5auZi/vtiDD104P6h9LVF7g5SqD1NxkA/Mc=",
     "leaveDotGit": false,
     "meta": {
       "author": "devnullvoid",
@@ -8114,12 +8151,12 @@
       "repo": "https://github.com/devnullvoid/dms-hamqsl-propagation",
       "requires_dms": ">=0.0.28",
       "screenshot": "https://raw.githubusercontent.com/devnullvoid/dms-hamqsl-propagation/main/screenshot.svg",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
-    "path": "/nix/store/4d6yw1h2r0q22c4g02p34skxcv50jq94-dms-hamqsl-propagation",
-    "rev": "92d57fd064869098530a6644b4416fe8d680e9f0",
+    "path": "/nix/store/5bsrchvxzbidsd2azffsdrkh68h3i5hg-dms-hamqsl-propagation",
+    "rev": "aba7fe52858884a684c1e6de994cb360556fd653",
     "rootDir": "",
-    "sha256": "10vwhz5yiwis69kicf0hz1grb6kh7qdfjfy8lq0w4076zm7dnrjq",
+    "sha256": "1izw00ckgxd098wvh5ymsa3zm0ykylq8ivgvifcsprdhx0dg4r79",
     "url": "https://github.com/devnullvoid/dms-hamqsl-propagation"
   },
   "handMirror": {
@@ -10005,12 +10042,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "mediaFrame": {
-    "date": "2026-05-07T00:23:14Z",
+    "date": "2026-12-06T11:29:01+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-mvZUHB6ZvqrPqOWd5FQgXSzqV68mlnGB669zJRHpu5c=",
+    "hash": "sha256-pGX6ZhaTyawBcncWZJjYrqqjoHkgMl0gAgFUkaN3ED0=",
     "leaveDotGit": false,
     "meta": {
       "author": "claymorwan",
@@ -10034,10 +10071,10 @@
       "screenshot": "https://codeberg.org/claymorwan/dms-plugins/raw/branch/master/mediaFrame/screenshot.png",
       "version": "1.5.0"
     },
-    "path": "/nix/store/8yv0cr9j1bwwn60wabsp98bcj2qd3g5n-dms-plugins",
-    "rev": "c0de20519e991a0cbf826da5618bc59127a2d4da",
+    "path": "/nix/store/6qkhqxg6gjk3rws26n8z49hal99j61an-dms-plugins",
+    "rev": "eb83c85217e2fc09070a81c85786db4de498d72c",
     "rootDir": "",
-    "sha256": "15xvx48jawxgxf0p35i6mxbylb2x41af97g5m37smglr3qf59xls",
+    "sha256": "0g8hfyir2m0108h5sci0g6ha7amfv2c685kpf80srjck2rkglrd4",
     "url": "https://codeberg.org/claymorwan/dms-plugins"
   },
   "mediaPlayer": {
@@ -10191,12 +10228,12 @@
     "url": "https://github.com/KadirJeager/dms-mini-desktop"
   },
   "mise": {
-    "date": "2026-11-12T13:22:09+01:00",
+    "date": "2026-12-06T18:19:14+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-+8LONPubBz6PQ4ZShF70UNVUHM42OeaxL1C8eRhINCs=",
+    "hash": "sha256-xXfb9vlgATsCgCE9h9f1/B2IQNN7VQfoKkrXZHYQMiE=",
     "leaveDotGit": false,
     "meta": {
       "author": "Villoh",
@@ -10222,12 +10259,12 @@
       "repo": "https://github.com/Villoh/dms-mise",
       "requires_dms": ">=1.6.2",
       "screenshot": "https://raw.githubusercontent.com/Villoh/dms-mise/main/preview/updates.png",
-      "version": "0.8.3"
+      "version": "0.8.4"
     },
-    "path": "/nix/store/dhksbcj40z49q4nli1rbq59b4mjnqsav-dms-mise",
-    "rev": "52d8ea5ed56a1a1a801200d6af1c09b3d68ca4ca",
+    "path": "/nix/store/ac9nl08kmm12g29n2151wfg602vhdzl2-dms-mise",
+    "rev": "e6558b18140e5f7b6d836f86846d14af6958d493",
     "rootDir": "",
-    "sha256": "0arl90c7kg2h5yqycf9nrqf59mahyig88ll68f7kw1wvzcscxhpv",
+    "sha256": "089j21v69msa5bl0fmbvsd08h7gwypbqfg91h013n0b0z7vdnxy5",
     "url": "https://github.com/Villoh/dms-mise"
   },
   "modemManager": {
@@ -16236,12 +16273,12 @@
     "url": "https://github.com/etidona/dms-web-popups"
   },
   "webSearch": {
-    "date": "2026-07-04T00:28:51-04:00",
+    "date": "2026-12-06T01:33:25-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-UqFgAjW2A75dtlvOZkq4Vv/v/DROoc/ouCXBaVlksPI=",
+    "hash": "sha256-epMVmRfYyOKKnhdPQqcnsogX0H7hv42FNhzGvgQCcZM=",
     "leaveDotGit": false,
     "meta": {
       "author": "devnullvoid",
@@ -16261,12 +16298,12 @@
       "name": "Web Search",
       "repo": "https://github.com/devnullvoid/dms-web-search",
       "screenshot": "https://github.com/devnullvoid/dms-web-search/blob/main/screenshot.png?raw=true",
-      "version": "1.4.0"
+      "version": "1.4.1"
     },
-    "path": "/nix/store/wxwpf08p69lla9aihsi86d2aj4y0jhb1-dms-web-search",
-    "rev": "821f5b437ea96739ce1cbc85ce324fb55e8884bb",
+    "path": "/nix/store/qqfm5h9vqwx7r9423vj8b98jrkx4khl7-dms-web-search",
+    "rev": "b4af103bb915c90eeb28a50de27389e461355a23",
     "rootDir": "",
-    "sha256": "1wmhcicnkh95p3lcz8af6kyfzzsnp156dkjvnrfvw0xn6l1618aj",
+    "sha256": "14vi082bxihw6s2qvgz1gv81g25j4ykl4kqpks5f5j6q2ycib4vs",
     "url": "https://github.com/devnullvoid/dms-web-search"
   },
   "webcamViewer": {
