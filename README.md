@@ -9672,6 +9672,36 @@ Monitor and display Home Assistant entity states in your status bar
 
 
 
+#### [Home Assistant Weather](https://github.com/qedi-r/dms-haWeather)
+
+Weather provider using Home Assistant Forecast and Sensor components for the DMS weather panel
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: haWeather
+- name: Home Assistant Weather
+- author: qedi-r
+- compositors: any
+- capabilities: weather-provider
+- dependencies: python >= 3.12
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/qedi-r/dms-haWeather/master/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Hoshi Calendar](https://github.com/TheDoukiDrift/hoshiCalendar)
 
 Read-only .ics calendar for the bar and desktop: local files and http(s)/webcal feeds, month grid, event markers and agenda. No backend or credentials.
