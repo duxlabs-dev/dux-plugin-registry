@@ -2601,12 +2601,12 @@
     "url": "https://github.com/mir4zul/codex-usage"
   },
   "colorPickerDms": {
-    "date": "2026-11-11T16:46:03-03:00",
+    "date": "2026-12-07T14:48:42-03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Y6DUdWHCk78tJQfcuM+9eJ4FXLdI5R/k4WC/GOPqrO0=",
+    "hash": "sha256-66Zs+f5AYQHmXWfLuxP/J+yxu4AkcCdG36CmkdPieo8=",
     "leaveDotGit": false,
     "meta": {
       "author": "bernardopg",
@@ -2632,10 +2632,10 @@
       "screenshot": "https://raw.githubusercontent.com/bernardopg/color-picker-dms/main/assets/screenshot.png",
       "version": "2.0.0"
     },
-    "path": "/nix/store/2iwvbjwk4fh5q4426lk7z0b7hzmf14kc-color-picker-dms",
-    "rev": "04ab9c4354f8e5fbe966eafc0f0264b7794ef719",
+    "path": "/nix/store/9ms9hqq3wy17qdkan9nj98w29ivliryd-color-picker-dms",
+    "rev": "3a00c985dcf7a960d4935b6b35390c38487a7d6a",
     "rootDir": "",
-    "sha256": "1vdcxbiiigv0w7j1zra8nxf0b7kqpp7vip074lnvz4y2c5sx9833",
+    "sha256": "13vswb9r39m0vx32fw14h2xv3v17zw9vpjv7bpk02qa0zvwnr9pb",
     "url": "https://github.com/bernardopg/color-picker-dms"
   },
   "combinedStatus": {
@@ -6108,12 +6108,12 @@
     "url": "https://github.com/Klievan/dms-jira"
   },
   "dmsLenovoBatterySettings": {
-    "date": "2026-10-30T13:49:11+01:00",
+    "date": "2026-12-07T09:34:53+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iRL4f2pT22+yWEWIvyA1jasf7vxxttiT907Xe64V2bk=",
+    "hash": "sha256-bJ/6F3wzoQNe8RMuq6MSGXCH3PT/27cOxxQknA3nsSY=",
     "leaveDotGit": false,
     "meta": {
       "author": "neoscaler",
@@ -6136,12 +6136,12 @@
       "name": "Lenovo Battery Settings",
       "repo": "https://github.com/neoscaler/dms-lenovo-battery-settings",
       "screenshot": "https://raw.githubusercontent.com/neoscaler/dms-lenovo-battery-settings/refs/heads/main/screenshot.png",
-      "version": "1.0.2"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/djv3kxlm7xr9709hkjbxb8ygjzwnrp5z-dms-lenovo-battery-settings",
-    "rev": "208dcc2dc732ce084085bd2e8b39bdb071ae1fe7",
+    "path": "/nix/store/qqlnl3442xi6znp9awcxa66mcnh76y4f-dms-lenovo-battery-settings",
+    "rev": "4dc528411a2c6e5872bad21b0df42d074ded07a4",
     "rootDir": "",
-    "sha256": "1ffr2np7pmsfyy9xidkizkp1zawd6lhbz225b2r6znskd9zzh4l9",
+    "sha256": "09miww6rq90lqw7bgnzzykf8fw0r2aisnbhky5g0789kghbzm7vc",
     "url": "https://github.com/neoscaler/dms-lenovo-battery-settings"
   },
   "dmsNothingX": {
@@ -13028,12 +13028,12 @@
     "url": "https://github.com/trashcat53/DesktopCorners-DuxLabs-QMS-Plugin.git"
   },
   "sathiAi": {
-    "date": "2026-11-30T18:50:20Z",
+    "date": "2026-12-07T18:53:30Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-np3nS5ym8ZRDxV+SXPw2hnSaELP7YeMoVWyEhCijLTw=",
+    "hash": "sha256-/1voBraj4NrrVsvB5yobwGvOyyxV147I/zQ1xVDJUWo=",
     "leaveDotGit": false,
     "meta": {
       "author": "SSingh44",
@@ -13054,12 +13054,12 @@
       "name": "Sathi.AI",
       "repo": "https://github.com/ss44/sathi.ai",
       "screenshot": "https://raw.githubusercontent.com/ss44/sathi.ai/refs/heads/master/assets/screenshot-01.png",
-      "version": "1.26.49"
+      "version": "1.26.50"
     },
-    "path": "/nix/store/z012215baz9ly7n9q614bqbgv991wnhr-sathi.ai",
-    "rev": "dc67835a22e51d57f1f5e184052174aff9013d44",
+    "path": "/nix/store/0jwns2fa8z1vk4j04m29ga0rab57jw2j-sathi.ai",
+    "rev": "3a2d5b80624e83b44c97c7982a4f6336752b66c5",
     "rootDir": "",
-    "sha256": "0g1dlcl8913callf6qgvnc89lx466vy5r4jzqm1r9wd6ki5yg7cy",
+    "sha256": "0sjir58cad9lzz48xmsm5k5wwsy03cmfghfbavmxmq53nq3fhnzz",
     "url": "https://github.com/ss44/sathi.ai"
   },
   "scratchpadHelper": {
