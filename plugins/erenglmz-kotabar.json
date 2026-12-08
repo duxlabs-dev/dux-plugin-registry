@@ -1,0 +1,15 @@
+{
+    "id": "kotaBar",
+    "name": "kotabar",
+    "capabilities": ["daemon", "dankbar-widget"],
+    "category": "monitoring",
+    "repo": "https://github.com/erenglmz/kotabar",
+    "path": "plugin",
+    "author": "erenglmz",
+    "description": "Claude and Codex usage limits (5-hour and weekly) on the bar, the Claude and Codex agents running in the background as a live tree, and a Claude Code usage grid per billing period. A Python helper reads Claude Code's and Codex's own logins read-only and queries only their usage endpoints (api.anthropic.com, chatgpt.com). It reads their local session logs, scans /proc for codex exec workers and, for an orphaned worker only, takes CLAUDE_CODE_SESSION_ID from its environment. It may run claude -p (no model call) to refresh an expiring Claude login, and codex app-server as a fallback for Codex. Writes only to ~/.local/state/kotabar and ~/.cache/kotabar; the optional Claude Code status line wrapper also writes $XDG_RUNTIME_DIR/claude-usage.json.",
+    "dependencies": ["python3", "claude (optional, Claude Code CLI)", "codex (optional, Codex CLI)"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/erenglmz/kotabar/main/assets/screenshot.png",
+    "requires_dms": ">=2.1.2"
+}
