@@ -273,12 +273,12 @@
     "url": "https://github.com/devnullvoid/dms-ai-assistant"
   },
   "aiOverviewControl": {
-    "date": "2026-12-03T13:32:36-03:00",
+    "date": "2026-12-08T20:00:00Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-wvd2z2Mf0bIFC6W66WbVRkN5y8E4c5kV1nbfZeQh3uE=",
+    "hash": "sha256-ir1tzkt6vcLz3141I/XSoUhUu4tL3olSWO1wZElAL9k=",
     "leaveDotGit": false,
     "meta": {
       "author": "Bernardo Gomes",
@@ -309,19 +309,19 @@
       "screenshot": "https://raw.githubusercontent.com/bernardopg/AiOverviewControl/main/screenshot.png",
       "version": "2.7.1"
     },
-    "path": "/nix/store/qbsdkxni1yzzfkk18liws313gwy590y9-AiOverviewControl",
-    "rev": "c453b39b72d37bfe1838e0412194f65178c5aae9",
+    "path": "/nix/store/zw82xpxyjhs4q9pv6iys9nh76s9kbxng-AiOverviewControl",
+    "rev": "180a126625426c303c0ed0bb6bd51a1f5438c6fd",
     "rootDir": "",
-    "sha256": "1qfy47j6bpvnsqarjwrqq75pjhs6smkfkfm51c2v5l8zcg7pdxy2",
+    "sha256": "1n9g814n8w7db198kpjbifxm8j51sbsj6dayvzrw5gbs9g76vgca",
     "url": "https://github.com/bernardopg/AiOverviewControl"
   },
   "aiQuotas": {
-    "date": "2026-12-01T01:25:24+01:00",
+    "date": "2026-12-08T18:14:45+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-FS7OIkbk/UAIahXOOjNbUf8OfH3Hk/9n0/8umw0MO/Y=",
+    "hash": "sha256-XF/P6ItKgQQ7SQ9XRpQWX0gaxK63oYuQr4vjcSyYbOo=",
     "leaveDotGit": false,
     "meta": {
       "author": "agneswd",
@@ -348,19 +348,19 @@
       "screenshot": "https://raw.githubusercontent.com/agneswd/dms-ai-quotas/main/assets/screenshot.png",
       "version": "2.0.0"
     },
-    "path": "/nix/store/9a1ylkmc8jmyxp7c313wyckirhilmr0r-dms-ai-quotas",
-    "rev": "19e997da9da8f523c6d92fa72af799fcb84b59bf",
+    "path": "/nix/store/nngjkvm7wi14n3pyp742bnaiw3l2x97v-dms-ai-quotas",
+    "rev": "e0af46c9fb5a5a9de8e0f6cf8a6f35d4b6e067f6",
     "rootDir": "",
-    "sha256": "1xiv1h6rnbpzsdkzz4y7gmy0xzsibcrkmkhmd8441zg48qicwbhm",
+    "sha256": "1skck0n73qwbmy88p8dpmv21lj2z2sa4cmqg94xh90aaiglcypsw",
     "url": "https://github.com/agneswd/dms-ai-quotas"
   },
   "aibou": {
-    "date": "2026-11-27T09:49:04+01:00",
+    "date": "2026-12-08T15:39:45+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-KAo5nLqMzAazhaqGintn6DSzWDujwT905xdgbeT6gUM=",
+    "hash": "sha256-jHD74ehqElA8zVphtm4/sRA6I4R0wiO8HN0ARjxRJ6A=",
     "leaveDotGit": false,
     "meta": {
       "author": "satoshoe",
@@ -384,14 +384,14 @@
       "name": "Aibou",
       "path": "dms-plugin",
       "repo": "https://github.com/satoshoe-dev/aibou",
-      "requires_dms": ">=1.6.1",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/aibou/main/docs/screenshot.png",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
-    "path": "/nix/store/5lzi7xnm41j797vx1mgm7iqj0a09dv41-aibou",
-    "rev": "c11c5d68951686e3ee52cecc8e97854539ee0d85",
+    "path": "/nix/store/cx1189qbrpi2gx223h30iigh4hb8ik0b-aibou",
+    "rev": "69b5d723d46bf07f1f19465efbdefed01bc11c07",
     "rootDir": "",
-    "sha256": "0hw1zbj6sq0pwxs3zhd37dcb6d78cxxqm1mahnrhdk4cpaf3j2i8",
+    "sha256": "1817a4y4c06x3jy27hklhhikl45i7xpbcqasrly504kax3hznw4c",
     "url": "https://github.com/satoshoe-dev/aibou"
   },
   "airQuality": {
@@ -944,12 +944,12 @@
     "url": "https://github.com/something1529-jpg/dms-audio-deck"
   },
   "audioFx": {
-    "date": "2026-10-27T09:58:35+01:00",
+    "date": "2026-12-08T16:15:25+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-N5hXQKVVy3/1VSD2FjHEPNzuiDpOyuV4cpPEUr8UP/I=",
+    "hash": "sha256-PTgfbAbi2jtJ6qIxTaqMu+OktF2HYdsKVNc+2EuL3OY=",
     "leaveDotGit": false,
     "meta": {
       "author": "satoshoe",
@@ -974,14 +974,14 @@
       "id": "audioFx",
       "name": "AudioFX",
       "repo": "https://github.com/satoshoe-dev/dms-audiofx",
-      "requires_dms": ">=1.6.1",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/dms-audiofx/main/assets/screenshot.png",
-      "version": "1.4.1"
+      "version": "1.4.4"
     },
-    "path": "/nix/store/i37g6sikzf5bryhdd4cg9inbyrjk3szq-dms-audiofx",
-    "rev": "34ec81b3551d2542eb631d496c8d19da6122a030",
+    "path": "/nix/store/ar38q9h4a586qx7572wwbwkhhabz54xv-dms-audiofx",
+    "rev": "095997dbc4a57c1e11d6936e5f9135b1d8d9bc75",
     "rootDir": "",
-    "sha256": "1wiz2jzm5i4kf9wfbjjf7a4fxp1wqhqidxi0apspzjsmlm05g61p",
+    "sha256": "1rnwid5xhgnpah5dnqc7bnsa9qxvijm4scd2x94kpnp20rn1yf1x",
     "url": "https://github.com/satoshoe-dev/dms-audiofx"
   },
   "audioInhibit": {
@@ -1453,12 +1453,12 @@
     "url": "https://github.com/arcatva/dms-battery-plus"
   },
   "bitwarden": {
-    "date": "2026-11-29T21:51:47+01:00",
+    "date": "2026-12-08T15:27:22+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-St10MB/NK40zHcXgtpjwg/SILh28CoTQ3Gtm44uhrf4=",
+    "hash": "sha256-CyNl+8jqPxrvqqX6MfUNNnos84KUcrsr22tJrk6WQLM=",
     "leaveDotGit": false,
     "meta": {
       "author": "coldi1337",
@@ -1486,10 +1486,10 @@
       "screenshot": "https://raw.githubusercontent.com/coldi1337/dms-bitwarden-cli/main/docs/screenshots/dms-vault-preview.png",
       "version": "1.12.0-dms.2"
     },
-    "path": "/nix/store/0hsd778lz9fb7qn7rz52vgxbipx1jzwj-dms-bitwarden-cli",
-    "rev": "a02025e50edaacc5fb4f5c6660891855be0b66fb",
+    "path": "/nix/store/0a5k2whhnbjmybqacnicr5bjf932r4xq-dms-bitwarden-cli",
+    "rev": "fae8cc8299d5fc382cf99f03f18d8bcfb0f1dc82",
     "rootDir": "",
-    "sha256": "1zmdl65y6rkbvk8882mw3lp8ix43y2cbdq653lrqsayd3wq79paa",
+    "sha256": "1cs0jr7awjbbvcmvnwllhbrjqyin1psk3ym5mbpilgzar3xna8qb",
     "url": "https://github.com/coldi1337/dms-bitwarden-cli"
   },
   "bongoCat": {
@@ -2289,12 +2289,12 @@
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-ClaudeUsageStats"
   },
   "clipShare": {
-    "date": "2026-09-20T17:50:42+02:00",
+    "date": "2026-12-09T02:50:04+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-pPrUHrFySSEx8trV8GrAoobW3nQSo6McL/4AmN5qyIo=",
+    "hash": "sha256-gA5fV73O37JmhOY22/bcrGahqv6FoxZuwXogcGDiP4I=",
     "leaveDotGit": false,
     "meta": {
       "author": "agneswd",
@@ -2324,10 +2324,10 @@
       "screenshot": "https://raw.githubusercontent.com/agneswd/dms-clipshare/main/assets/screenshot.png",
       "version": "1.5.1"
     },
-    "path": "/nix/store/qmcx2bsgpylzxj02ihdi2n1jy76hygjb-dms-clipshare",
-    "rev": "adeb249df9c470a12ac88fdbb76daf17531ee8da",
+    "path": "/nix/store/hsyy2scfzm3f2s69f5amcmzycm05dzx4-dms-clipshare",
+    "rev": "621f48569fbe1c4a222894042db010ec8399182f",
     "rootDir": "",
-    "sha256": "12n8dbg9h07y5wfa78qjfkgdd1m2q1mg1mfsy8qj2jbjn4gd9ym4",
+    "sha256": "10izw9h7083sq5p1d8w5zsma2rmcvkvdndp6hikb5pyfpmbmy3l0",
     "url": "https://github.com/agneswd/dms-clipshare"
   },
   "clipboardPlus": {
@@ -3392,12 +3392,12 @@
     "url": "https://github.com/luckjokerwang/dms-dankcalendar"
   },
   "dankChat": {
-    "date": "2026-11-20T12:28:54+01:00",
+    "date": "2026-12-08T15:28:12+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-zabpmvTUOZzkcDnEU1saSVVU/Ndjwiv6eRQgFoyemt0=",
+    "hash": "sha256-wrarGkp45m1TIE+WNQX2qwJcPYm0qzZs5sMQujTxSzA=",
     "leaveDotGit": false,
     "meta": {
       "author": "coldi1337",
@@ -3433,10 +3433,10 @@
       "screenshot": "https://raw.githubusercontent.com/coldi1337/DankChat/v0.6.0/docs/preview.png",
       "version": "0.6.3"
     },
-    "path": "/nix/store/jnvwk0wd7fhbr6fnhxysnysbpwab94c2-DankChat",
-    "rev": "2f28e2bf54ba3f02e10440af8ffc22875e273ed8",
+    "path": "/nix/store/r6i69l8x3bvd95s1kn68pss3dn7nn42z-DankChat",
+    "rev": "2f1d1faa334d9c7c9d7782b8f66697c045d9d371",
     "rootDir": "",
-    "sha256": "1pcsks61c80lg7x2phk3szy58ma939dm7i1rf3j9qfflyjdfk9nd",
+    "sha256": "0c2by4sbl463wrn3daxli4ymq0mbyq2kb5jg419nvrkq98dapdn2",
     "url": "https://github.com/coldi1337/DankChat"
   },
   "dankCleaner": {
@@ -6217,12 +6217,12 @@
     "url": "https://github.com/LouisKottmann/dms-pass"
   },
   "dmsProfiles": {
-    "date": "2026-10-27T10:38:17+01:00",
+    "date": "2026-12-08T16:15:05+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-uZNSTBiX64elxyGky3tq5Qa81fA439FaFhbF35Zyq4A=",
+    "hash": "sha256-8S+WILuNLsz74bURDZ02SnDRTbm1ZxC0CkshfWsSSwg=",
     "leaveDotGit": false,
     "meta": {
       "author": "satoshoe",
@@ -6241,14 +6241,14 @@
       "id": "dmsProfiles",
       "name": "Profiles",
       "repo": "https://github.com/satoshoe-dev/dms-profiles",
-      "requires_dms": ">=1.6.1",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/dms-profiles/main/assets/screenshot.png",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
-    "path": "/nix/store/mj8hykvkbq6p6ayha1vbk9z7d34jnvv5-dms-profiles",
-    "rev": "c75d1a51b10227931eba74725019661cfe4aade7",
+    "path": "/nix/store/9ppc57hy96drw397y5w4397shmj1h9av-dms-profiles",
+    "rev": "4f53a7a1f7e9e501a8fb52d6f6c6baeea06df49c",
     "rootDir": "",
-    "sha256": "105bfabdzi8n2rdd3prqy3avq1p5d9xwp911qyjqgswp316554xr",
+    "sha256": "022b29mps8ab1as10rxmp56x2w2a6sfhs4dmw7xwqbldpch9cbzi",
     "url": "https://github.com/satoshoe-dev/dms-profiles"
   },
   "dmsScreenshot": {
@@ -7081,12 +7081,12 @@
     "url": "https://github.com/iquantecho/enderpulse"
   },
   "enteAuth": {
-    "date": "2026-10-10T16:08:42+02:00",
+    "date": "2026-12-08T15:27:45+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-FUcRsOWXAqglYUBjIWAy2X66nBpRlSYzvICZIo28SWY=",
+    "hash": "sha256-xEJ8fMatgR/5ibuoAuJgQiGS70id6BhkjO6c4JMEN9I=",
     "leaveDotGit": false,
     "meta": {
       "author": "coldi1337",
@@ -7112,10 +7112,10 @@
       "screenshot": "https://raw.githubusercontent.com/coldi1337/DankAuth/main/preview/preview-en.png",
       "version": "0.4.0"
     },
-    "path": "/nix/store/jp238fczw2adhh3976rad6qj436y4nil-DankAuth",
-    "rev": "337ecd19729bafd372de09863ffa7b789a58c840",
+    "path": "/nix/store/j82151pgj9a5y88hjkpnfg7hid0lz7yp-DankAuth",
+    "rev": "61206a61c8c4279a34bbdd2a9556678b61f7a9c9",
     "rootDir": "",
-    "sha256": "0rj9pj6j56c0phrjd5ai3afblznr69h22qs0c4jsh0lpwnq12iqm",
+    "sha256": "1lip0j9y177fiij1is4x93pr48a2c3i05a5vi7wiz0ddqry7qhn4",
     "url": "https://github.com/coldi1337/DankAuth"
   },
   "ephemera": {
@@ -11709,12 +11709,12 @@
     "url": "https://github.com/3DTreeDee/openrgb-theme-sync"
   },
   "orangedeck": {
-    "date": "2026-10-27T10:50:23+01:00",
+    "date": "2026-12-08T06:38:57-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-yZQI2Q3p6If2lYloSkdwdEg6wh43lpiHXva+rlAurcA=",
+    "hash": "sha256-jOSdtXYxaLKx2q0N10nBHKAQEiZNEQARqR3mSMREZbA=",
     "leaveDotGit": false,
     "meta": {
       "author": "satoshoe",
@@ -11738,14 +11738,14 @@
       "id": "orangedeck",
       "name": "OrangeDeck Bitcoin Dashboard",
       "repo": "https://github.com/orangedeck-dev/dms-plugin",
-      "requires_dms": ">=1.5.0",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/orangedeck-dev/dms-plugin/main/assets/screenshot.png",
       "version": "1.3.2"
     },
-    "path": "/nix/store/k30kx9ff0b5babmp2mck2qvdm0rgxnrp-dms-plugin",
-    "rev": "4ad80077b41ca4d2772d4d0db2688f64b24dac5f",
+    "path": "/nix/store/8azra6rxw2hpqbx7sziqrfcddz6jirwq-dms-plugin",
+    "rev": "7b16071eb86d256489ec3a6430374208d2f7b4a1",
     "rootDir": "",
-    "sha256": "1h5d5r8axgpnbs3ri5ip3v13lj3lf13lls49jpv8gs791pchi569",
+    "sha256": "1c358k24irhxm48h04ad4q91180wq54xf3ddvaqv4s1ifssrvr4c",
     "url": "https://github.com/orangedeck-dev/dms-plugin"
   },
   "orbitBluetooth": {
@@ -12227,12 +12227,12 @@
     "url": "https://github.com/muadzmo/prayertimes"
   },
   "prayerTimesEnhanced": {
-    "date": "2026-11-25T19:53:46+02:00",
+    "date": "2026-12-08T21:55:07+02:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-b5bjAPVQzQJlYL/j2sXsDTGIjvHv+EFSPL1WnUTx0vs=",
+    "hash": "sha256-6zjMs9m+cbYAwn7wiyt3iUswiAH/HJ5sxqpUzz7P7ss=",
     "leaveDotGit": false,
     "meta": {
       "author": "Amr Khaled Ahmed",
@@ -12259,12 +12259,12 @@
       "repo": "https://github.com/Amr-Khaled-Ahmed/dms-prayer-times",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/Amr-Khaled-Ahmed/dms-prayer-times/main/assets/prayer-times-dashboard.png",
-      "version": "1.8.0"
+      "version": "1.9.1"
     },
-    "path": "/nix/store/db0dqrda7p6acmmsl4kxblykhsqchfdy-dms-prayer-times",
-    "rev": "f717efd0224dc4b9d3468afa019b3ce20c67d111",
+    "path": "/nix/store/zqf725v0yhcdp43p5r61ly9hjwvbfiki-dms-prayer-times",
+    "rev": "0b8a50cbf5ba599d95c704c7a4123e5dd80452d9",
     "rootDir": "",
-    "sha256": "1yyjy529smmx7i943y7gy678hc8dxk2xmqxzc1jh5kahyl0f75kg",
+    "sha256": "1jzfrwzcym5aqrn9w77z06430jw9fwmqpw3yq80bcwdyv6rwqf7b",
     "url": "https://github.com/Amr-Khaled-Ahmed/dms-prayer-times"
   },
   "presentationHub": {
@@ -12950,12 +12950,12 @@
     "url": "https://github.com/lucianosrp/DmsRogControl"
   },
   "roon": {
-    "date": "2026-12-04T17:36:30+09:00",
+    "date": "2026-12-09T03:03:01+09:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-5JS/GAC7AlDaMcyszmW0ABjGtw/RgEUoUB4u5t3E1+o=",
+    "hash": "sha256-sPkqTdXF2W3sDhKs/kDkkcnqNrUBhMsLZ8ezyGAKhWM=",
     "leaveDotGit": false,
     "meta": {
       "author": "Noa Himesaka",
@@ -12984,12 +12984,12 @@
       "repo": "https://github.com/NoaHimesaka1873/dms-plugin-roon",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/NoaHimesaka1873/dms-plugin-roon/refs/heads/senpai/screenshots/popout.png",
-      "version": "0.4.0"
+      "version": "0.5.0"
     },
-    "path": "/nix/store/gnvcl1j0nrllgh854qdn8fv9isgysgjf-dms-plugin-roon",
-    "rev": "69a8e10bb39a54251a40c6bb45e5fc069585a0f5",
+    "path": "/nix/store/ky7mifbnwarcza535mpq7fsg9b1h1d22-dms-plugin-roon",
+    "rev": "b5c7c2678844d896abb2e4a51f30c715bac1fc01",
     "rootDir": "",
-    "sha256": "1snpqkfycbhya0l4b06i1yvwc600nijwxb6c67d500mv00cbz574",
+    "sha256": "0qw519hcicy7cw5wp101nlvfmjciwi0gxb0j1vn6vnf5sm6jmydh",
     "url": "https://github.com/NoaHimesaka1873/dms-plugin-roon"
   },
   "roundedCorners": {
@@ -13455,12 +13455,12 @@
     "url": "https://github.com/pcmid/dms-screenshot-plus"
   },
   "sessionEdge": {
-    "date": "2026-10-27T09:58:35+01:00",
+    "date": "2026-12-08T12:39:45+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-vie/W4hfp0VIk9TYs6tgsGuChsb7b9FOHLKnHpgcilk=",
+    "hash": "sha256-Z+t9XA7wt00aCvi9sEEVhNva2sIOhdLZya0BUHvGmqU=",
     "leaveDotGit": false,
     "meta": {
       "author": "satoshoe",
@@ -13479,14 +13479,14 @@
       "id": "sessionEdge",
       "name": "SessionEdge",
       "repo": "https://github.com/satoshoe-dev/dms-sessionedge",
-      "requires_dms": ">=1.6.1",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/dms-sessionedge/main/assets/screenshot.png",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
-    "path": "/nix/store/ksvgar9ndc5zs8l64j6lfkq5f4hwis1c-dms-sessionedge",
-    "rev": "f5d09467e60a78630236577fde534057d0e38181",
+    "path": "/nix/store/c0zf2y5h8c7s8ax2b57ghq7mp9bhbr7b-dms-sessionedge",
+    "rev": "c1295ddcd047303b135e4a030d0ce81bdebaf958",
     "rootDir": "",
-    "sha256": "0nca3jc1x9xj3i7d2vzvqs384sxhc2mv7n6ljd44b9szi1dvy9xy",
+    "sha256": "19csqrxm00ddr7cx518fqbddmnw42m0v1ggq18d4vdzh1rf7vsv7",
     "url": "https://github.com/satoshoe-dev/dms-sessionedge"
   },
   "shazam": {
@@ -15510,12 +15510,12 @@
     "url": "https://github.com/psyreactor/dms-voxtype"
   },
   "voxtypeActivityOverlay": {
-    "date": "2026-12-01T01:26:50+01:00",
+    "date": "2026-12-08T23:08:17+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-+K7L8Shvilop6S2yAGQmx+GX+HwzVHU1lkYE4tDGOPY=",
+    "hash": "sha256-wC9/sb19hQ4w5hL9eH6ZowFHv3Mmkk9KA8HlVbSIxu8=",
     "leaveDotGit": false,
     "meta": {
       "author": "agneswd",
@@ -15540,10 +15540,10 @@
       "screenshot": "https://raw.githubusercontent.com/agneswd/dms-voxtype-activity-overlay/main/assets/screenshot-pill.png",
       "version": "1.3.1"
     },
-    "path": "/nix/store/k4av21bcn999pybymw4s767yc4brp4pb-dms-voxtype-activity-overlay",
-    "rev": "63a04a455708a20b93c6152fd29f1e4b6525d720",
+    "path": "/nix/store/ljhm6m91a02wbi01rh40jb4577l9pqb0-dms-voxtype-activity-overlay",
+    "rev": "44fa45f7a7ac3334fecfb8223a0c49f8031e64d3",
     "rootDir": "",
-    "sha256": "1xiqqv8f4126jqspam1kgkw9gqf74rj01cidx4lmm2kg53qwpbpq",
+    "sha256": "1vy6i2s5brf10d54z4i6ffzlf0d3k5z7iz8jwqq0x1bxpnqpyby0",
     "url": "https://github.com/agneswd/dms-voxtype-activity-overlay"
   },
   "voxtypeOverlay": {
@@ -15821,12 +15821,12 @@
     "url": "https://github.com/alicercedigital/wallhaven-carousel"
   },
   "wallpaperBing": {
-    "date": "2026-11-04T09:14:58+01:00",
+    "date": "2026-12-08T17:16:29+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-xxe26LKrSgDKwwQM4SxaaQJodMZMh0cTzpHD2TYXjd8=",
+    "hash": "sha256-4bfD1wde4Fa4uFU3HkFZdIwUDw6L9w+31ysAs8Ir0NM=",
     "leaveDotGit": false,
     "meta": {
       "author": "maxb",
@@ -15851,21 +15851,21 @@
       "name": "Wallpaper of the Day",
       "repo": "https://github.com/max72bra/DankPluginBingWallpaper",
       "screenshot": "https://raw.githubusercontent.com/max72bra/DankPluginBingWallpaper/refs/heads/main/screenshot.png",
-      "version": "1.5.9"
+      "version": "1.6.0"
     },
-    "path": "/nix/store/gjnh7fn0ygi1f4s3ddj87z8b43fs97sj-DankPluginBingWallpaper",
-    "rev": "143b473a4680dd8485279b5845a09c679de61c71",
+    "path": "/nix/store/6b8h7y8y19wgidzp8j8lnpxs7d0mwjbv-DankPluginBingWallpaper",
+    "rev": "60987d1ba7d205ec8d69ea437b0045a40c7cd673",
     "rootDir": "",
-    "sha256": "1pwd2wvdkhwirq9lg1scqrs6h0k9b8nf2304qg500jmbnblbc5y7",
+    "sha256": "1lyh5g1b601bsyvhzxwb1q7i933lb50iwdsmp2w5dq2y0zbw7dz1",
     "url": "https://github.com/max72bra/DankPluginBingWallpaper"
   },
   "wallpaperBingWidget": {
-    "date": "2026-10-25T00:28:36+02:00",
+    "date": "2026-12-08T17:30:48+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-q2pufleIJaB3PvDXH1cZ0wkez8L9qzzwSodKaRxTi4o=",
+    "hash": "sha256-As1CPrHtL4+YCZo1UPu3XPcOaifnEiVB9wSHxSWXOV4=",
     "leaveDotGit": false,
     "meta": {
       "author": "maxb",
@@ -15887,12 +15887,12 @@
       "name": "Wallpaper of the Day (Widget)",
       "repo": "https://github.com/max72bra/DankPluginBingWallpaperWidget",
       "screenshot": "https://raw.githubusercontent.com/max72bra/DankPluginBingWallpaperWidget/refs/heads/main/screenshot.png",
-      "version": "2.0.0"
+      "version": "2.1.0"
     },
-    "path": "/nix/store/cqw80lxysndcbl2sq722d6lcajv39mhy-DankPluginBingWallpaperWidget",
-    "rev": "855d266ab8c4a74a3f80ddee9298c63b17d280ad",
+    "path": "/nix/store/ddcdbgxlhc8bqvjvnfn293c7ndnfmq0h-DankPluginBingWallpaperWidget",
+    "rev": "4f1b68b067e86173ae03bffff66d0ceea26f4a82",
     "rootDir": "",
-    "sha256": "12lbacf6jjl79bq3razxqb7iw2fk35bizmzh7rvs09c8axz6wsmb",
+    "sha256": "0pirjwjwb1q4yx0ja4p74xm0xxswnzxm0dcs16c8ybzdn4z45k82",
     "url": "https://github.com/max72bra/DankPluginBingWallpaperWidget"
   },
   "wallpaperByWorkspace": {
@@ -16679,12 +16679,12 @@
     "url": "https://github.com/szabolcsf/dms-world-clock-multi"
   },
   "xrayWallpaper": {
-    "date": "2026-10-27T09:58:35+01:00",
+    "date": "2026-12-08T12:39:44+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-kNXxmB8u/XfAJiBEbdodIvHbo5iNV+wcXt07Nt85JmU=",
+    "hash": "sha256-7CH3Azm966aN6j7QATloaFRp64nvbTkgu9fknDch2OQ=",
     "leaveDotGit": false,
     "meta": {
       "author": "satoshoe",
@@ -16703,14 +16703,14 @@
       "id": "xrayWallpaper",
       "name": "Xray Wallpaper",
       "repo": "https://github.com/satoshoe-dev/dms-xray-wallpaper",
-      "requires_dms": ">=1.6.1",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/dms-xray-wallpaper/main/assets/screenshot.png",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
-    "path": "/nix/store/53rzj0mqgdj7z3qw5s78wjb6x8c0j912-dms-xray-wallpaper",
-    "rev": "41fcc4ce6fff0edb50d614c7198b5d95e9711563",
+    "path": "/nix/store/wgy0lrg51kw9mc2qqxbl8z28h7yqp8qv-dms-xray-wallpaper",
+    "rev": "e7b8249fa743d2a6acbe37bba6ce2c07251a6778",
     "rootDir": "",
-    "sha256": "0r9677gkcfyxbqffqmwdk2ixpw923pd6si104v07gz9f3ycg3mch",
+    "sha256": "1r6q44vrrr6ppch3jvggi7mnjm38d0wh3l1yxa6sdsxx741zf8gc",
     "url": "https://github.com/satoshoe-dev/dms-xray-wallpaper"
   },
   "zerotierManager": {
