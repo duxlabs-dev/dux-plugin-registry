@@ -7,7 +7,7 @@
     "category": "system",
     "repo": "https://github.com/X-Treadway-X/hyprMinimizeTray",
     "author": "Treadway",
-    "description": "Minimize Hyprland windows to a special workspace and restore them by clicking their dimmed icons in DankBar.",
+    "description": "Minimize and restore Hyprland windows through DankBar. Requires Hyprland 0.55+ with Lua configuration. Run install/install.sh to install the helper scripts to ~/.local/bin, then manually configure a keybind.",
     "dependencies": [
         "hyprctl",
         "jq"
@@ -18,5 +18,6 @@
     "distro": [
         "any"
     ],
+    "requires_dms": ">=1.6.0",
     "screenshot": "https://raw.githubusercontent.com/X-Treadway-X/hyprMinimizeTray/main/screenshots/hypr-minimize-tray.png"
 }
