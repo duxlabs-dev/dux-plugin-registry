@@ -16,5 +16,5 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/dms-profiles/main/assets/screenshot.png",
-    "requires_dms": ">=1.6.1"
+    "requires_dms": ">=2.0.0"
 }
