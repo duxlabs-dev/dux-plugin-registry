@@ -9542,6 +9542,36 @@ Popout translation widget for DankMaterialShell bar. Select text, click the tran
 
 
 
+#### [Gotify](https://github.com/fredjunior54/dux-gotify-plugin)
+
+Live Gotify notifications and message history
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: gotify
+- name: Gotify
+- author: fredjunior54
+- compositors: any
+- capabilities: daemon
+- dependencies: qt6-websockets
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/fredjunior54/dux-gotify-plugin/v0.1.10/assets/screenshots/screenshot-central.jpg)
+
+</details>
+
+
+
+
+
 #### [Hand Mirror](https://github.com/hthienloc/dms-plugins)
 
 Cozy camera preview with digital zoom, snapshots, and a pinnable floating window.
