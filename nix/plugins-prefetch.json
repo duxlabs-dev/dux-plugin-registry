@@ -7713,12 +7713,12 @@
     "url": "https://github.com/maxlen727/DMS-GitHub_HeatMap_Plus"
   },
   "githubHeatmapRevive": {
-    "date": "2026-12-03T22:21:26+05:30",
+    "date": "2026-12-09T09:42:02+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-EBgW/NTdUjGs/ApkHHN27v8KdMGsVyrg4WagWkZEwYY=",
+    "hash": "sha256-2lJOYqOjJHZ3Elt0O5IaV1nEn0dRUJgc+4+3OBp9VRI=",
     "leaveDotGit": false,
     "meta": {
       "author": "JDKamalakar",
@@ -7747,12 +7747,12 @@
       "screenshot": "https://raw.githubusercontent.com/JDKamalakar/DMS-GitHub_HeatMap/refs/heads/main/assets/POP_Up-UI.png",
       "settings": "./HeatMapSettings.qml",
       "type": "widget",
-      "version": "2.2.2"
+      "version": "2.2.3"
     },
-    "path": "/nix/store/jzg2kj1pnjnqrzw4vn7z7flbdknl1rry-DMS-GitHub_HeatMap",
-    "rev": "d8b07f577685218cb903f93307f0879265a951ed",
+    "path": "/nix/store/0rvjkbcm38ll93v6ml38rxgz4124xgdw-DMS-GitHub_HeatMap",
+    "rev": "ebe03715ce761f15e0eacaee77c1b5c9e7cbe5dd",
     "rootDir": "",
-    "sha256": "11n18i35m836w7h2lmxcq5s0mzzffrriqr0azjn32lnxsky1c60h",
+    "sha256": "04jmgld3idwgzcf9hl2i8ygw8nap3a93nx2v29vpc953ldi4wlns",
     "url": "https://github.com/JDKamalakar/DMS-GitHub_HeatMap"
   },
   "githubHub": {
@@ -8570,6 +8570,44 @@
     "rootDir": "",
     "sha256": "0s7c2ph39alfr76x015adqpwia5rpp7j24z29z155xbh95hih7pl",
     "url": "https://github.com/hthienloc/dms-plugins"
+  },
+  "hyprMinimizeTray": {
+    "date": "2026-12-08T23:42:16-05:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-8tcvbmovScX4Dfl4UGJYLGf1QLex/YDOrS6ahdBWnp4=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Treadway",
+      "capabilities": [
+        "dankbar-widget"
+      ],
+      "category": "system",
+      "compositors": [
+        "hyprland"
+      ],
+      "dependencies": [
+        "hyprctl",
+        "jq"
+      ],
+      "description": "Minimize and restore Hyprland windows through DankBar. Requires Hyprland 0.55+ with Lua configuration. Use the bundled scripts and configure a keybind manually.",
+      "distro": [
+        "any"
+      ],
+      "id": "hyprMinimizeTray",
+      "name": "Hypr Minimized Windows (Bar)",
+      "repo": "https://github.com/X-Treadway-X/hyprMinimizeTray",
+      "requires_dms": ">=1.6.0",
+      "screenshot": "https://raw.githubusercontent.com/X-Treadway-X/hyprMinimizeTray/main/screenshots/hypr-minimize-tray.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/7fmln5y5y8h6bddqbgjlm3yxzvz2y3pc-hyprMinimizeTray",
+    "rev": "0ec109321703c4920ef2c43e5b9fc055dbd5b8f2",
+    "rootDir": "",
+    "sha256": "17lyav88b6ifmp781zdinx0garrcb1i50y7r1pwcaj9gd9p2zmzj",
+    "url": "https://github.com/X-Treadway-X/hyprMinimizeTray"
   },
   "hyprSubmap": {
     "date": "2026-10-08T10:36:48+02:00",
@@ -9399,12 +9437,12 @@
     "url": "https://github.com/sgtaziz/dms-wallpaperengine"
   },
   "liveChartSchedule": {
-    "date": "2026-12-03T22:25:51+05:30",
+    "date": "2026-12-09T12:42:05+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-xL+HTLAHzIEIfkIw992Ly+0YDOyGsgGg3WaED9AdFUU=",
+    "hash": "sha256-8BsjEFMUCS2lAS2guwXtKdIplQkbiURpKNXZHgA9DV4=",
     "leaveDotGit": false,
     "meta": {
       "author": "JDKamalakar",
@@ -9436,12 +9474,12 @@
       "screenshot": "https://raw.githubusercontent.com/JDKamalakar/DMS-LiveChart.me/refs/heads/main/assets/POP-Up_UI.png",
       "settings": "./LiveChartSettings.qml",
       "type": "widget",
-      "version": "3.0.2"
+      "version": "3.0.3"
     },
-    "path": "/nix/store/6ryqqvdjabg6qdr636l9nzjjffkx0jsk-DMS-LiveChart.me",
-    "rev": "6bc287a1679fc0f8ac70632b1c61c8ac82a37bd6",
+    "path": "/nix/store/9kg63qycgx4klwh6jh2x3aq7r0np0n0z-DMS-LiveChart.me",
+    "rev": "0893e0146aff51b3456ac0ce0476899859135cb5",
     "rootDir": "",
-    "sha256": "0i8m3p80z136vnh03cl6xh61ivfbigfzfc22gq483k07n168ggy4",
+    "sha256": "0phd7l01xnfm51ll928v16ajkli9xl2vp81d06jjs28lac8266zh",
     "url": "https://github.com/JDKamalakar/DMS-LiveChart.me"
   },
   "liveLyrics": {
@@ -12228,12 +12266,12 @@
     "url": "https://github.com/Daniel-42-z/dms-power-usage"
   },
   "prayerTimes": {
-    "date": "2026-09-12T01:00:06+07:00",
+    "date": "2026-12-09T14:29:02+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-E6i2I0BRCxj3lLbRRODrMDytK6uRnvFwcVqxPZA0v/8=",
+    "hash": "sha256-DWYLGFuIEVYgy7HTdH2aQ4TlEkWKl6eJaI+SlF2ifFo=",
     "leaveDotGit": false,
     "meta": {
       "author": "muadz",
@@ -12257,10 +12295,10 @@
       "screenshot": "https://raw.githubusercontent.com/muadzmo/prayertimes/refs/heads/main/screenshot.png",
       "version": "1.1.0"
     },
-    "path": "/nix/store/mcy44z4mjva97va6nwgilmsbfibfkfpd-prayertimes",
-    "rev": "d9ee1b1d51152b1d9ae792281d8e6a9a7f39a86a",
+    "path": "/nix/store/xs2j427amwbd71z4vjkdjsi032p02x5y-prayertimes",
+    "rev": "c2ceffb6b99c4dabf50e4a8e8fe618293d0251b9",
     "rootDir": "",
-    "sha256": "1zxz6j83vcasf5qg37limcmssg1hxgh49ldnjkvih2si80ivda0k",
+    "sha256": "0nkwl9fr94lgd24sg5wa8l9fb123k9yp9lxirch5c4c8bcc0nrhd",
     "url": "https://github.com/muadzmo/prayertimes"
   },
   "prayerTimesEnhanced": {
