@@ -116,7 +116,7 @@ Sets NASA's Astronomy Picture of the Day as your wallpaper and refreshes it dail
 
 Control Center tile and settings for Aibou, small companions that live behind your windows on niri and dance, climb and play. The companion itself is cloned and linked from the same repository; its README lists what it watches, what the optional chat sends, and the optional tools (claude, playerctl, cava, grim and others).
 
-<strong>requires DMS version</strong>: <em>>=1.6.1</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: aibou
 - name: Aibou
@@ -186,7 +186,7 @@ Translucent glass backgrounds for desktop apps on niri: terminals, GTK3, GTK4, Q
 
 Audio visualizer along a screen edge with eight styles, a glow that makes the bright spots of the wallpaper pulse to the music, and a round player disc desktop widget. By default cava only runs while something plays.
 
-<strong>requires DMS version</strong>: <em>>=1.6.1</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: audioFx
 - name: AudioFX
@@ -706,7 +706,7 @@ Syncs your DankMaterialShell theme colors with RGB hardware via OpenRGB. Watches
 
 Save the look of the shell (theme, accent, light or dark, wallpaper, bars, frame, transparency, desktop widgets) as profiles and switch between them with an animated transition. The picker has four views, among them a carousel and a honeycomb grid.
 
-<strong>requires DMS version</strong>: <em>>=1.6.1</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dmsProfiles
 - name: Profiles
@@ -1166,7 +1166,7 @@ CRT panel that types out Serial Experiments Lain quotes over scanlines, with an 
 
 Two wallpapers on top of each other: around the pointer the upper one has a soft hole that shows the picture underneath. Follows the pointer on the desktop, and a peek mode opens a round view above the windows.
 
-<strong>requires DMS version</strong>: <em>>=1.6.1</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: xrayWallpaper
 - name: Xray Wallpaper
@@ -3248,7 +3248,7 @@ Track AI usage limits via opentracker CLI
 
 Live view of the Bitcoin mempool: the latest block in the middle, the mempool as a pile below, new transactions raining in from above. Feed, clock, miner, market and explorer views. Data comes from mempool.space or a mempool instance you set, the market view also from Binance, OKX and Bybit. Starts the optional OrangeDeck service if it is installed.
 
-<strong>requires DMS version</strong>: <em>>=1.5.0</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: orangedeck
 - name: OrangeDeck Bitcoin Dashboard
@@ -5958,7 +5958,7 @@ Turn off monitors from DankBar or Control Center.
 
 Session actions (lock, suspend, log out, reboot, power off, restart shell) in a slim strip that slides out of the DMS frame when you hover a screen edge. Actions that end the session need a click and hold.
 
-<strong>requires DMS version</strong>: <em>>=1.6.1</em>
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: sessionEdge
 - name: SessionEdge
