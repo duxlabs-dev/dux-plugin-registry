@@ -17,5 +17,6 @@
     ],
     "distro": [
         "any"
-    ]
+    ],
+    "screenshot": "https://raw.githubusercontent.com/X-Treadway-X/hyprMinimizeTray/main/screenshots/hypr-minimize-tray.png"
 }
