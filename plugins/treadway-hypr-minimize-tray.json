@@ -1,0 +1,23 @@
+{
+    "id": "hyprMinimizeTray",
+    "name": "Hypr Minimized Windows (Bar)",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "system",
+    "repo": "https://github.com/X-Treadway-X/hyprMinimizeTray",
+    "author": "Treadway",
+    "description": "Minimize and restore Hyprland windows through DankBar. Requires Hyprland 0.55+ with Lua configuration. Use the bundled scripts and configure a keybind manually.",
+    "dependencies": [
+        "hyprctl",
+        "jq"
+    ],
+    "compositors": [
+        "hyprland"
+    ],
+    "distro": [
+        "any"
+    ],
+    "requires_dms": ">=1.6.0",
+    "screenshot": "https://raw.githubusercontent.com/X-Treadway-X/hyprMinimizeTray/main/screenshots/hypr-minimize-tray.png"
+}
