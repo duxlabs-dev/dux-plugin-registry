@@ -7,7 +7,7 @@
     "category": "system",
     "repo": "https://github.com/X-Treadway-X/hyprMinimizeTray",
     "author": "Treadway",
-    "description": "Minimize and restore Hyprland windows through DankBar. Requires Hyprland 0.55+ with Lua configuration. Run install/install.sh to install the helper scripts to ~/.local/bin, then manually configure a keybind.",
+    "description": "Minimize and restore Hyprland windows through DankBar. Requires Hyprland 0.55+ with Lua configuration. Use the bundled scripts and configure a keybind manually.",
     "dependencies": [
         "hyprctl",
         "jq"
