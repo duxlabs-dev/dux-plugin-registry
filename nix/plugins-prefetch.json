@@ -8049,6 +8049,43 @@
     "sha256": "1pmih0p54cpdcx4rvh11gnm62kqa4zmpgjxrp9njim16s9a277kh",
     "url": "https://github.com/beobcode/goodwe-solar-dms"
   },
+  "gotify": {
+    "date": "2026-12-07T12:59:06-03:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-lK72jk/yCWdQ9U9lb+JoJj35Ze1lcf34zJCzyNbGGik=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "fredjunior54",
+      "capabilities": [
+        "daemon"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "qt6-websockets"
+      ],
+      "description": "Live Gotify notifications and message history",
+      "distro": [
+        "any"
+      ],
+      "id": "gotify",
+      "name": "Gotify",
+      "repo": "https://github.com/fredjunior54/dux-gotify-plugin",
+      "requires_dms": ">=2.1.2",
+      "screenshot": "https://raw.githubusercontent.com/fredjunior54/dux-gotify-plugin/v0.1.10/assets/screenshots/screenshot-central.jpg",
+      "version": "0.1.21"
+    },
+    "path": "/nix/store/8md8cfizn5gm6b2cf8w3ixa1rxx9s08d-dux-gotify-plugin",
+    "rev": "4c99006e7a909e9c3f02a95b4030f70c6d35243f",
+    "rootDir": "",
+    "sha256": "0a8sqvbcicwhrkwgswb5xmjzjg96d3i6yragym86f2gj9y7gdbll",
+    "url": "https://github.com/fredjunior54/dux-gotify-plugin"
+  },
   "gpuMonitor": {
     "date": "2026-10-10T15:30:31+03:00",
     "deepClone": false,
