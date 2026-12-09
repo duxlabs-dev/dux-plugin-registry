@@ -5549,6 +5549,36 @@ Monitor Framework Laptop fan status and switch fw-fanctrl strategies from DankBa
 
 
 
+#### [Hypr Minimized Windows (Bar)](https://github.com/X-Treadway-X/hyprMinimizeTray)
+
+Minimize and restore Hyprland windows through DankBar. Requires Hyprland 0.55+ with Lua configuration. Use the bundled scripts and configure a keybind manually.
+
+<strong>requires DMS version</strong>: <em>>=1.6.0</em>
+
+- id: hyprMinimizeTray
+- name: Hypr Minimized Windows (Bar)
+- author: Treadway
+- compositors: hyprland
+- capabilities: dankbar-widget
+- dependencies: hyprctl, jq
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/X-Treadway-X/hyprMinimizeTray/main/screenshots/hypr-minimize-tray.png)
+
+</details>
+
+
+
+
+
 #### [IP Indicator](https://github.com/hthienloc/dms-plugins)
 
 Display public IP address, ISP, and location with a privacy-focused toggle.
