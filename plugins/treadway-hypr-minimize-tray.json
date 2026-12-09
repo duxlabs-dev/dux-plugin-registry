@@ -1,0 +1,21 @@
+{
+    "id": "hyprMinimizeTray",
+    "name": "Hypr Minimized Windows (Bar)",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "system",
+    "repo": "https://github.com/X-Treadway-X/hyprMinimizeTray",
+    "author": "Treadway",
+    "description": "Minimize Hyprland windows to a special workspace and restore them by clicking their dimmed icons in DankBar.",
+    "dependencies": [
+        "hyprctl",
+        "jq"
+    ],
+    "compositors": [
+        "hyprland"
+    ],
+    "distro": [
+        "any"
+    ]
+}
