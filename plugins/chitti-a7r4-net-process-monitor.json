@@ -5,9 +5,10 @@
     "category": "monitoring",
     "repo": "https://github.com/chitti-a7r4/dms-net-monitor",
     "author": "chitti-a7r4",
-    "description": "Live per-app upload and download speeds in DankBar powered by nethogs (TCP+UDP, user & system services)",
+    "description": "Live per-app upload and download speeds in DankBar via nethogs (TCP+UDP, user & system services; requires running sudo setcap cap_net_admin,cap_net_raw,cap_dac_read_search,cap_sys_ptrace=eip on nethogs)",
     "dependencies": ["nethogs", "python3"],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/chitti-a7r4/dms-net-monitor/main/screenshot.png"
 }
