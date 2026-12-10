@@ -1,0 +1,13 @@
+{
+    "id": "netProcessMonitor",
+    "name": "Network Monitor by App",
+    "capabilities": ["dankbar-widget", "monitoring"],
+    "category": "monitoring",
+    "repo": "https://github.com/chitti-a7r4/dms-net-monitor",
+    "author": "chitti-a7r4",
+    "description": "Live per-app upload and download speeds in DankBar powered by nethogs (TCP+UDP, user & system services)",
+    "dependencies": ["nethogs", "python3"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/chitti-a7r4/dms-net-monitor/main/screenshot.png"
+}
