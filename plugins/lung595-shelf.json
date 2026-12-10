@@ -7,7 +7,7 @@
     "category": "utilities",
     "repo": "https://github.com/lung595/Shelf",
     "author": "lung595",
-    "description": "A shelf for dropped files and a smarter clipboard inside the Island: keep files, convert, shrink, read, translate offline or send them, with copied secrets masked.",
+    "description": "A shelf for dropped files and a smarter clipboard inside the Island that keeps, converts, shrinks, reads, translates offline or sends files and masks copied secrets, with clipboard, USB and folder watchers always on, network only for rclone, KDE Connect, LRCLIB lyrics and opt-in translation installs, and pkexec only when you ask to install a tool or flash a drive.",
     "dependencies": [
         "wl-paste",
         "python3",
@@ -57,7 +57,9 @@
         "mkfs.ext4",
         "mkfs.btrfs",
         "pkexec",
-        "xterm"
+        "xterm",
+        "python3-gobject",
+        "python3-pyyaml"
     ],
     "compositors": [
         "any"
