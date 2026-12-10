@@ -56,7 +56,8 @@
         "mkfs.ntfs",
         "mkfs.ext4",
         "mkfs.btrfs",
-        "pkexec"
+        "pkexec",
+        "xterm"
     ],
     "compositors": [
         "any"
