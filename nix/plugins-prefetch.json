@@ -12652,12 +12652,12 @@
     "url": "https://github.com/lildengzi/pureLyrics"
   },
   "pureLyricsPlus": {
-    "date": "2026-11-30T22:45:58+01:00",
+    "date": "2026-12-11T11:21:44+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-p+LLPXubxw/+h9JvckNl5xATQxsOsm8OdatSMJ5g4Us=",
+    "hash": "sha256-ZegDDOfIyDOvKs9Ruddky7EjcJgaF71Oerm4BAAhbKQ=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -12678,12 +12678,12 @@
       "repo": "https://github.com/lung595/pureLyrics",
       "requires_dms": ">=2.1.2",
       "screenshot": "https://raw.githubusercontent.com/lung595/pureLyrics/main/docs/media/hero-v2.png",
-      "version": "2.16.1"
+      "version": "2.16.3"
     },
-    "path": "/nix/store/af8dhrp5qlks6s6gik6d0yr1v972p8lq-pureLyrics",
-    "rev": "b7ea52a785c95ebe7d5233976791628e73f0416c",
+    "path": "/nix/store/6035sc1v8hlszipwiwxrriysqv0bd0d5-pureLyrics",
+    "rev": "2a251f16ac1662baffb1fc38f01f15e83202964e",
     "rootDir": "",
-    "sha256": "0jz1c2g30lmbfl76zchf3d1i6477cm1p4vyjhzz0ziwvgcywpqm7",
+    "sha256": "193c44009f5rg97bs5qsk1q27cfbckbvjlfg5apk7j68ww607s35",
     "url": "https://github.com/lung595/pureLyrics"
   },
   "quickCapture": {
@@ -13604,12 +13604,12 @@
     "url": "https://github.com/AwesomeMi/dms-shazam"
   },
   "shelf": {
-    "date": "2026-12-10T10:32:49+01:00",
+    "date": "2026-12-11T10:53:18+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-gupsvgG0xPfIpD/CkpGXyfzCwUPNvlMYNz5n5A3jWas=",
+    "hash": "sha256-bjtElr6C7hCcmxKtRVQRQLsdkdWma+KiDbbwqAr8Blg=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13684,10 +13684,10 @@
       "screenshot": "https://raw.githubusercontent.com/lung595/Shelf/main/docs/media/registry.png",
       "version": "2.1.2"
     },
-    "path": "/nix/store/rgrb13dk1bwivjbaykb6zs4qkzpdvrym-Shelf",
-    "rev": "fd12b7f72a33299701f2d518ad512f1586d87142",
+    "path": "/nix/store/pfc58ja5rlmx6xkzvd22vkladiyc09yz-Shelf",
+    "rev": "71c69f526766cae5247c738d87028e09f5c4cd2e",
     "rootDir": "",
-    "sha256": "1asrwc6y8rry6wc57gnd8g0w5z69jy8r5hizlk4ggi5l06z6rsl2",
+    "sha256": "0n06zh5aiw5n1nif4sx6sn8ivfs025a4bb8jkff11vl2psb48fvf",
     "url": "https://github.com/lung595/Shelf"
   },
   "shellyUpdater": {
