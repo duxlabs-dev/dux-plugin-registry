@@ -12317,6 +12317,36 @@ Region screenshot with live annotation: draw while you select. Rectangle, ellips
 
 
 
+#### [Shelf](https://github.com/lung595/Shelf)
+
+A shelf for dropped files and a smarter clipboard inside the Island that keeps, converts, shrinks, reads, translates offline or sends files and masks copied secrets, with clipboard, USB and folder watchers always on, network only for rclone, KDE Connect, LRCLIB lyrics and opt-in translation installs, and pkexec only when you ask to install a tool or flash a drive.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: shelf
+- name: Shelf
+- author: lung595
+- compositors: any
+- capabilities: daemon
+- dependencies: wl-paste, python3, gio, gdbus, xdg-open, rclone, ffmpeg, ffprobe, 7z, tesseract, gs, pdftotext, pdftoppm, pdfinfo, qpdf, exiftool, soffice, pandoc, bat, udisksctl, kdeconnect-cli, udevadm, stdbuf, lp, wl-copy, zbarimg, mpv, setpriv, jq, file, fc-scan, rpm, ar, tar, bsdtar, isoinfo, blkid, lsblk, findmnt, unshare, xdg-mime, mpv-mpris, mkfs.exfat, mkfs.vfat, mkfs.ntfs, mkfs.ext4, mkfs.btrfs, pkexec, xterm, python3-gobject, python3-pyyaml
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lung595/Shelf/main/docs/media/registry.png)
+
+</details>
+
+
+
+
+
 #### [Show Desktop](https://github.com/lpv11/dms-hypr-show-desktop)
 
 Clickable bar icon that adds windows-life show desktop function. For Hyprland.
