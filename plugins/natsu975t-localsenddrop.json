@@ -10,15 +10,17 @@
     "repo": "https://github.com/Natsu975T/localsend-drop",
     "path": "plugin",
     "author": "Natsu975T",
-    "description": "Send files with LocalSend by dropping them on the Island; receive with confirmation from the dashboard. Needs the bundled localsend-dropd user service (./bootstrap.sh install).",
+    "description": "Send files with LocalSend by dropping them on the Island; receive with confirmation from the dashboard. Needs the bundled localsend-dropd user service (./bootstrap.sh install). Receiving is on by default: the service listens on port 53317 on all interfaces (turn it off in the plugin settings). Discovery also probes every address of your local /24 networks each time the LocalSend tab or card opens (can be turned off).",
     "requires_dms": ">=2.1.0",
     "dependencies": [
         "python",
         "openssl",
-        "systemd"
+        "systemd",
+        "iproute2",
+        "xdg-utils"
     ],
     "compositors": [
-        "niri"
+        "any"
     ],
     "distro": [
         "arch"
