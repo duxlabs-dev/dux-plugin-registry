@@ -1,0 +1,14 @@
+{
+  "id": "opencodeUsage",
+  "name": "OpenCode Usage",
+  "capabilities": ["dankbar-widget", "daemon"],
+  "category": "monitoring",
+  "repo": "https://github.com/dronix69/opencodeUsage",
+  "author": "dronix69",
+  "description": "Show local OpenCode spending (cost and tokens) for today, this week, and this month, plus OpenCode Go subscription limits. Each refresh reads opencode.db and sends the OpenCode Go key from auth.json to opencode.ai.",
+  "dependencies": ["sqlite3", "jq", "curl"],
+  "compositors": ["any"],
+  "distro": ["any"],
+  "screenshot": "https://raw.githubusercontent.com/dronix69/opencodeUsage/main/screenshot.png",
+  "requires_dms": ">=1.5.0"
+}
