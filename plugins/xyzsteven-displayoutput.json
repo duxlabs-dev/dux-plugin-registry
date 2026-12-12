@@ -1,13 +1,13 @@
 {
     "id": "displayOutput",
     "name": "Display Output",
-    "capabilities": ["manage-displays"],
+    "capabilities": ["dankbar-widget", "manage-displays"],
     "category": "system",
     "repo": "https://github.com/xyzsteven/dms-displayoutput",
     "author": "xyzsteven",
-    "description": "Manage display outputs (Single Display, Mirror, Extend).",
-    "dependencies": ["socat"],
-    "compositors": ["hyprland"],
+    "description": "Quick layouts, drag-to-arrange, mirroring, resolution, scale, rotation and brightness for niri and Hyprland, saved into the DMS display profiles.",
+    "dependencies": ["ddcutil", "wl-mirror"],
+    "compositors": ["niri", "hyprland"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/xyzsteven/dms-displayoutput/refs/heads/main/screenshot.png"
 }
