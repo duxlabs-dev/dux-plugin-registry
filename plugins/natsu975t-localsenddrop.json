@@ -1,0 +1,27 @@
+{
+    "id": "localSendDrop",
+    "name": "LocalSend Drop",
+    "capabilities": [
+        "dankbar-widget",
+        "dash-tab",
+        "dash-card"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/Natsu975T/localsend-drop",
+    "path": "plugin",
+    "author": "Natsu975T",
+    "description": "Send files with LocalSend by dropping them on the Island; receive with confirmation from the dashboard. Needs the bundled localsend-dropd user service (./bootstrap.sh install).",
+    "requires_dms": ">=2.1.0",
+    "dependencies": [
+        "python",
+        "openssl",
+        "systemd"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "arch"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/Natsu975T/localsend-drop/main/screenshots/tab.png"
+}
