@@ -1325,41 +1325,6 @@ Switch audio ports on a 3.5mm combo jack (internal mic vs headset mic) dynamical
 
 
 
-#### [Game / Chat Mix](https://github.com/Shochraos/game-chat-mix)
-
-Balance game audio against Discord/chat audio with a single slider, with the routing daemon built in
-
-
-
-- id: gamechatMix
-- name: Game / Chat Mix
-- author: Shochraos
-- compositors: any
-- capabilities: dankbar-widget, daemon, audio
-- dependencies: pactl, gawk, flock
-- distro: any
-
-
-
-
-> [!NOTE]
-> This plugin is part of a monorepo, please copy the contents of the [dms](https://github.com/Shochraos/game-chat-mix/tree/main/dms) folder to your `~/.config/dms/plugins/` folder.
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/Shochraos/game-chat-mix/main/assets/screenshot.png)
-
-</details>
-
-
-
-
-
 ---
 
 
@@ -4621,36 +4586,6 @@ Todoist tasks in the bar: see what's due, add tasks, and check them off, without
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/robwilkerson/dux-todoist/main/docs/screenshot.png)
-
-</details>
-
-
-
-
-
-#### [Todoman Tasks](https://github.com/Shochraos/dms-todoman-plugin)
-
-CalDAV tasks in the bar via todoman: list, complete, and create todos with a popout.
-
-<strong>requires DMS version</strong>: <em>>=1.5</em>
-
-- id: dankTodoman
-- name: Todoman Tasks
-- author: shochraos
-- compositors: any
-- capabilities: dankbar-widget
-- dependencies: todoman, python3
-- distro: any
-
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/Shochraos/dms-todoman-plugin/main/screenshot.png)
 
 </details>
 
