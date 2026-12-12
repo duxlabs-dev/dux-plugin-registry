@@ -5,7 +5,7 @@
     "category": "system",
     "repo": "https://github.com/xyzsteven/dms-displayoutput",
     "author": "xyzsteven",
-    "description": "Quick layouts, drag-to-arrange, mirroring, resolution, scale, rotation and brightness for niri and Hyprland, saved into the DMS display profiles.",
+    "description": "Quick layouts, drag-to-arrange, mirroring, resolution, scale, rotation and brightness for niri and Hyprland, saved into the DMS display profiles. Watches hotplug events: an optional auto-fallback turns a display back on when every output goes dark.",
     "dependencies": ["ddcutil", "wl-mirror"],
     "compositors": ["niri", "hyprland"],
     "distro": ["any"],
