@@ -1452,6 +1452,43 @@
     "sha256": "11h1y8qgadnsx2a404v43fv8jx0xvqh59blzwzn365dc72fjyh2w",
     "url": "https://github.com/arcatva/dms-battery-plus"
   },
+  "batteryStudio": {
+    "date": "2026-12-12T17:42:07+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-SfBNCQXag9OTWi8X42+5+30i7PnH0Q53eJM+BGorEfw=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Marlon Kranz",
+      "capabilities": [
+        "daemon",
+        "dankbar-widget"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "A battery bar widget and popout with many styles and options for the system battery and connected devices",
+      "distro": [
+        "any"
+      ],
+      "id": "batteryStudio",
+      "name": "Battery Studio",
+      "path": "BatteryStudio",
+      "repo": "https://github.com/Conava/dux-plugins",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/Conava/dux-plugins/master/BatteryStudio/screenshots/overview.png",
+      "version": "0.1.0"
+    },
+    "path": "/nix/store/n0jw4kqbrj87ps7a5dvdbc0qfimffbs2-dux-plugins",
+    "rev": "c46360f85ee39f8d00fcfd4a2596188f382d3eaf",
+    "rootDir": "",
+    "sha256": "1z0i5dm08glkg1vhxlf7z7n24zgvp5py65rgba9x70ys0l4lvw29",
+    "url": "https://github.com/Conava/dux-plugins"
+  },
   "bitwarden": {
     "date": "2026-12-08T15:27:22+01:00",
     "deepClone": false,
@@ -5955,12 +5992,12 @@
     "url": "https://github.com/lucyfire/dms-plugins"
   },
   "dmsAgent": {
-    "date": "2026-11-20T21:34:20+03:00",
+    "date": "2026-12-13T15:06:58+03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Fkfebv9O7FzKYFE+TXyW/pazl9M3X9qSEi/4EOaVDZk=",
+    "hash": "sha256-BVnu1pZ1O7aT2D/G6v8BKU68s0ElalIC8TxQ9EDxsFE=",
     "leaveDotGit": false,
     "meta": {
       "author": "Cha1000000 (fork of Francisdelca/dms-agent)",
@@ -5985,12 +6022,12 @@
       "name": "DMS AI Agent",
       "repo": "https://github.com/Cha1000000/dms-ai-agent",
       "screenshot": "https://raw.githubusercontent.com/Cha1000000/dms-ai-agent/main/assets/screenshot-answer.png",
-      "version": "0.7.1"
+      "version": "0.8.2"
     },
-    "path": "/nix/store/cs8nm0an9a9v6vpasaf1p6rp6sa19k5k-dms-ai-agent",
-    "rev": "e968fb3109846c0789db362474d4363a287f759c",
+    "path": "/nix/store/x3bi4kb4vaabvlshfbmbwffhhrb3iihp-dms-ai-agent",
+    "rev": "19b676e75a1882783302f43372ae7098b0cac125",
     "rootDir": "",
-    "sha256": "168djpk11y1g2a9dlprpsfbv75pyjry4sgjic355rv2fzxpdwiqn",
+    "sha256": "0ldhy50g8l1wy4154si586rvqki907zymiizv29vcfvmjvbfwn85",
     "url": "https://github.com/Cha1000000/dms-ai-agent"
   },
   "dmsAirDrop": {
