@@ -2139,6 +2139,41 @@ Battery panel with phone-style charge history, detailed stats and power profiles
 
 
 
+#### [Battery Studio](https://github.com/Conava/dux-plugins)
+
+A battery bar widget and popout with many styles and options for the system battery and connected devices
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: batteryStudio
+- name: Battery Studio
+- author: Marlon Kranz
+- compositors: any
+- capabilities: daemon, dankbar-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [BatteryStudio](https://github.com/Conava/dux-plugins/tree/main/BatteryStudio) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/Conava/dux-plugins/master/BatteryStudio/screenshots/overview.png)
+
+</details>
+
+
+
+
+
 #### [CLIProxyAPI Quota](https://github.com/SpyrosPsarras/dms-cliproxy-quota)
 
 Remaining AI provider quota (Claude, Codex, Copilot and more) from a CLIProxyAPI server: per-provider rings, pace, reset countdowns and daily activity. Requires the pi-bridge plugin on the server.
