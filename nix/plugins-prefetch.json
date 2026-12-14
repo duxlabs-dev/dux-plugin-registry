@@ -354,6 +354,46 @@
     "sha256": "1skck0n73qwbmy88p8dpmv21lj2z2sa4cmqg94xh90aaiglcypsw",
     "url": "https://github.com/agneswd/dms-ai-quotas"
   },
+  "aiTerm": {
+    "date": "2026-12-14T12:58:36+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-7Wua83IhEQ8inup9UNt1zIG1Ti5iqjszqT5fxO8oTJc=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Ulther Ego",
+      "capabilities": [
+        "daemon"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "qmltermwidget",
+        "claude",
+        "coreutils",
+        "findutils"
+      ],
+      "description": "Drop-down terminal drawn by DMS, running Claude Code by default or any other program, in DMS theme colors after a one-time setup.sh (adds a dms.service user drop-in that sets QML_IMPORT_PATH)",
+      "distro": [
+        "any"
+      ],
+      "id": "aiTerm",
+      "name": "AI Term",
+      "repo": "https://github.com/ultherego/dms-ai-term",
+      "requires_dms": ">=2.1.0",
+      "screenshot": "https://raw.githubusercontent.com/ultherego/dms-ai-term/main/screenshot.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/fdkl7i58g8fygzrhvb3513hw87xiazs2-dms-ai-term",
+    "rev": "5f82e86446e0a48ed348443cb8d7967cd1f455a8",
+    "rootDir": "",
+    "sha256": "15sc53pw8prym4rkpak25r7bb0fcfpdm0zgakqi0y491fbrrlszd",
+    "url": "https://github.com/ultherego/dms-ai-term"
+  },
   "aibou": {
     "date": "2026-12-08T15:39:45+01:00",
     "deepClone": false,
@@ -5863,16 +5903,19 @@
     "meta": {
       "author": "xyzsteven",
       "capabilities": [
+        "dankbar-widget",
         "manage-displays"
       ],
       "category": "system",
       "compositors": [
+        "niri",
         "hyprland"
       ],
       "dependencies": [
-        "socat"
+        "ddcutil",
+        "wl-mirror"
       ],
-      "description": "Manage display outputs (Single Display, Mirror, Extend).",
+      "description": "Quick layouts, drag-to-arrange, mirroring, resolution, scale, rotation and brightness for niri and Hyprland, saved into the DMS display profiles. Watches hotplug events: an optional auto-fallback turns a display back on when every output goes dark.",
       "distro": [
         "any"
       ],
@@ -5992,12 +6035,12 @@
     "url": "https://github.com/lucyfire/dms-plugins"
   },
   "dmsAgent": {
-    "date": "2026-12-13T15:06:58+03:00",
+    "date": "2026-12-14T18:01:45+03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-BVnu1pZ1O7aT2D/G6v8BKU68s0ElalIC8TxQ9EDxsFE=",
+    "hash": "sha256-g6j5gTyq5v8thMJ4CXQRW8lUb3WaytsuRNsjPWACbxw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Cha1000000 (fork of Francisdelca/dms-agent)",
@@ -6022,12 +6065,12 @@
       "name": "DMS AI Agent",
       "repo": "https://github.com/Cha1000000/dms-ai-agent",
       "screenshot": "https://raw.githubusercontent.com/Cha1000000/dms-ai-agent/main/assets/screenshot-answer.png",
-      "version": "0.8.2"
+      "version": "0.8.3"
     },
-    "path": "/nix/store/x3bi4kb4vaabvlshfbmbwffhhrb3iihp-dms-ai-agent",
-    "rev": "19b676e75a1882783302f43372ae7098b0cac125",
+    "path": "/nix/store/jwxirbgxqxjvsx32zs9ar7ikbdqazwsm-dms-ai-agent",
+    "rev": "63984d84a3cbe378ba9d06f55cfe9acc59c91869",
     "rootDir": "",
-    "sha256": "0ldhy50g8l1wy4154si586rvqki907zymiizv29vcfvmjvbfwn85",
+    "sha256": "073g09h3s8yv8hpdpjlsfmpm9jav25s0jy62hhnzzrma7j0zka43",
     "url": "https://github.com/Cha1000000/dms-ai-agent"
   },
   "dmsAirDrop": {
