@@ -6327,6 +6327,36 @@ Integrated AI chat assistant with markdown support, multiple AI provider support
 
 
 
+#### [AI Term](https://github.com/ultherego/dms-ai-term)
+
+Drop-down terminal drawn by DMS, running Claude Code by default or any other program, in DMS theme colors after a one-time setup.sh (adds a dms.service user drop-in that sets QML_IMPORT_PATH)
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: aiTerm
+- name: AI Term
+- author: Ulther Ego
+- compositors: any
+- capabilities: daemon
+- dependencies: qmltermwidget, claude, coreutils, findutils
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/ultherego/dms-ai-term/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Activate Linux Watermark](https://github.com/hthienloc/dms-plugins)
 
 Adds a watermark to the bottom-right of the screen
