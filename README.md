@@ -5316,16 +5316,16 @@ Win+P-style monitor switcher for niri: laptop only, external only, or extended, 
 
 #### [Display Output](https://github.com/xyzsteven/dms-displayoutput)
 
-Manage display outputs (Single Display, Mirror, Extend).
+Quick layouts, drag-to-arrange, mirroring, resolution, scale, rotation and brightness for niri and Hyprland, saved into the DMS display profiles. Watches hotplug events: an optional auto-fallback turns a display back on when every output goes dark.
 
 
 
 - id: displayOutput
 - name: Display Output
 - author: xyzsteven
-- compositors: hyprland
-- capabilities: manage-displays
-- dependencies: socat
+- compositors: niri, hyprland
+- capabilities: dankbar-widget, manage-displays
+- dependencies: ddcutil, wl-mirror
 - distro: any
 
 
