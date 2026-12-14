@@ -5,9 +5,9 @@
     "category": "utilities",
     "repo": "https://github.com/ultherego/dms-ai-term",
     "author": "Ulther Ego",
-    "description": "Drop-down terminal drawn by DMS, running Claude Code by default or any other program, in DMS theme colors after a one-time setup.sh",
+    "description": "Drop-down terminal drawn by DMS, running Claude Code by default or any other program, in DMS theme colors after a one-time setup.sh (adds a dms.service user drop-in that sets QML_IMPORT_PATH)",
     "dependencies": ["qmltermwidget", "claude", "coreutils", "findutils"],
-    "compositors": ["niri", "hyprland", "sway", "scroll", "miracle-wm", "mangowc"],
+    "compositors": ["any"],
     "distro": ["any"],
     "requires_dms": ">=2.1.0",
     "screenshot": "https://raw.githubusercontent.com/ultherego/dms-ai-term/main/screenshot.png"
