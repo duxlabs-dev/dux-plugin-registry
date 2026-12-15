@@ -3371,7 +3371,7 @@ Shows local listening ports and development servers in DankBar, with a popout to
 
 #### [PortWatch VI](https://github.com/jhannesreimann/dux-portwatch)
 
-Track GTA VI PC port progress in DankBar with data from 4lwayz/portwatch-vi on GitHub and the portwatch-vi.xyz Lab API: PortWatch Lab community scores with RT on/off, ranked builds, builds that need more reports and the points a report earns, Windows/Linux and GPU labels, nominated builds and builds taken off GitHub, the repo tracker with GPU filters and pros/cons, team builds, news, and PortWatch's pinned message.
+Track GTA VI PC port progress in DankBar with live data from portwatch-vi.xyz: PortWatch Lab community scores with RT on/off, ranked builds, builds that need testers and the points a report earns, nominated and retired builds, Windows/Linux and GPU labels, PortWatch's mod catalogue, the repo tracker with GPU filters and pros/cons, team builds, news, and PortWatch's pinned message.
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
