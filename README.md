@@ -13167,6 +13167,36 @@ Running apps grouped by workspace with per-workspace pills
 
 
 
+#### [Unixtime converter](https://github.com/glempi/unixtimeConverter)
+
+unixtime to human readable format and back
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: unixtimeConverter
+- name: Unixtime converter
+- author: glempi
+- compositors: any
+- capabilities: launcher
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/glempi/unixtimeConverter/master/unixtimeConverter.png)
+
+</details>
+
+
+
+
+
 #### [Uptime Bar](https://github.com/viewerofall-labs/weather-viewer)
 
 Dankbar uptime from /proc/uptime: schedule icon + monospace time, Theme bar sizing, shrink-wrapped width. Toggle seconds and day prefix; optional left inset if neighbors crowd you.
