@@ -1,0 +1,17 @@
+{
+  "id": "unixtimeConverter",
+  "name": "Unixtime converter",
+  "description": "unixtime to human readable format and back",
+  "version": "1.0.0",
+  "author": "glempi",
+  "type": "launcher",
+  "capabilities": ["launcher"],
+  "category": "utilities",
+  "repo": "https://github.com/glempi/unixtimeConverter",
+  "requires_dms": ">=2.1.0",
+  "tags": ["converter", "utils", "calculator", "timestamp", "unixtimestamp"],
+  "dependencies": [],
+  "compositors": ["any"],
+  "distro": ["any"],
+  "screenshot": "https://raw.githubusercontent.com/glempi/unixtimeConverter/master/unixtimeConverter.png"
+}
