@@ -2601,7 +2601,7 @@ DeepSeek Platform API balance, monthly token usage and cost in the DankBar; Play
 
 #### [Device Batteries](https://github.com/joshii-h/dms-device-batteries)
 
-Battery levels of Bluetooth devices, Logitech mice and keyboards, Razer mice, USB headsets, your iPhone and AirPods in one bar widget, with a low-battery warning. Optional: solaar, openrazer, headsetcontrol, BlueFerry (+ its AirPods plugin), python-dbus, pyudev
+Battery levels of Bluetooth devices, Logitech mice and keyboards, Razer mice, USB headsets, your iPhone, AirPods and Apple Watch in one bar widget, with a low-battery warning. Optional: solaar, openrazer, headsetcontrol, BlueFerry (+ its AirPods, Watch and iPhone charging plugins), python-dbus, pyudev
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
