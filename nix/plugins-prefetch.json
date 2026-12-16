@@ -5600,12 +5600,12 @@
     "url": "https://github.com/xxyangyoulin/dms-plugin-developer-utilities"
   },
   "deviceBatteries": {
-    "date": "2026-11-03T11:15:05+01:00",
+    "date": "2026-12-16T14:02:54+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-5YvrBcDiFcO/6RtESRdk5qN+VbXSF389RsAf3w71dQY=",
+    "hash": "sha256-oCt7eY54xG+fDaiKpl2zrRakBYscxnZN070LDwh+/oY=",
     "leaveDotGit": false,
     "meta": {
       "author": "joshii-h",
@@ -5622,7 +5622,7 @@
         "python3",
         "upower"
       ],
-      "description": "Battery levels of Bluetooth devices, Logitech mice and keyboards, Razer mice, USB headsets, your iPhone and AirPods in one bar widget, with a low-battery warning. Optional: solaar, openrazer, headsetcontrol, BlueFerry (+ its AirPods plugin), python-dbus, pyudev",
+      "description": "Battery levels of Bluetooth devices, Logitech mice and keyboards, Razer mice, USB headsets, your iPhone, AirPods and Apple Watch in one bar widget, with a low-battery warning. Optional: solaar, openrazer, headsetcontrol, BlueFerry (+ its AirPods, Watch and iPhone charging plugins), python-dbus, pyudev",
       "distro": [
         "any"
       ],
@@ -5631,12 +5631,12 @@
       "repo": "https://github.com/joshii-h/dms-device-batteries",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/joshii-h/dms-device-batteries/main/assets/popout.png",
-      "version": "1.6.1"
+      "version": "1.7.0"
     },
-    "path": "/nix/store/axvhy679yifp1m2yg17kan88k4gs1w0m-dms-device-batteries",
-    "rev": "0c5110eaecff56255b36a38bb6f1fb568cd66f14",
+    "path": "/nix/store/ypv7qnhfwiz9bjs6wfddnl4b2crh66qd-dms-device-batteries",
+    "rev": "6c32c83049f227ca171cfc895d7268f469a0f61c",
     "rootDir": "",
-    "sha256": "01kmyl7dy7y08qypy5yjnmapx8z6chblji0vx6zw65g2q02yp2z5",
+    "sha256": "11pygq40y2xxsd6pdihwic2s85mdndfsd2m81ngnzi3qirwpnax0",
     "url": "https://github.com/joshii-h/dms-device-batteries"
   },
   "dgpuStatus": {
