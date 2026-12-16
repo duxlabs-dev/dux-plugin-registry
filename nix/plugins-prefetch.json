@@ -4991,12 +4991,12 @@
     "url": "https://github.com/augustocdias/dank-pinentry"
   },
   "dankmailUnread": {
-    "date": "2026-12-12T13:25:42-06:00",
+    "date": "2026-12-15T18:27:25-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-r0YGcKgonXEnIrh+Z6i9uLRf1Pcu2R2YeVT+lWPmqiw=",
+    "hash": "sha256-NWwW5cyrPEcua3kQ5ek60+J6OBHGNd4sJTlfo3YMEn4=",
     "leaveDotGit": false,
     "meta": {
       "author": "arqueon",
@@ -5021,12 +5021,12 @@
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png",
       "startupCheck": "./StartupCheck.qml",
-      "version": "0.8.4"
+      "version": "0.9.0"
     },
-    "path": "/nix/store/pl2882lkl2h9qq3n34y9adsksjlcq6m9-dux-mail",
-    "rev": "6528c4da2a8b72363e7b74290e5abc1bdf57355c",
+    "path": "/nix/store/wd7s9l0m1gi2y4901g62md6xckw3dq17-dux-mail",
+    "rev": "80657242c483b63bf67423efe4726fa8396ecd26",
     "rootDir": "",
-    "sha256": "0b5awrirbzjlg6c1vn9fyza5zd5qpnl6fzmq48kp3798m1q0cimg",
+    "sha256": "0zhj1iva6prr4lndwdf624w7mqnk7blya43rdcp4fg5brkjicv1m",
     "url": "https://github.com/arqueon/dux-mail"
   },
   "dankscale": {
@@ -11904,12 +11904,12 @@
     "url": "https://github.com/orangedeck-dev/dms-plugin"
   },
   "orbitBluetooth": {
-    "date": "2026-12-02T21:58:53+01:00",
+    "date": "2026-12-16T00:20:10+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-R6SOjjQq7qHY3NZvDB73gjMmOkvG6OTPsWNaDSDA7vY=",
+    "hash": "sha256-InH9dmExUVgdAD5emxS1IZZgOAWPReZYckTZjTEY1s8=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -11941,12 +11941,12 @@
       "repo": "https://github.com/lung595/orbitBluetooth",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://github.com/lung595/orbitBluetooth/raw/main/screenshots/registry.png",
-      "version": "3.0.2"
+      "version": "3.1.0"
     },
-    "path": "/nix/store/i7lbvk430b5qq2qnikrfkx1slfy62a8s-orbitBluetooth",
-    "rev": "47d80565541ef040a4ea80d932d8eab22111b373",
+    "path": "/nix/store/hsvzpr8qfmlg3dsapifwhm44vqybh4yy-orbitBluetooth",
+    "rev": "c9bc9ee8aab82d8e84a17ab1be62cf375f07d8f7",
     "rootDir": "",
-    "sha256": "1xpfq0h0snk3n77y9s669cx2ccw2ywg0qvynvkca3via6j78x927",
+    "sha256": "1kyn30qqvna4f9cfcicg0lw615i1nla9npiy00fmhl9ic5vgsw92",
     "url": "https://github.com/lung595/orbitBluetooth"
   },
   "pangolinWidget": {
@@ -13684,12 +13684,12 @@
     "url": "https://github.com/AwesomeMi/dms-shazam"
   },
   "shelf": {
-    "date": "2026-12-11T10:53:18+01:00",
+    "date": "2026-12-15T23:20:46+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-bjtElr6C7hCcmxKtRVQRQLsdkdWma+KiDbbwqAr8Blg=",
+    "hash": "sha256-lXcQPQoz+Ww0kp+3SwD37T6l3nrDmXZ/FB4vi0+ceL4=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13762,12 +13762,12 @@
       "repo": "https://github.com/lung595/Shelf",
       "requires_dms": ">=2.1.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/Shelf/main/docs/media/registry.png",
-      "version": "2.1.2"
+      "version": "2.2.0"
     },
-    "path": "/nix/store/pfc58ja5rlmx6xkzvd22vkladiyc09yz-Shelf",
-    "rev": "71c69f526766cae5247c738d87028e09f5c4cd2e",
+    "path": "/nix/store/cc2a4rnhw2iq5hdqy0qghw2hclggwpn9-Shelf",
+    "rev": "83f5822d0ee5c81b602a7cc8c33e7458a7985d41",
     "rootDir": "",
-    "sha256": "0n06zh5aiw5n1nif4sx6sn8ivfs025a4bb8jkff11vl2psb48fvf",
+    "sha256": "1gkqki7qnbqy2izpd6f3gbgaagpdyw04pdwzj8s6ry9k18yi0xwm",
     "url": "https://github.com/lung595/Shelf"
   },
   "shellyUpdater": {
@@ -15180,12 +15180,12 @@
     "url": "https://github.com/iskepr/DankTodoLauncher"
   },
   "todoist": {
-    "date": "2026-11-27T15:32:21-05:00",
+    "date": "2026-12-15T13:06:02-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-gFaJrDIjS82YmfBaV6f9Xw+xjktCWztyZ/kdNT7xSdA=",
+    "hash": "sha256-1DT4pYBFHhyviNGML1+FbbTrkLwKw0TWGbtHIYB1iRE=",
     "leaveDotGit": false,
     "meta": {
       "author": "Rob Wilkerson",
@@ -15210,10 +15210,10 @@
       "screenshot": "https://raw.githubusercontent.com/robwilkerson/dux-todoist/main/docs/screenshot.png",
       "version": "0.1.0"
     },
-    "path": "/nix/store/7p50xwwsbb5k2k4nykks7qf8chh4ijwn-dux-todoist",
-    "rev": "b64995badbfcdd4d92359c33dccec01653859cd3",
+    "path": "/nix/store/kjnxgrhiswkmqkchsjjkpi5jwb3jzpcp-dux-todoist",
+    "rev": "541a9fd31b1ea02a3734c9217d68f72801c32435",
     "rootDir": "",
-    "sha256": "1l29y4z3a7grcxr3nns29f7b23szznkmfnphk6ccsjr36an8jml0",
+    "sha256": "04c9fn022ixv37b49hqapj8fpd3dhmgjz36ii2piq7j5h2jzhd6l",
     "url": "https://github.com/robwilkerson/dux-todoist"
   },
   "trashBin": {
