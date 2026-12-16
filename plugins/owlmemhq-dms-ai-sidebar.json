@@ -1,14 +1,40 @@
 {
     "id": "aiSidebar",
     "name": "AI Sidebar",
-    "capabilities": ["daemon", "dankbar-widget"],
+    "capabilities": [
+        "daemon",
+        "dankbar-widget"
+    ],
     "category": "utilities",
     "repo": "https://github.com/owlmemhq/dms-ai-sidebar",
     "author": "owlmemhq",
-    "description": "Left sidebar with an oh-my-pi (omp) agent chat and a translator, plus region screenshot, Google Lens search, OCR, region recording and in-place screen translation. Follows the DMS colour theme.",
+    "description": "Left sidebar with an oh-my-pi (omp) agent chat and a translator, plus region screenshot, Google Lens search, OCR, region recording and in-place screen translation. Follows the DMS colour theme and fonts.",
     "requires_dms": ">=2.1.0",
-    "dependencies": ["quickshell", "omp", "jq", "python3", "imagemagick", "wl-clipboard", "grim", "slurp", "tesseract", "wf-recorder", "rapidocr"],
-    "compositors": ["any"],
-    "distro": ["any"],
+    "dependencies": [
+        "quickshell",
+        "omp",
+        "jq",
+        "python3",
+        "imagemagick",
+        "wl-clipboard",
+        "grim",
+        "slurp",
+        "tesseract",
+        "wf-recorder",
+        "pulseaudio-utils",
+        "translate-shell",
+        "libsecret",
+        "xdg-utils",
+        "rapidocr-onnxruntime",
+        "opencv",
+        "numpy"
+    ],
+    "compositors": [
+        "hyprland",
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
     "screenshot": "https://raw.githubusercontent.com/owlmemhq/dms-ai-sidebar/master/screenshot.png"
 }
