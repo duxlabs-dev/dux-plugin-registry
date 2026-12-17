@@ -20,6 +20,8 @@ from urllib.parse import urlparse
 
 import requests
 
+from apps import PLUGIN_DIRS
+
 # GitHub token for authenticated API requests (avoids rate limiting)
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 
@@ -348,24 +350,25 @@ def get_changed_plugin_files() -> set[str]:
     Return the set of plugin filenames changed in the current PR.
 
     Reads the CHANGED_PLUGINS environment variable (newline-separated paths
-    like "plugins/foo.json"). Returns just the basenames (e.g. "foo.json").
+    like "plugins/foo.json"), as given.
     An empty set means either no env var was set or no plugin files changed.
     """
     raw = os.environ.get("CHANGED_PLUGINS", "").strip()
     if not raw:
         return set()
-    return {Path(p.strip()).name for p in raw.splitlines() if p.strip()}
+    return {p.strip() for p in raw.splitlines() if p.strip()}
 
 
 def main():
     """Main validation entry point."""
-    plugins_dir = Path(__file__).parent.parent / "plugins"
+    repo_root = Path(__file__).parent.parent
+    plugins_dir = repo_root / "plugins"
 
     if not plugins_dir.exists():
         print(f"{RED}Error: plugins/ directory not found{RESET}")
         sys.exit(1)
 
-    plugin_files = list(plugins_dir.glob("*.json"))
+    plugin_files = [f for d in PLUGIN_DIRS for f in d.glob("*.json")]
 
     if not plugin_files:
         print(f"{YELLOW}Warning: No plugin files found in plugins/{RESET}")
@@ -374,7 +377,9 @@ def main():
     changed_files = get_changed_plugin_files()
 
     if changed_files:
-        plugin_files = [f for f in plugin_files if f.name in changed_files]
+        plugin_files = [
+            f for f in plugin_files if f.relative_to(repo_root).as_posix() in changed_files
+        ]
         if not plugin_files:
             print(f"{GREEN}No plugin files changed in this PR, nothing to validate.{RESET}")
             sys.exit(0)

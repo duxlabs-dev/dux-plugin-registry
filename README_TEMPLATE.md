@@ -81,6 +81,39 @@ Some plugins are created by third-party developers and are not officially suppor
 
 {% endfor %}
 
+{% for app in apps if app.plugins %}
+## {{ app.name }} Plugins
+
+Plugins for [{{ app.name }}]({{ app.repo }}), listed in `{{ app.dir }}/`. They run in {{ app.name }}, not in the shell. Install one from the DMS plugin store (DMS {{ app.min_dms }} or later) or with `dms plugins install {plugin-id}`, or link its folder into `{{ app.install_dir }}`. Then turn it on in {{ app.name }} under Settings → Plugins.
+
+{% for plugin in app.plugins %}
+
+### [{{ plugin.name }}]({{ plugin.repo }}{% if plugin.path %}/tree/HEAD/{{ plugin.path }}{% endif %})
+
+{{ plugin.description }}
+
+{%if plugin[app.requires] %}<strong>requires {{ app.name }} version</strong>: <em>{{plugin[app.requires]}}</em>{%endif%}
+
+- id: {{ plugin.id }}
+- author: {{ plugin.author }}
+- dependencies: {{ plugin.dependencies | join(", ") }}
+
+{% if plugin.screenshot %}
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot]({{ plugin.screenshot }})
+
+</details>
+
+{% endif %}
+
+{% endfor %}
+
+---
+
+{% endfor %}
 ## Themes
 
 {% if themes %}

@@ -9,13 +9,15 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PLUGINS_DIR = ROOT / "plugins"
+sys.path.insert(0, str(ROOT / ".github"))
+from apps import PLUGIN_DIRS  # noqa: E402
+
 PREFETCH_FILE = ROOT / "nix" / "plugins-prefetch.json"
 
 
 def plugin_files(plugin_ids: set[str]) -> list[Path]:
     matches = []
-    for path in sorted(PLUGINS_DIR.glob("*.json")):
+    for path in (f for d in PLUGIN_DIRS for f in sorted(d.glob("*.json"))):
         with path.open() as file:
             metadata = json.load(file)
         if metadata.get("id") in plugin_ids:
@@ -39,7 +41,7 @@ def prefetch_matches(plugin_ids: set[str]) -> set[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Purge plugins from plugins/, nix/plugins-prefetch.json, and README.md."
+        description="Purge plugins from every plugin folder, nix/plugins-prefetch.json, and README.md."
     )
     parser.add_argument("plugin_ids", nargs="+", help="Exact plugin IDs to purge")
     parser.add_argument(
