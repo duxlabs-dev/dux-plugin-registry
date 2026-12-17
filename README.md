@@ -14057,6 +14057,39 @@ Feature-rich weather widget with current conditions, forecasts, and multiple vie
 
 
 
+
+## Dux Edit Plugins
+
+Plugins for [Dux Edit](https://github.com/duxlabs-dev/dux-edit), listed in `edit/plugins/`. They run in Dux Edit, not in the shell. Install one from the DMS plugin store (DMS 2.2.0 or later) or with `dms plugins install {plugin-id}`, or link its folder into `~/.config/dux/edit/plugins/`. Then turn it on in Dux Edit under Settings → Plugins.
+
+
+
+### [Dux Forge](https://github.com/duxlabs-dev/dux-plugins/tree/HEAD/DuxForge)
+
+Checks niri, Hyprland and Mango configs as you save, jumps to each error, and shows and picks colors
+
+<strong>requires Dux Edit version</strong>: <em>>=0.2.4</em>
+
+- id: duxForge
+- author: Dux Labs
+- dependencies: dedit
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DuxForge/screenshot.png)
+
+</details>
+
+
+
+
+
+---
+
+
 ## Themes
 
 
