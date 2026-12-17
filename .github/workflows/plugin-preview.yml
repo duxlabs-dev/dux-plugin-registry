@@ -5,6 +5,7 @@ on:
     branches: [master]
     paths:
       - 'plugins/**'
+      - '*/plugins/**'
 
 jobs:
   preview:
@@ -38,8 +39,8 @@ jobs:
 
           git fetch origin ${{ github.event.pull_request.base.sha }} --depth=1
 
-          changed_plugins=$(git diff --name-only ${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }} -- plugins/ | \
-            grep -oP '^plugins/[^/]+\.json$' | sort -u || true)
+          changed_plugins=$(git diff --name-only ${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }} | \
+            grep -oP '^([a-z0-9-]+/)?plugins/[^/]+\.json$' | sort -u || true)
 
           if [ -z "$changed_plugins" ]; then
             echo "No plugin changes detected"

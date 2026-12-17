@@ -1,0 +1,16 @@
+{
+    "id": "duxForge",
+    "name": "Dux Forge",
+    "capabilities": ["dux-edit"],
+    "category": "utilities",
+    "repo": "https://github.com/duxlabs-dev/dux-plugins",
+    "path": "DuxForge",
+    "author": "Dux Labs",
+    "firstParty": true,
+    "description": "Checks niri, Hyprland and Mango configs as you save, jumps to each error, and shows and picks colors",
+    "dependencies": ["dedit"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DuxForge/screenshot.png",
+    "requires_dux_edit": ">=0.2.4"
+}
