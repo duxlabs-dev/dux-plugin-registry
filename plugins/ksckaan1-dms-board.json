@@ -1,0 +1,13 @@
+{
+    "id": "dmsBoard",
+    "name": "DMS Board",
+    "capabilities": ["dankbar-widget"],
+    "category": "productivity",
+    "repo": "https://github.com/ksckaan1/dms-board",
+    "author": "ksckaan1",
+    "description": "Workspace-based notes and kanban board with clipboard history.",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/ksckaan1/dms-board/main/screenshots/board-kanban.png"
+}
