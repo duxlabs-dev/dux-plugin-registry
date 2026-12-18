@@ -1,0 +1,176 @@
+{
+  "id": "flexoki",
+  "name": "Flexoki",
+  "version": "1.0.0",
+  "author": "Euan Deas",
+  "description": "Inky color scheme for prose and code by Steph Ango",
+  "dark": {
+    "surface": "#100F0F",
+    "surfaceText": "#CECDC3",
+    "surfaceVariant": "#100F0F",
+    "surfaceVariantText": "#CECDC3",
+    "background": "#100F0F",
+    "backgroundText": "#CECDC3",
+    "outline": "#575653",
+    "surfaceContainerLowest": "#0b0a0a",
+    "surfaceContainerLow": "#171615",
+    "surfaceContainer": "#1C1B1A",
+    "surfaceContainerHigh": "#282726",
+    "surfaceContainerHighest": "#343331",
+    "primaryText": "#100F0F",
+    "primaryContainer": "#205EA6",
+    "error": "#D14D41",
+    "warning": "#DA702C"
+  },
+  "light": {
+    "surface": "#FFFCF0",
+    "surfaceText": "#100F0F",
+    "surfaceVariant": "#FFFCF0",
+    "surfaceVariantText": "#100F0F",
+    "background": "#FFFCF0",
+    "backgroundText": "#100F0F",
+    "outline": "#B7B5AC",
+    "surfaceContainerLowest": "#fffff5",
+    "surfaceContainerLow": "#f7f5ea",
+    "surfaceContainer": "#F2F0E5",
+    "surfaceContainerHigh": "#E6E4D9",
+    "surfaceContainerHighest": "#DAD8CE",
+    "primaryText": "#CECDC3",
+    "primaryContainer": "#163B66",
+    "error": "#AF3029",
+    "warning": "#BC5215"
+  },
+  "variants": {
+    "default": "blue",
+    "options": [
+        {
+          "id": "blue",
+          "name": "Blue",
+          "dark": {
+            "primary": "#4385BE",
+            "secondary": "#4385BE",
+            "info": "#4385BE",
+            "surfaceTint": "#66A0C8"
+          },
+          "light": {
+            "primary": "#205EA6",
+            "secondary": "#205EA6",
+            "info": "#205EA6",
+            "surfaceTint": "#3171B2"
+            }
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "dark": {
+            "primary": "#D14D41",
+            "secondary": "#D14D41",
+            "info": "#D14D41",
+            "surfaceTint": "#E8705F"
+          },
+          "light": {
+            "primary": "#AF3029",
+            "secondary": "#AF3029",
+            "info": "#AF3029",
+            "surfaceTint": "#C03E35"
+            }
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "dark": {
+            "primary": "#DA702C",
+            "secondary": "#DA702C",
+            "info": "#DA702C",
+            "surfaceTint": "#EC8B49"
+          },
+          "light": {
+            "primary": "#BC5215",
+            "secondary": "#BC5215",
+            "info": "#BC5215",
+            "surfaceTint": "#CB6120"
+            }
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow",
+          "dark": {
+            "primary": "#D0A215",
+            "secondary": "#D0A215",
+            "info": "#D0A215",
+            "surfaceTint": "#DFB431"
+          },
+          "light": {
+            "primary": "#AD8301",
+            "secondary": "#AD8301",
+            "info": "#AD8301",
+            "surfaceTint": "#BE9207"
+            }
+        },
+        {
+          "id": "green",
+          "name": "Green",
+          "dark": {
+            "primary": "#879A39",
+            "secondary": "#879A39",
+            "info": "#879A39",
+            "surfaceTint": "#A0AF54"
+          },
+          "light": {
+            "primary": "#66800B",
+            "secondary": "#66800B",
+            "info": "#66800B",
+            "surfaceTint": "#768D21"
+            }
+        },
+        {
+          "id": "cyan",
+          "name": "Cyan",
+          "dark": {
+            "primary": "#3AA99F",
+            "secondary": "#3AA99F",
+            "info": "#3AA99F",
+            "surfaceTint": "#5ABDAC"
+          },
+          "light": {
+            "primary": "#24837B",
+            "secondary": "#24837B",
+            "info": "#24837B",
+            "surfaceTint": "#2F968D"
+            }
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "dark": {
+            "primary": "#8B7EC8",
+            "secondary": "#8B7EC8",
+            "info": "#8B7EC8",
+            "surfaceTint": "#A699D0"
+          },
+          "light": {
+            "primary": "#5E409D",
+            "secondary": "#5E409D",
+            "info": "#5E409D",
+            "surfaceTint": "#735EB5"
+            }
+        },
+        {
+          "id": "magenta",
+          "name": "Magenta",
+          "dark": {
+            "primary": "#CE5D97",
+            "secondary": "#CE5D97",
+            "info": "#CE5D97",
+            "surfaceTint": "#E47DA8"
+          },
+          "light": {
+            "primary": "#A02F6F",
+            "secondary": "#A02F6F",
+            "info": "#A02F6F",
+            "surfaceTint": "#B74583"
+            } 
+        }    
+    ]
+  }
+}

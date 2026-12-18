@@ -1,0 +1,26 @@
+{
+    "id": "screenkey",
+    "name": "Screenkey",
+    "capabilities": [
+        "daemon",
+        "control-center"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "An always-on-top keystroke and mouse click visualizer for tutorials.",
+    "dependencies": [
+        "python3",
+        "evtest",
+        "libinput"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "requires_dms": ">=2.0.0",
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/screenkey/screenshot.png",
+    "path": "screenkey"
+}

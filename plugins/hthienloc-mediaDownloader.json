@@ -1,0 +1,25 @@
+{
+    "id": "mediaDownloader",
+    "name": "Media Downloader",
+    "capabilities": [
+        "dankbar-widget",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Download audio and video from web links using yt-dlp",
+    "dependencies": [
+        "yt-dlp",
+        "ffmpeg"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/mediaDownloader/screenshot.png",
+    "path": "mediaDownloader",
+    "requires_dms": ">=2.0.0"
+}

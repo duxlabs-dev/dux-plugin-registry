@@ -1,0 +1,25 @@
+{
+    "id": "dankmailUnread",
+    "name": "Dux Mail",
+    "version": "0.7.2",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "productivity",
+    "repo": "https://github.com/arqueon/dux-mail",
+    "path": "dms-plugin",
+    "author": "arqueon",
+    "description": "Brings the Dux Mail desktop client into DankBar with live unread counts, per-account filters, and an Inbox/Starred/Drafts triage popout. Requires the Dux Mail app (multi-account Gmail, Microsoft Graph, and IMAP/SMTP mail client with native MCP server).",
+    "startupCheck": "./StartupCheck.qml",
+    "requires_dms": ">=2.0.0",
+    "dependencies": [
+        "dmail"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png"
+}

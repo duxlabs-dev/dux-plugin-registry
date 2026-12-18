@@ -1,0 +1,26 @@
+{
+    "id": "smartTimer",
+    "name": "Sands",
+    "capabilities": [
+        "dankbar-widget",
+        "launcher",
+        "daemon"
+    ],
+    "category": "productivity",
+    "repo": "https://github.com/lung595/Sands",
+    "author": "lung595",
+    "description": "A floating hourglass timer for your bar. Type “timer 20 min pasta” in the launcher, watch the sand fall, freeze it with a pause.",
+    "dependencies": [
+        "pw-play",
+        "libnotify",
+        "glib2"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/lung595/Sands/raw/main/docs/images/registry.png",
+    "requires_dms": ">=1.6.0"
+}

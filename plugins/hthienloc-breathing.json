@@ -1,0 +1,24 @@
+{
+    "id": "breathing",
+    "name": "Breathing Exercise",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "A guided breathing exercise tool for mindfulness and relaxation.",
+    "dependencies": [
+        "mpv",
+        "socat"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/breathing/screenshot.png",
+    "path": "breathing",
+    "requires_dms": ">=2.0.0"
+}

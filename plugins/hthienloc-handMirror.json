@@ -1,0 +1,23 @@
+{
+    "id": "handMirror",
+    "name": "Hand Mirror",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Cozy camera preview with digital zoom, snapshots, and a pinnable floating window.",
+    "dependencies": [
+        "qt6-multimedia-ffmpeg"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/handMirror/screenshot.png",
+    "path": "handMirror",
+    "requires_dms": ">=2.0.0"
+}

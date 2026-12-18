@@ -1,0 +1,15 @@
+{
+    "id": "whisperer",
+    "name": "Whisperer",
+    "capabilities": ["dankbar-widget", "ipc"],
+    "category": "utilities",
+    "repo": "https://github.com/dwright134/dms-whisperer",
+    "path": "",
+    "author": "dwright134",
+    "description": "Voice dictation: records your voice, transcribes it locally with whisper.cpp or faster-whisper (or a cloud AI model), and types the result at the cursor",
+    "dependencies": ["pipewire", "ffmpeg", "wtype", "curl", "util-linux"],
+    "requires_dms": ">=2.0.0",
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/dwright134/dms-whisperer/main/docs/popout.png"
+}

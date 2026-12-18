@@ -1,0 +1,14 @@
+{
+    "id": "liveWallpaperControl",
+    "name": "Live Wallpaper Control",
+    "capabilities": ["control-center", "wallpaper"],
+    "category": "appearance",
+    "repo": "https://github.com/Qjs3/liveWallpaperControl",
+    "author": "qjs3",
+    "description": "Control Center tile for linux-wallpaperengine-gui: toggle live wallpapers, switch between them, and pick one from a cached, searchable library.",
+    "dependencies": ["linux-wallpaperengine-gui", "linux-wallpaperengine"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "requires_dms": ">=2.1.0",
+    "screenshot": "https://raw.githubusercontent.com/Qjs3/liveWallpaperControl/main/screenshot.png"
+}

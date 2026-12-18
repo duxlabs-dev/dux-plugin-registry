@@ -1,0 +1,30 @@
+{
+    "id": "dankSoftwareDepot",
+    "name": "Dux Software Depot",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "system",
+    "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
+    "author": "Vincent Blok",
+    "description": "Software & updates center: rich update cards with release notes, app store for system repos/Flathub/AppImage with ratings and reviews, installed-software management, firmware updates and an action log. Fedora first; Debian/Ubuntu and Arch experimental.",
+    "dependencies": [
+        "python3",
+        "python3-gobject",
+        "flatpak",
+        "python3-libdnf5 (Fedora)",
+        "python3-apt (Debian/Ubuntu)",
+        "pyalpm (Arch)"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "fedora",
+        "debian",
+        "ubuntu",
+        "arch"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png",
+    "requires_dms": ">=2.0.0"
+}

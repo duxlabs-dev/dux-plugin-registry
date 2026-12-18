@@ -1,0 +1,20 @@
+{
+    "id": "markets",
+    "name": "Markets",
+    "capabilities": ["dankbar-widget"],
+    "category": "finance",
+    "repo": "https://github.com/TMS-Namespace/DMS-Markets-Plugin",
+    "description": "Near-live market prices for currencies, stocks, and commodities with charts, without any credentials.",
+    "version": "2.0.0",
+    "author": "TMS-Namespace",
+    "icon": "show_chart",
+    "type": "widget",
+    "component": "./src/QML/Widget.qml",
+    "settings": "./src/QML/Settings.qml",
+    "permissions": ["settings_read", "settings_write", "process", "network"],
+    "requires_dms": ">=2.0.0",
+    "distro": ["any"],
+    "compositors": ["any"],
+    "dependencies": ["curl", "bash", "coreutils"],
+    "screenshot": "https://github.com/TMS-Namespace/DMS-Markets-Plugin/raw/main/images/Dark-Popup.png"
+}

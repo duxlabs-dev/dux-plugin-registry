@@ -1,0 +1,22 @@
+{
+    "id": "batteryStudio",
+    "name": "Battery Studio",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/Conava/dux-plugins",
+    "path": "BatteryStudio",
+    "author": "Marlon Kranz",
+    "description": "A battery bar widget and popout with many styles and options for the system battery and connected devices",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "requires_dms": ">=2.2.0",
+    "screenshot": "https://raw.githubusercontent.com/Conava/dux-plugins/master/BatteryStudio/screenshots/overview.png"
+}

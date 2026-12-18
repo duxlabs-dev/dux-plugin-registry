@@ -1,0 +1,21 @@
+{
+    "id": "activateLinux",
+    "name": "Activate Linux Watermark",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Adds a watermark to the bottom-right of the screen",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/activateLinux/screenshot.png",
+    "path": "activateLinux",
+    "requires_dms": ">=2.0.0"
+}

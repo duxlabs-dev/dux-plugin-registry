@@ -1,0 +1,24 @@
+{
+  "id": "warpToggle",
+  "name": "WARP Toggle",
+  "capabilities": [
+    "warp-toggle",
+    "dankbar-widget",
+    "control-center"
+  ],
+  "category": "utilities",
+  "repo": "https://github.com/ahmed-mekky/dms-warp-toggle",
+  "author": "ahmed-mekky",
+  "requires_dms": ">=1.4.0",
+  "description": "Toggle Cloudflare WARP via warp-cli with live status, mode switching, and tunnel stats",
+  "dependencies": [
+    "warp-cli"
+  ],
+  "screenshot": "https://raw.githubusercontent.com/ahmed-mekky/dms-warp-toggle/main/assets/screenshot.png",
+  "compositors": [
+    "any"
+  ],
+  "distro": [
+    "any"
+  ]
+}

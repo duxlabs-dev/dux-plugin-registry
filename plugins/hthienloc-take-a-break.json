@@ -1,0 +1,23 @@
+{
+    "id": "takeABreak",
+    "name": "Take a Break",
+    "capabilities": [
+        "daemon",
+        "control-center",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "A gentle companion that reminds you to rest your eyes with short and long breaks.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/takeABreak/screenshot.png",
+    "path": "takeABreak",
+    "requires_dms": ">=2.0.0"
+}

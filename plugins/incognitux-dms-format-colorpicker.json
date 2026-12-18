@@ -1,0 +1,21 @@
+{
+  "id": "formatColorPicker",
+  "name": "Format Color Picker",
+  "description": "Choose color format before picking",
+  "author": "Incognitux",
+  "icon": "colorize",
+  "type": "widget",
+  "capabilities": [
+    "control-center",
+    "dankbar-widget"
+  ],
+  "category": "utilities",
+  "component": "./pickerWidget.qml",
+  "compositors": ["any"],
+  "distro": ["any"],
+  "dependencies": [],
+  "repo": "https://github.com/Incognitux/dms-format-color-picker",
+  "screenshot": "https://raw.githubusercontent.com/Incognitux/dms-format-color-picker/refs/heads/master/assets/screenshot1.png",
+  "permissions": ["settings_read", "settings_write"],
+  "requires_dms": ">=2.0.0"
+}

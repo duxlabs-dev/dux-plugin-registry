@@ -1,0 +1,22 @@
+{
+    "id": "emojiPicker",
+    "name": "Emoji Picker",
+    "capabilities": [
+        "daemon",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Search, copy, and paste emoji from a centered picker.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "requires_dms": ">=2.0.0",
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/emojiPicker/screenshot.png",
+    "path": "emojiPicker"
+}

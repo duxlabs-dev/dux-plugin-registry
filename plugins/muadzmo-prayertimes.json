@@ -1,0 +1,13 @@
+{
+  "id": "prayerTimes",
+  "name": "Prayer Times",
+  "capabilities": ["dankbar-widget"],
+  "category": "utilities",
+  "repo": "https://github.com/muadzmo/prayertimes",
+  "author": "muadz",
+  "description": "Display Islamic prayer times from Aladhan API",  
+  "dependencies": ["notify-send"],
+  "compositors": ["any"],
+  "distro": ["any"],
+  "screenshot": "https://raw.githubusercontent.com/muadzmo/prayertimes/refs/heads/main/screenshot.png"
+}

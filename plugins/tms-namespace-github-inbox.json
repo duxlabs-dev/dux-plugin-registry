@@ -1,0 +1,20 @@
+{
+    "id": "githubInbox",
+    "name": "GitHub Inbox",
+    "capabilities": ["dankbar-widget"],
+    "category": "productivity",
+    "repo": "https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin",
+    "description": "View and manage GitHub inbox messages (notifications) from a popup",
+    "version": "2.0.0",
+    "author": "TMS-Namespace",
+    "icon": "code",
+    "type": "widget",
+    "component": "./src/QML/Widget.qml",
+    "settings": "./src/QML/Settings.qml",
+    "permissions": ["settings_read", "settings_write", "process", "network"],
+    "requires_dms": ">=2.0.0",
+    "distro": ["any"],
+    "compositors": ["any"],
+    "dependencies": ["curl", "secret-tool", "jq", "file", "bash", "nice", "cp", "find", "mkdir", "cat", "rm", "env", "sleep"],
+    "screenshot": "https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin/raw/main/images/plugin_group_by_date.png"
+}

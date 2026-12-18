@@ -1,0 +1,77 @@
+name: Nix Prefetch
+
+on:
+  push:
+    branches:
+      - master
+  schedule:
+    - cron: 0 0 * * *
+
+jobs:
+  update:
+    if: github.repository == 'duxlabs-dev/dux-plugin-registry'
+    runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    steps:
+      - name: Create GitHub App token
+        id: app_token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+
+      - uses: cachix/install-nix-action@v31
+
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          token: ${{ steps.app_token.outputs.token }}
+
+      - name: Generate plugin data
+        run: python3 .github/nix_prefetch.py
+
+      - name: Check for changes
+        id: check_changes
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+          fi
+
+      # Check after plugins-prefetch.json is added to git.
+      # Retry transient git-host outages; only tolerate network-only failures so
+      # a real hash mismatch or build error still fails the run.
+      - name: Nix flake check
+        run: |
+          for attempt in 1 2 3; do
+            if nix flake check 2>&1 | tee flake-check.log; then
+              exit 0
+            fi
+            echo "flake check attempt $attempt failed"
+            if [ "$attempt" -lt 3 ]; then sleep $((attempt * 30)); fi
+          done
+
+          if grep -qiE 'hash mismatch|specified:|cc: command not found|No such file' flake-check.log; then
+            echo "::error::nix flake check failed with a non-transient error"
+            exit 1
+          fi
+          if grep -qiE 'returned error: 5[0-9][0-9]|unable to access|Could not resolve host|Connection timed out|error: 429' flake-check.log; then
+            echo "::warning::nix flake check failed due to transient git-host errors; skipping"
+            exit 0
+          fi
+          echo "::error::nix flake check failed"
+          exit 1
+
+      - name: Commit and push if changed
+        if: steps.check_changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app_token.outputs.token }}
+        run: |
+          git config user.name "dux-ci[bot]"
+          git config user.email "344434142+dux-ci[bot]@users.noreply.github.com"
+          git commit -m "chore: update nix prefetch data [skip ci]"
+          git pull --rebase origin ${{ github.ref_name }}
+          git push https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git HEAD:${{ github.ref_name }}

@@ -1,0 +1,13 @@
+{
+    "id": "vramMonitor",
+    "name": "VRAM Monitor",
+    "capabilities": ["dankbar-widget"],
+    "category": "monitoring",
+    "repo": "https://github.com/rollecode/dms-vram-monitor",
+    "author": "Rolle Laukkarinen",
+    "description": "NVIDIA VRAM usage as an animated progress bar in your DankBar, with a popout listing per-process VRAM and a button that sends SIGTERM to a user process (session processes excluded). Needs nvidia-smi",
+    "dependencies": ["nvidia-smi"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/rollecode/dms-vram-monitor/main/Screenshot.png"
+}

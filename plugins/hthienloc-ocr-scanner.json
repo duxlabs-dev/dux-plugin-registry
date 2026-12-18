@@ -1,0 +1,26 @@
+{
+    "id": "ocrScanner",
+    "name": "OCR Scanner",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Extract text from clipboard images or local files using Tesseract OCR.",
+    "dependencies": [
+        "tesseract",
+        "wl-clipboard",
+        "file",
+        "curl"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/ocrScanner/screenshot.png",
+    "path": "ocrScanner",
+    "requires_dms": ">=2.0.0"
+}

@@ -1,0 +1,14 @@
+{
+    "id": "waywallenTheme",
+    "name": "Waywallen Theme Sync",
+    "capabilities": ["daemon"],
+    "category": "appearance",
+    "repo": "https://github.com/Douzend/dux-waywallen-theme",
+    "author": "Douzend",
+    "description": "Syncs Dux colors with the wallpaper currently playing in Waywallen.",
+    "dependencies": ["waywallen", "sqlite3"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/Douzend/dux-waywallen-theme/main/assets/screenshot.png",
+    "requires_dms": ">=2.1.0"
+}

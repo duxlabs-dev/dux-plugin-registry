@@ -1,0 +1,21 @@
+{
+    "id": "gitmojiLauncher",
+    "name": "Gitmoji Launcher",
+    "capabilities": [
+        "launcher"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/lucyfire/dms-plugins",
+    "path": "gitmojiLauncher",
+    "author": "lucyfire",
+    "description": "Search and copy gitmojis from https://gitmoji.dev",
+    "dependencies": [
+        "wl-copy"
+    ],
+    "compositors": ["any"],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Lucyfire/dms-plugins/blob/master/gitmojiLauncher/screenshot.png?raw=true",
+    "requires_dms": ">=0.2.4"
+}

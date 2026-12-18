@@ -1,0 +1,20 @@
+{
+    "id": "xrayWallpaper",
+    "name": "Xray Wallpaper",
+    "capabilities": [
+        "daemon"
+    ],
+    "category": "appearance",
+    "repo": "https://github.com/satoshoe-dev/dms-xray-wallpaper",
+    "author": "satoshoe",
+    "description": "Two wallpapers on top of each other: around the pointer the upper one has a soft hole that shows the picture underneath. Follows the pointer on the desktop, and a peek mode opens a round view above the windows.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/satoshoe-dev/dms-xray-wallpaper/main/assets/screenshot.png",
+    "requires_dms": ">=2.0.0"
+}

@@ -1,0 +1,27 @@
+{
+    "id": "ipIndicator",
+    "name": "IP Indicator",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "system",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Display public IP address, ISP, and location with a privacy-focused toggle.",
+    "dependencies": [
+        "curl",
+        "iproute2",
+        "iputils",
+        "libnotify",
+        "wl-clipboard"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/ipIndicator/screenshot.png",
+    "path": "ipIndicator",
+    "requires_dms": ">=2.0.0"
+}

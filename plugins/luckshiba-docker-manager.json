@@ -1,0 +1,16 @@
+
+{
+    "id": "dockerManager",
+    "name": "Docker Manager",
+    "capabilities": ["dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/LuckShiba/DmsDockerManager",
+    "author": "LuckShiba",
+    "description": "Display Docker/Podman container status and management controls",
+    "dependencies": ["docker or podman"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "featured": true,
+    "screenshot": "https://raw.githubusercontent.com/LuckShiba/DmsDockerManager/main/assets/screenshot.png",
+    "requires_dms": ">=0.3.0"
+}

@@ -1,0 +1,26 @@
+{
+    "id": "lastfmScrobbler",
+    "name": "DMS Last.fm & ListenBrainz Scrobbler",
+    "version": "1.5.0",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "control-center",
+        "ipc"
+    ],
+    "category": "media",
+    "repo": "https://github.com/arqueon/dms-scrobbler",
+    "author": "arqueon",
+    "description": "Last.fm and ListenBrainz companion for DMS: scrobbling, love/unlove feedback sync, Control Center tile, profile links, and a per-service offline retry queue. Optional remote Now Playing polls Last.fm or ListenBrainz; optional artwork search sends track metadata to YouTube Music. An optional MPRIS bridge needs a C compiler, libsystemd and json-c headers.",
+    "requires_dms": ">=1.5.0",
+    "dependencies": [
+        "python3"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/arqueon/dms-scrobbler/main/assets/screenshot.png"
+}

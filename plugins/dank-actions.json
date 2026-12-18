@@ -1,0 +1,15 @@
+{
+    "id": "dankActions",
+    "name": "Dank Actions",
+    "capabilities": ["dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/duxlabs-dev/dux-plugins",
+    "path": "DankActions",
+    "author": "Dux Labs",
+    "firstParty": true,
+    "description": "Add customizable, scriptable actions to your bar.",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-actions.png"
+}

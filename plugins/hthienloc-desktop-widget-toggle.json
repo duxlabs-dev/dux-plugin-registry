@@ -1,0 +1,23 @@
+{
+    "id": "desktopWidgetToggle",
+    "name": "Desktop Widget Toggle",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Toggle visibility of desktop widget groups as overlay",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/desktopWidgetToggle/screenshot.png",
+    "path": "desktopWidgetToggle",
+    "requires_dms": ">=2.0.0"
+}

@@ -1,0 +1,175 @@
+{
+  "id": "peaceAndQuiet",
+  "name": "Peace & Quiet",
+  "version": "1.0.2",
+  "author": "ernestowg",
+  "description": "Light and dark theme with pastel accents and purple hues",
+  "dark": {
+    "primaryText": "#1e1e00",
+    "surface": "#130f1a",
+    "surfaceText": "#f0f0f0",
+    "surfaceVariant": "#221d26",
+    "background": "#09070d",
+    "backgroundText": "#f0f0f0",
+    "surfaceContainerLowest": "#090510",
+    "surfaceContainerLow": "#000003",
+    "surfaceContainer": "#09070d",
+    "surfaceContainerHigh": "#221f26",
+    "surfaceContainerHighest": "#17141a",
+    "error": "#f38ba8",
+    "warning": "#fab387"
+  },
+  "light": {
+    "primaryText": "#ffffff",
+    "surface": "#ede8f5",
+    "surfaceText": "#1e1824",
+    "surfaceVariant": "#e0d5ee",
+    "background": "#f5f0fa",
+    "backgroundText": "#1e1824",
+    "surfaceContainerLowest": "#f2eef8",
+    "surfaceContainerLow": "#faf6fd",
+    "surfaceContainer": "#f5f0fa",
+    "surfaceContainerHigh": "#e8e0f2",
+    "surfaceContainerHighest": "#ede8f5",
+    "error": "#b0324e",
+    "warning": "#b05520"
+  },
+  "variants": {
+    "default": "salmon",
+    "options": [
+      {
+        "id": "salmon",
+        "name": "Salmon",
+        "dark": {
+          "primary": "#eda792",
+          "primaryContainer": "#8c645b",
+          "secondary": "#49ccd2",
+          "surfaceVariantText": "#f0f0f0",
+          "surfaceTint": "#eda792",
+          "outline": "#d9bcb8",
+          "info": "#49ccd2"
+        },
+        "light": {
+          "primary": "#c4613e",
+          "primaryContainer": "#f5d8cf",
+          "secondary": "#3a9bb8",
+          "surfaceVariantText": "#3a2820",
+          "surfaceTint": "#c4613e",
+          "outline": "#b89090",
+          "info": "#3a9bb8"
+        }
+      },
+      {
+        "id": "cyan",
+        "name": "Cyan",
+        "dark": {
+          "primary": "#49ccd2",
+          "primaryContainer": "#5b878c",
+          "secondary": "#eda792",
+          "surfaceVariantText": "#b8d5d9",
+          "surfaceTint": "#49ccd2",
+          "outline": "#b8d5d9",
+          "info": "#49ccd2"
+        },
+        "light": {
+          "primary": "#2e8fad",
+          "primaryContainer": "#c8ecf5",
+          "secondary": "#c4613e",
+          "surfaceVariantText": "#1a3040",
+          "surfaceTint": "#2e8fad",
+          "outline": "#6aafc4",
+          "info": "#2e8fad"
+        }
+      },
+      {
+        "id": "mint",
+        "name": "Mint",
+        "dark": {
+          "primary": "#92eda7",
+          "primaryContainer": "#5b8c7e",
+          "secondary": "#b8a8f0",
+          "surfaceVariantText": "#b8d9ce",
+          "surfaceTint": "#92eda7",
+          "outline": "#b8d9ce",
+          "info": "#b8a8f0"
+        },
+        "light": {
+          "primary": "#2e9e55",
+          "primaryContainer": "#c8f0d8",
+          "secondary": "#6b54c7",
+          "surfaceVariantText": "#1a3028",
+          "surfaceTint": "#2e9e55",
+          "outline": "#6abf90",
+          "info": "#6b54c7"
+        }
+      },
+      {
+        "id": "lavender",
+        "name": "Lavender",
+        "dark": {
+          "primary": "#b8a8f0",
+          "primaryContainer": "#745b8c",
+          "secondary": "#92eda7",
+          "surfaceVariantText": "#c9b8d9",
+          "surfaceTint": "#b8a8f0",
+          "outline": "#c9b8d9",
+          "info": "#92eda7"
+        },
+        "light": {
+          "primary": "#6b54c7",
+          "primaryContainer": "#ddd8f8",
+          "secondary": "#2e9e55",
+          "surfaceVariantText": "#28204a",
+          "surfaceTint": "#6b54c7",
+          "outline": "#a090cc",
+          "info": "#2e9e55"
+        }
+      },
+      {
+        "id": "blue",
+        "name": "Blue",
+        "dark": {
+          "primary": "#a2d2ff",
+          "primaryContainer": "#5b748c",
+          "secondary": "#ed92d8",
+          "surfaceVariantText": "#b8c9d9",
+          "surfaceTint": "#a2d2ff",
+          "outline": "#b8c9d9",
+          "info": "#a2d2ff"
+        },
+        "light": {
+          "primary": "#3a547d",
+          "primaryContainer": "#cce0f8",
+          "secondary": "#b83a99",
+          "surfaceVariantText": "#182840",
+          "surfaceTint": "#3a547d",
+          "outline": "#889cbb",
+          "info": "#3a547d"
+        }
+      },
+      {
+        "id": "pink",
+        "name": "Pink",
+        "dark": {
+          "primary": "#ed92d8",
+          "primaryContainer": "#8c5b6e",
+          "secondary": "#a2d2ff",
+          "surfaceVariantText": "#d9b8c4",
+          "surfaceTint": "#ed92d8",
+          "outline": "#d9b8c4",
+          "info": "#a2d2ff"
+        },
+        "light": {
+          "primary": "#b83a99",
+          "primaryContainer": "#f5ccec",
+          "secondary": "#3a547d",
+          "surfaceVariantText": "#401830",
+          "surfaceTint": "#b83a99",
+          "outline": "#c47ab0",
+          "info": "#3a547d"
+        }
+      }
+    ]
+  },
+  "sourceDir": "peace-and-quiet"
+}

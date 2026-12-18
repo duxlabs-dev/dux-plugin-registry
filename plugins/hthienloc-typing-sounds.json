@@ -1,0 +1,27 @@
+{
+    "id": "typingSounds",
+    "name": "Typing Sounds",
+    "capabilities": [
+        "daemon",
+        "control-center"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Play mechanical keyboard sounds as you type",
+    "dependencies": [
+        "evtest",
+        "libinput",
+        "ffmpeg",
+        "python3"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/typingSounds/screenshot.png",
+    "path": "typingSounds",
+    "requires_dms": ">=2.0.0"
+}

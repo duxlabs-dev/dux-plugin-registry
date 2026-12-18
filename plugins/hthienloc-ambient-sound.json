@@ -1,0 +1,24 @@
+{
+    "id": "ambientSound",
+    "name": "Ambient Sounds",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "author": "Loc Huynh",
+    "description": "Play ambient focus sounds with integrated sleep timer and volume control.",
+    "dependencies": [
+        "mpv",
+        "socat"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/ambientSound/screenshot.png",
+    "path": "ambientSound",
+    "requires_dms": ">=2.0.0"
+}

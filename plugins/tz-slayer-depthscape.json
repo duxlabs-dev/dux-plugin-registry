@@ -1,0 +1,22 @@
+{
+    "id": "depthscape",
+    "name": "Depthscape",
+    "version": "0.5.0",
+    "category": "appearance",
+    "repo": "https://github.com/Tz-slayer/depthscape",
+    "author": "Tz-slayer",
+    "description": "Depth-aware wallpaper occlusion and interactive 3D spatial parallax for Dux Shell.",
+    "capabilities": [
+        "daemon"
+    ],
+    "dependencies": [
+        "curl"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/Tz-slayer/depthscape/main/assets/screenshot.png"
+}
