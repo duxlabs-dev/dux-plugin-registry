@@ -2,6 +2,7 @@
     "id": "dmsBoard",
     "name": "DMS Board",
     "capabilities": [
+        "daemon",
         "dankbar-widget"
     ],
     "category": "productivity",
@@ -19,5 +20,5 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/ksckaan1/dms-board/main/screenshots/board-kanban.png",
-    "requires_dms": ">=1.2.0"
+    "requires_dms": ">=1.5.0"
 }
