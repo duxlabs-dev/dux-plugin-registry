@@ -4491,12 +4491,12 @@
     "url": "https://github.com/alcxyz/DankSession"
   },
   "dankSoftwareDepot": {
-    "date": "2026-12-15T07:28:11+01:00",
+    "date": "2026-12-17T22:09:27+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-xy2Kd+LilYyPNVNzDgZdJUK95JUVbHUGHs1MpubjJ6k=",
+    "hash": "sha256-qiZ1nWSVym+0dOOy7uV7rTJEdoz4dsw3sNPL1yx+Mac=",
     "leaveDotGit": false,
     "meta": {
       "author": "Vincent Blok",
@@ -4527,12 +4527,12 @@
       "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png",
-      "version": "2.4.1"
+      "version": "2.6.0"
     },
-    "path": "/nix/store/3iv2gpvgxqrg2nf5kfgzv53iqrna0763-DuxSoftwareDepot",
-    "rev": "d2f6ac2357fec4f492c70aec58394d1250843e37",
+    "path": "/nix/store/6fwgs48b0qg5jv6k29vyy8kvw31zialw-DuxSoftwareDepot",
+    "rev": "338b2249b6a0eead0b6f608911a65af3abea42cc",
     "rootDir": "",
-    "sha256": "1a97wgkack6d3q37av0mjpjbshi5bl30wwsk6n7qr5g2w9vqlbf7",
+    "sha256": "19rigqndgjykn0vwqxpqiiv48cmdggjyxcp3fjs6zjlmcjfpa9ma",
     "url": "https://github.com/vinceecniv/DuxSoftwareDepot"
   },
   "dankSpotify": {
@@ -4991,12 +4991,12 @@
     "url": "https://github.com/augustocdias/dank-pinentry"
   },
   "dankmailUnread": {
-    "date": "2026-12-15T18:27:25-06:00",
+    "date": "2026-12-17T13:57:30-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-NWwW5cyrPEcua3kQ5ek60+J6OBHGNd4sJTlfo3YMEn4=",
+    "hash": "sha256-/L2kAGLTSecI0gZRcoDMcu8tdv5YvULUePfiqceWJOk=",
     "leaveDotGit": false,
     "meta": {
       "author": "arqueon",
@@ -5021,12 +5021,12 @@
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/arqueon/dux-mail/main/assets/screenshot.png",
       "startupCheck": "./StartupCheck.qml",
-      "version": "0.9.0"
+      "version": "0.9.1"
     },
-    "path": "/nix/store/wd7s9l0m1gi2y4901g62md6xckw3dq17-dux-mail",
-    "rev": "80657242c483b63bf67423efe4726fa8396ecd26",
+    "path": "/nix/store/nmgg9g5xk7d1j1qkn6js9fgq8ip0x74p-dux-mail",
+    "rev": "6b2a4cf85ad1afedae0c8a86ce90279e7d205942",
     "rootDir": "",
-    "sha256": "0zhj1iva6prr4lndwdf624w7mqnk7blya43rdcp4fg5brkjicv1m",
+    "sha256": "1s94jv3skqppg3a45gaqzrv2vvvjrj074l86s84ffjfkc80a9ggw",
     "url": "https://github.com/arqueon/dux-mail"
   },
   "dankscale": {
@@ -6837,12 +6837,12 @@
     "url": "https://github.com/Gamen0ut/Duck"
   },
   "duxHerdrFleet": {
-    "date": "2026-11-25T00:29:30-06:00",
+    "date": "2026-12-17T19:03:03-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-hVwJpY8UzCeLVvUQ+ujgLyqu2UfctaXVr4EZYuz4aAE=",
+    "hash": "sha256-Oi4f0tkQr6hXFSCxDMaeC1vHzRlNYId7YyYvL4cKLjY=",
     "leaveDotGit": false,
     "meta": {
       "author": "arqueon",
@@ -6878,12 +6878,12 @@
       "screenshot": "https://raw.githubusercontent.com/arqueon/dux-herdr-fleet/main/assets/screenshot.png",
       "settings": "./HerdrFleetSettings.qml",
       "type": "widget",
-      "version": "1.3.3"
+      "version": "2.0.5"
     },
-    "path": "/nix/store/ljgsjgygiph5gc7lpqzv2pw44zyjnc1z-dux-herdr-fleet",
-    "rev": "878aaface5300154c2827e527302cadf14f44eb6",
+    "path": "/nix/store/1xwgv72c2fgkllalrl751lmysni3dzjh-dux-herdr-fleet",
+    "rev": "5c5a302adaa719f721e6703a7b470e3b9b508bdc",
     "rootDir": "",
-    "sha256": "00b8z3n646c1mzasbdfw8zcswaigw3lgl47mas5jgk0liyjhjp45",
+    "sha256": "0dif1a3jybr6cdxqfq2d376wfnqbkv30rc902mbsibqhv791ybis",
     "url": "https://github.com/arqueon/dux-herdr-fleet"
   },
   "duxKeePassXC": {
@@ -10942,12 +10942,12 @@
     "url": "https://github.com/arcatva/dms-next-boot-selector"
   },
   "nexusAi": {
-    "date": "2026-11-28T22:30:41+01:00",
+    "date": "2026-12-17T22:07:45+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-/LpXfNfw31vNrSAYkK1bIeNlird9nqjdiscojYDfcyc=",
+    "hash": "sha256-XhgdH+Mqc/wqLiyIyTp7OqcDYSXcVo8ZcQdO+T5/+vU=",
     "leaveDotGit": false,
     "meta": {
       "author": "myNicole98",
@@ -10969,12 +10969,12 @@
       "name": "Nexus AI",
       "repo": "https://github.com/myNicole98/NexusAI-DMS",
       "screenshot": "https://github.com/myNicole98/NexusAI-DMS/blob/main/resources/attachments/preview.png",
-      "version": "5.1.0"
+      "version": "5.2.0"
     },
-    "path": "/nix/store/jsnqjli8515szf5di99n9b4chnix7wda-NexusAI-DMS",
-    "rev": "27940848ee9787c4861bc30be96402c25c04c30d",
+    "path": "/nix/store/lnhy8bsdvb6bn4b9wvv9fw3wr7rm4gvd-NexusAI-DMS",
+    "rev": "b52460fdf39fe087bda388734cf04b28a7589590",
     "rootDir": "",
-    "sha256": "09vkvy08sa67ibfsi7kxny56bqr1bfnr0610mp6mppzhsxy5gfpw",
+    "sha256": "1xgsgwzgjkh7f4cqymnw4mhh79rsgcxck21c5qmgqwrawcgis62y",
     "url": "https://github.com/myNicole98/NexusAI-DMS"
   },
   "nightModeControl": {
@@ -13183,12 +13183,12 @@
     "url": "https://github.com/trashcat53/DesktopCorners-DuxLabs-QMS-Plugin.git"
   },
   "sathiAi": {
-    "date": "2026-12-15T01:07:49Z",
+    "date": "2026-12-16T23:10:18-07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-mE0jaub+/xBtxNF5AHNqOlZr+lotr9AWDy11lTH1Qa4=",
+    "hash": "sha256-kZ39g8iwOkGe2xibBhu9tp4awJItozRhMiaFEg2975U=",
     "leaveDotGit": false,
     "meta": {
       "author": "SSingh44",
@@ -13211,10 +13211,10 @@
       "screenshot": "https://raw.githubusercontent.com/ss44/sathi.ai/refs/heads/master/assets/screenshot-01.png",
       "version": "1.26.51"
     },
-    "path": "/nix/store/17gjrv3p4ykckybidgf0g7zp60y4n50l-sathi.ai",
-    "rev": "0c79ee9997e11c57e55454889b15cefff495687a",
+    "path": "/nix/store/hp7wl7xybbhnsj40nrwq2jh21jxn8ynl-sathi.ai",
+    "rev": "75dfaa8b889d46312ddca3849d7ece4cc4a0f544",
     "rootDir": "",
-    "sha256": "1bj1ylqrax9d1wbd1brdbbx6nmisd9rh0yfiqini1zzywrm26kcq",
+    "sha256": "15ggpl6i519669hk98rdjb01m7mnpldhd6qqvfg42fmhr21zv7ci",
     "url": "https://github.com/ss44/sathi.ai"
   },
   "scratchpadHelper": {
