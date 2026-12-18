@@ -7,7 +7,7 @@
     "category": "productivity",
     "repo": "https://github.com/ksckaan1/dms-board",
     "author": "ksckaan1",
-    "description": "Workspace-based notes and kanban board with a full clipboard manager (search, delete/wipe history, optional auto-paste). Stores data in ~/.config/dms-board and exports notes to ~/Documents.",
+    "description": "Workspace-based notes and kanban board with a full clipboard manager (search, delete/wipe history, optional auto-paste). Stores data in ~/.config/dms-board and exports notes to ~/Documents. cliphist and wl-clipboard are optional fallbacks when the built-in DMS clipboard is disabled.",
     "dependencies": [
         "cliphist",
         "wl-clipboard"
