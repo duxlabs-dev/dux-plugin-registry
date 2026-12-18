@@ -10,7 +10,7 @@
     "category": "monitoring",
     "repo": "https://github.com/arqueon/dux-herdr-fleet",
     "description": "Multi-machine agent monitor and inline triage popup for Herdr Desktop App (herdr-app) and herdr-core (hc): per-state counts, read/reply/interrupt, launch spaces/tabs/agents, kill/remove terminals, and alerts. Fork of Mor-dev/herdr-agent-monitor.",
-    "version": "2.0.6",
+    "version": "2.0.7",
     "author": "arqueon",
     "icon": "hub",
     "type": "widget",
