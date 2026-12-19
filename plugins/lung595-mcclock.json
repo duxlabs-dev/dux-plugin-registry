@@ -1,0 +1,24 @@
+{
+    "id": "mcClock",
+    "name": "Minecraft Clock",
+    "capabilities": [
+        "daemon",
+        "desktop-widget",
+        "dash-card"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/lung595/mcClock",
+    "author": "lung595",
+    "description": "The Minecraft clock item, pixel for pixel, on the desktop and as a dashboard card, turning with your local time. Textures downloaded from Mojang once on first start (~43 MB client jar).",
+    "dependencies": [
+        "unzip"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/lung595/mcClock/6d922c539d91141f41bcfea2b8550c5631eba373/docs/images/hero.png",
+    "requires_dms": ">=2.0.0"
+}
