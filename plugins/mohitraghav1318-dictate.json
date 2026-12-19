@@ -1,0 +1,26 @@
+{
+    "id": "dictate",
+    "name": "Dictate",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "control-center",
+        "ipc"
+    ],
+    "category": "productivity",
+    "repo": "https://github.com/mohitraghav1318/dms-dictate",
+    "author": "mohitraghav1318",
+    "description": "Voice dictation: press a shortcut, speak, and your words are typed at the cursor. Transcribes locally with whisper.cpp or faster-whisper, or with any OpenAI-compatible cloud API. The shortcut is set from the plugin settings.",
+    "dependencies": [
+        "pipewire",
+        "whisper.cpp",
+        "wtype"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/mohitraghav1318/dms-dictate/main/assets/screenshot.png"
+}
