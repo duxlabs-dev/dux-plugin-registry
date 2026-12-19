@@ -1,0 +1,21 @@
+{
+    "id": "dmsClock",
+    "name": "DMS Clock",
+    "capabilities": [
+        "launcher",
+        "daemon",
+        "dash-tab",
+        "dash-card",
+        "dankbar-widget",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/AlekseiTovkachev/dms-clock",
+    "author": "Aleksei Tovkachev",
+    "description": "Android Clock-style time suite for DMS 2.x with Alarms, World Clock, Timers, Stopwatch, and Pomodoro",
+    "dependencies": ["pw-play or paplay (optional, for alarm sound)"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "requires_dms": ">=2.1.1",
+    "screenshot": "https://raw.githubusercontent.com/AlekseiTovkachev/dms-clock/v0.2.0/docs/screenshots/world-clock.png"
+}
