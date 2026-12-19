@@ -1,0 +1,15 @@
+{
+    "id": "hyprDesktop",
+    "name": "Hypr Desktop",
+    "capabilities": ["daemon", "dankbar-widget", "ipc"],
+    "category": "utilities",
+    "repo": "https://github.com/KadirJeager/dms-hypr-desktop",
+    "path": "plugin",
+    "author": "KadirJeager",
+    "description": "Floating desktop workflow and Show Desktop bar button for Hyprland (Lua >= 0.56): window snapping (halves/quarters & drag preview), linked resize, independent maximize, persistent per-app size, live Alt+Tab switcher, window overview, titlebar context menu and dock minimize. Run setup.sh (or click Install / Update Backend in plugin settings) to install the masaustu.lua bridge and hyprpm C++ plugins: https://github.com/KadirJeager/dms-hypr-desktop#installation",
+    "dependencies": ["hyprpm", "jq"],
+    "compositors": ["hyprland"],
+    "distro": ["any"],
+    "requires_dms": ">=2.2.0",
+    "screenshot": "https://raw.githubusercontent.com/KadirJeager/dms-hypr-desktop/main/assets/screenshot.png"
+}
