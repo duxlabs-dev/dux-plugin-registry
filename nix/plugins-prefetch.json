@@ -6837,12 +6837,12 @@
     "url": "https://github.com/Gamen0ut/Duck"
   },
   "duxHerdrFleet": {
-    "date": "2026-12-17T19:03:03-06:00",
+    "date": "2026-12-18T11:37:00-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-Oi4f0tkQr6hXFSCxDMaeC1vHzRlNYId7YyYvL4cKLjY=",
+    "hash": "sha256-GgWMbRpw+0N0D/0WG1nui4xs5m3++JEzRD/2atZ2d2o=",
     "leaveDotGit": false,
     "meta": {
       "author": "arqueon",
@@ -6878,12 +6878,12 @@
       "screenshot": "https://raw.githubusercontent.com/arqueon/dux-herdr-fleet/main/assets/screenshot.png",
       "settings": "./HerdrFleetSettings.qml",
       "type": "widget",
-      "version": "2.0.5"
+      "version": "2.0.7"
     },
-    "path": "/nix/store/1xwgv72c2fgkllalrl751lmysni3dzjh-dux-herdr-fleet",
-    "rev": "5c5a302adaa719f721e6703a7b470e3b9b508bdc",
+    "path": "/nix/store/h5wqq3rcc1gxp3w47whxdhqxs8hswrc2-dux-herdr-fleet",
+    "rev": "f69cd0e8a4c8d33a5cf8fa9e48f10488ce2ca082",
     "rootDir": "",
-    "sha256": "0dif1a3jybr6cdxqfq2d376wfnqbkv30rc902mbsibqhv791ybis",
+    "sha256": "0skpfvb6mxiz8hrr3y7ydpk6r34bxrcin5px1xs47yvh39nqq18s",
     "url": "https://github.com/arqueon/dux-herdr-fleet"
   },
   "duxKeePassXC": {
@@ -14034,12 +14034,12 @@
     "url": "https://github.com/SssiiiSssii1/dms-sisyphus"
   },
   "sitStandReminder": {
-    "date": "2026-11-23T00:09:37+01:00",
+    "date": "2026-12-18T16:19:47+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-EX2mV/zo5a21CRclSe4kPmy6ownzSjkXdZ0qJledZco=",
+    "hash": "sha256-fGyGbogPlEx9RGClbFVdwKIChjAyvgjiw0c6jMQqNjk=",
     "leaveDotGit": false,
     "meta": {
       "author": "Justus",
@@ -14066,10 +14066,10 @@
       "screenshot": "https://raw.githubusercontent.com/knappancash/SitStandReminder/main/sit-stand-reminder-preview.png",
       "version": "1.4.0"
     },
-    "path": "/nix/store/hkw248qv2jlc811l143m9vnfyz721scx-SitStandReminder",
-    "rev": "5f6453453b25e68c65c2cf3aa303f68ac0ba1c70",
+    "path": "/nix/store/9lv3dsx7lqnww79xxwpmsxab2f4y9xa1-SitStandReminder",
+    "rev": "be768ac43ccb4e2950247875b2ab0846d72dbe86",
     "rootDir": "",
-    "sha256": "1jk5kmbjcalxflbkjjpk16ivlv1y4kp4j98p16ssvrg8zibscz8i",
+    "sha256": "0f9n5b28qfj7qgi0igij623058n0bmanr9b08iylr50gi1p8cv3w",
     "url": "https://github.com/knappancash/SitStandReminder"
   },
   "skykeepReminders": {
@@ -15569,12 +15569,12 @@
     "url": "https://github.com/NordicsSys/dms-usb-manager"
   },
   "vMonitorSRV": {
-    "date": "2026-10-27T22:59:05-06:00",
+    "date": "2026-12-18T19:30:38-06:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-fZ1vtMu9jBKCcaBIKpACXi8Ku0tR5bFlJQNANsDm5hM=",
+    "hash": "sha256-Xc7Plx9lqxYKDCVS7Jw33xyoNqU5LmiMAzOF2ywi/QE=",
     "leaveDotGit": false,
     "meta": {
       "author": "JessVolet",
@@ -15599,12 +15599,12 @@
       "name": "VMonitorSRV",
       "repo": "https://github.com/JessVolet/VMonitorSRV",
       "screenshot": "https://raw.githubusercontent.com/JessVolet/VMonitorSRV/main/screenshot.png",
-      "version": "2.2.0"
+      "version": "3.0.0"
     },
-    "path": "/nix/store/bzcja0y8b9x4nzgyi3na4aks4x7di2gb-VMonitorSRV",
-    "rev": "fe14edc86e1ac9e4c1fc0f6af06fdff079292858",
+    "path": "/nix/store/cz7b9wlk9xj3wamfbahyk78ksgkfcwkn-VMonitorSRV",
+    "rev": "f6cdf70686b787e2be4da3850388dcb9a97312f8",
     "rootDir": "",
-    "sha256": "04z6wv03ch034mjv3rai9fxhlbsy0a82lj50f611535xrfs6z7bx",
+    "sha256": "00gx48ndp19k0f66hbirllvah76z6yffqli51h51dav53ybwzkjx",
     "url": "https://github.com/JessVolet/VMonitorSRV"
   },
   "virtManager": {
