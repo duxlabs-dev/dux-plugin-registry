@@ -7,7 +7,7 @@
   "author": "MoemenBenMohamed",
   "description": "Dynamic Island-style notification overlay above fullscreen apps with hover-to-expand, app icon resolution, and multi-notification switching.",
   "dependencies": [],
-  "compositors": ["mango"],
+  "compositors": ["any"],
   "distro": ["any"],
   "requires_dms": ">=2.2.0",
   "screenshot": "https://raw.githubusercontent.com/MoemenKarmaoui/fullscreen-notification-island/main/assets/screenshot.png"
