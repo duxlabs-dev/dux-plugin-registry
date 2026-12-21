@@ -1,0 +1,22 @@
+{
+    "id": "appleReminders",
+    "name": "Apple Reminders",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "productivity",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "appleReminders",
+    "author": "DrVivekLinux",
+    "description": "macOS-style Reminders widget with interactive checklists (.json & .md)",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleReminders.png",
+    "requires_dms": ">=2.2.0"
+}

@@ -1,0 +1,22 @@
+{
+    "id": "appleClock",
+    "name": "Apple Clock",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "appleClock",
+    "author": "DrVivekLinux",
+    "description": "macOS Sonoma/Sequoia-style analog clock widget",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleClock.png",
+    "requires_dms": ">=2.2.0"
+}

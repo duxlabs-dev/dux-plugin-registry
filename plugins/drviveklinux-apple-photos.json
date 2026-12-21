@@ -1,0 +1,22 @@
+{
+    "id": "applePhotos",
+    "name": "Apple Photos",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "appearance",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "applePhotos",
+    "author": "DrVivekLinux",
+    "description": "macOS-style Featured Photos slideshow widget with smooth crossfade",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/applePhotos.png",
+    "requires_dms": ">=2.2.0"
+}

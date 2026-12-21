@@ -1,0 +1,22 @@
+{
+    "id": "appleCalendar",
+    "name": "Apple Calendar",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "productivity",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "appleCalendar",
+    "author": "DrVivekLinux",
+    "description": "macOS-style Calendar widget with Month, Date, and Up Next layouts",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleCalendar.png",
+    "requires_dms": ">=2.2.0"
+}

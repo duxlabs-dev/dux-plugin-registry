@@ -1,0 +1,22 @@
+{
+    "id": "appleWeather",
+    "name": "Apple Weather",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "appleWeather",
+    "author": "DrVivekLinux",
+    "description": "macOS-style Weather widget with dynamic sky gradients and 5-day forecast",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleWeather.png",
+    "requires_dms": ">=2.2.0"
+}
