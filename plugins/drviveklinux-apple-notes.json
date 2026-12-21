@@ -8,7 +8,7 @@
     "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
     "path": "appleNotes",
     "author": "DrVivekLinux",
-    "description": "macOS-style Notes widget with live Markdown editing and folder browser",
+    "description": "Plain-text .md and .txt notes widget with single-note and folder browser modes",
     "dependencies": [],
     "compositors": [
         "any"
