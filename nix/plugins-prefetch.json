@@ -4491,12 +4491,12 @@
     "url": "https://github.com/alcxyz/DankSession"
   },
   "dankSoftwareDepot": {
-    "date": "2026-12-19T12:11:18+01:00",
+    "date": "2026-12-20T13:43:26+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-TgCDqqPCXcG4cRpxiNXtQVOhj/PdZVXz7gLtCMzR/QA=",
+    "hash": "sha256-M7D4xg2BtQaI+ynZY2QlpGLkh8X7rfXMjZGIJhhDpfE=",
     "leaveDotGit": false,
     "meta": {
       "author": "Vincent Blok",
@@ -4527,12 +4527,12 @@
       "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png",
-      "version": "2.6.2"
+      "version": "2.6.3"
     },
-    "path": "/nix/store/qwq8dxfz7kbm4s5ddx9a6y84cz09k75c-DuxSoftwareDepot",
-    "rev": "7a1a53ccbf05b8d42ea87477aa977bcd8edd8b7d",
+    "path": "/nix/store/c5kqfr11ar1lp0yd2zzha5jmfz4br9gw-DuxSoftwareDepot",
+    "rev": "389b7916923a731dd2ce89fb29ec86c83ea97675",
     "rootDir": "",
-    "sha256": "007xs760iv82xvrmarfxyf7s2ls1xpaqhw8sf6wc2pf2lfm8602f",
+    "sha256": "1wd58cc2d24iip6gbbgvqn3y8qm44mj67n99zf40ddc11p3gic1k",
     "url": "https://github.com/vinceecniv/DuxSoftwareDepot"
   },
   "dankSpotify": {
@@ -9517,12 +9517,12 @@
     "url": "https://github.com/sgtaziz/dms-wallpaperengine"
   },
   "liveChartSchedule": {
-    "date": "2026-12-09T12:42:05+05:30",
+    "date": "2026-12-20T16:58:20+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-8BsjEFMUCS2lAS2guwXtKdIplQkbiURpKNXZHgA9DV4=",
+    "hash": "sha256-eCrmT7qzZosi3ebHFVvo31qclaVTgvTteX4iiWxcNYY=",
     "leaveDotGit": false,
     "meta": {
       "author": "JDKamalakar",
@@ -9554,12 +9554,12 @@
       "screenshot": "https://raw.githubusercontent.com/JDKamalakar/DMS-LiveChart.me/refs/heads/main/assets/POP-Up_UI.png",
       "settings": "./LiveChartSettings.qml",
       "type": "widget",
-      "version": "3.0.3"
+      "version": "3.2.0"
     },
-    "path": "/nix/store/9kg63qycgx4klwh6jh2x3aq7r0np0n0z-DMS-LiveChart.me",
-    "rev": "0893e0146aff51b3456ac0ce0476899859135cb5",
+    "path": "/nix/store/y4zdrap8g0pwh4q1h600flrdd9sfkg9h-DMS-LiveChart.me",
+    "rev": "e2889625887e8f3bb2cf6b54245833f24e935877",
     "rootDir": "",
-    "sha256": "0phd7l01xnfm51ll928v16ajkli9xl2vp81d06jjs28lac8266zh",
+    "sha256": "11imbin8j8kyg7nz90jklnarqnnzx1dibiz6vli8nrmkp97ycakq",
     "url": "https://github.com/JDKamalakar/DMS-LiveChart.me"
   },
   "liveLyrics": {
@@ -13684,12 +13684,12 @@
     "url": "https://github.com/AwesomeMi/dms-shazam"
   },
   "shelf": {
-    "date": "2026-12-15T23:20:46+01:00",
+    "date": "2026-12-20T15:45:41+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-lXcQPQoz+Ww0kp+3SwD37T6l3nrDmXZ/FB4vi0+ceL4=",
+    "hash": "sha256-UnmqD805/69RYdt6CMD3r6+AT/n7bP1OoQaOUdJ0enQ=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13762,12 +13762,12 @@
       "repo": "https://github.com/lung595/Shelf",
       "requires_dms": ">=2.1.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/Shelf/main/docs/media/registry.png",
-      "version": "2.2.0"
+      "version": "3.0.1"
     },
-    "path": "/nix/store/cc2a4rnhw2iq5hdqy0qghw2hclggwpn9-Shelf",
-    "rev": "83f5822d0ee5c81b602a7cc8c33e7458a7985d41",
+    "path": "/nix/store/wmrj0kdb3prcxi6milyrawvsrf3sqyax-Shelf",
+    "rev": "c682aaaebb7eaf97f39012cac7028269a285347d",
     "rootDir": "",
-    "sha256": "1gkqki7qnbqy2izpd6f3gbgaagpdyw04pdwzj8s6ry9k18yi0xwm",
+    "sha256": "0x3sfk9533h6l57gsv7vz57q1bxgyz00hynvc58szzrrrl7slyaj",
     "url": "https://github.com/lung595/Shelf"
   },
   "shellyUpdater": {
