@@ -92,13 +92,14 @@ jobs:
           PLUGIN: ${{ matrix.plugin }}
         run: python3 .github/claude_review.py prepare
 
-      - uses: anthropics/claude-code-action@9ca9355b36297178e28d37c799d1c9c8a28e6507
+      - uses: anthropics/claude-code-action@42fe31ceb91c00e91831f65c280aa1daebd1b29f
         env:
           CLAUDE_CODE_DISABLE_BACKGROUND_TASKS: "1"
           CLAUDE_CODE_EFFORT_LEVEL: high
         id: claude
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          allow_fork_prs: "true"
           github_token: ${{ secrets.GITHUB_TOKEN }}
           allowed_non_write_users: "*"
           settings: |
@@ -158,7 +159,7 @@ jobs:
 
             Write like a terse maintainer: plain sentences, no praise, no filler, no headings, no emoji, no em dashes.
           claude_args: |
-            --model claude-opus-5-5
+            --model claude-opus-5-6
             --max-turns 200
             --allowedTools "Read,Grep,Glob"
             --disallowedTools "Bash,Edit,Write,MultiEdit,NotebookEdit,WebFetch,WebSearch,Task"
