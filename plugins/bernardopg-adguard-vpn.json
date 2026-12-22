@@ -1,11 +1,11 @@
 {
     "id": "adguardVPplugin",
     "name": "AdGuard VPN",
-    "capabilities": ["vpn", "network", "dankbar-widget"],
+    "capabilities": ["vpn", "network", "dankbar-widget", "control-center"],
     "category": "system",
     "repo": "https://github.com/bernardopg/dms-adguard-vpn-plugin",
     "author": "Bernardo Gomes",
-    "description": "Control, configure, and monitor adguardvpn-cli directly from DankBar",
+    "description": "Control, configure, and monitor adguardvpn-cli from the bar and the Control Center",
     "dependencies": ["adguardvpn-cli"],
     "compositors": ["any"],
     "distro": ["any"],
