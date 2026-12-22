@@ -8,7 +8,7 @@
     "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
     "path": "appleCalendar",
     "author": "DrVivekLinux",
-    "description": "macOS-style Calendar widget with Month, Date, and Up Next layouts",
+    "description": "macOS-style Calendar widget with Month, Date, and Up Next layouts powered by DMS CalendarService and optional local JSON events",
     "dependencies": [],
     "compositors": [
         "any"
