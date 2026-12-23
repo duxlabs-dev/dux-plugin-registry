@@ -12287,6 +12287,36 @@ Minimal web search from the launcher with engine prefixes
 
 
 
+#### [Quick Share](https://github.com/jhannesreimann/dux-quickshare)
+
+Send and receive files, links and text with Android phones over Google Quick Share, with fast Wi-Fi transfers even when the phone is on another network. Phones connect over Bluetooth LE without pairing; when the PC sends over Bluetooth Classic, the daemon answers the pairing request of the phone you are sending to (no other device) and removes the pairing afterwards. One click builds the background service from source (needs Rust; cargo downloads the locked crates from crates.io). Optional for laptops with one Wi-Fi card: a small Wi-Fi helper that runs as root, installed to /usr with a polkit rule that lets your session run it without a password and a udev rule that keeps NetworkManager off its interface.
+
+<strong>requires DMS version</strong>: <em>>=2.1.0</em>
+
+- id: quickshare
+- name: Quick Share
+- author: jhannesreimann
+- compositors: any
+- capabilities: daemon, dankbar-widget, control-center
+- dependencies: rust, bluez, networkmanager, wpa_supplicant, iw, iproute2, dnsmasq, polkit, xdg-utils
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/jhannesreimann/dux-quickshare/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Quick Tote](https://github.com/JDKamalakar/DMS-Quick_Tote)
 
 Quick access to recent downloads, screenshots, and pinned files (CROS Tote style).
