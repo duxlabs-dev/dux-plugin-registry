@@ -10,5 +10,6 @@
     "dependencies": ["python3", "geary"],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/schneik80/dms-geary-mail/main/assets/screenshot.png"
 }
