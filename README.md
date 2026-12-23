@@ -14564,6 +14564,20 @@ Soothing pastel theme for the high-spirited
 
 
 
+### Christmas Night
+
+Holly red, pine green and warm gold on a snowy winter night
+
+- **Author:** Lambru99
+- **ID:** `christmasNight` **Version:** `1.0.0`
+
+![WCAG AA](https://img.shields.io/badge/WCAG_contrast-AA-green)
+
+
+![Christmas Night](themes/christmas-night/preview.svg)
+
+
+
 ### Creamy Schedule
 
 Vanilla Fuzzel-inspired theme
