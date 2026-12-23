@@ -6486,6 +6486,51 @@
     "sha256": "0lqg4mjwdvqdw7xk5djb0qzbnmkl6zjd2p82ga1ilf0mqpq9kgkk",
     "url": "https://github.com/Kratospidey/dms-airdrop"
   },
+  "dmsClock": {
+    "date": "2026-12-20T00:13:42+02:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-UPbNT31d4iVFLg4lFhXgbdVcAkWEY7wETm1nIwuqjPo=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Aleksei Tovkachev",
+      "capabilities": [
+        "launcher",
+        "daemon",
+        "dash-tab",
+        "dash-card",
+        "dankbar-widget",
+        "ipc"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "coreutils (date, readlink, ls)",
+        "sed",
+        "pw-play or paplay (optional, for alert sounds)",
+        "sound-theme-freedesktop (default alert sounds)"
+      ],
+      "description": "Android Clock-style time suite for DMS 2.x with Alarms, World Clock (with optional DMS weather for saved cities), Timers, Stopwatch, and Pomodoro",
+      "distro": [
+        "any"
+      ],
+      "id": "dmsClock",
+      "name": "DMS Clock",
+      "repo": "https://github.com/AlekseiTovkachev/dms-clock",
+      "requires_dms": ">=2.1.1",
+      "screenshot": "https://raw.githubusercontent.com/AlekseiTovkachev/dms-clock/v0.2.2/docs/screenshots/world-clock.png",
+      "version": "0.2.2"
+    },
+    "path": "/nix/store/gfym61pbvmpwx24w1r7dqrygpqxhdls8-dms-clock",
+    "rev": "dc193057a91cb79791fdaab2ec8f2caee30afc23",
+    "rootDir": "",
+    "sha256": "1ylcm85j6rvd9q2bqqw48l15rmbdw0aic98f5r2jbqjxgm7wvxjh",
+    "url": "https://github.com/AlekseiTovkachev/dms-clock"
+  },
   "dmsDesktopCountdown": {
     "date": "2026-10-21T16:22:37-04:00",
     "deepClone": false,
