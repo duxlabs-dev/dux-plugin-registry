@@ -10,7 +10,8 @@
     "description": "Monitor Google Antigravity quotas with burn-rate pacing, AI credits, and local CLI/IDE daily activity charts",
     "dependencies": [
         "agy",
-        "jq"
+        "jq",
+        "sqlite3"
     ],
     "compositors": [
         "any"
