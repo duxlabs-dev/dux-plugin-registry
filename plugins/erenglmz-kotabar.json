@@ -11,5 +11,5 @@
     "compositors": ["any"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/erenglmz/kotabar/main/assets/screenshot.png",
-    "requires_dms": ">=2.1.2"
+    "requires_dms": ">=2.2.0"
 }
