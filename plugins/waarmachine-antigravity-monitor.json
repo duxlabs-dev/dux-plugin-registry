@@ -1,13 +1,22 @@
 {
     "id": "antigravityMonitor",
     "name": "Antigravity Monitor",
-    "capabilities": ["dankbar-widget"],
+    "capabilities": [
+        "dankbar-widget"
+    ],
     "category": "monitoring",
     "repo": "https://github.com/waarmachine/dms-antigravity",
     "author": "waarmachine",
     "description": "Monitor Google Antigravity quotas with burn-rate pacing, AI credits, and local CLI/IDE daily activity charts",
-    "dependencies": ["agy", "jq"],
-    "compositors": ["any"],
-    "distro": ["any"],
+    "dependencies": [
+        "agy",
+        "jq"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
     "screenshot": "https://raw.githubusercontent.com/waarmachine/dms-antigravity/initial-plugin/screenshot.png"
 }
