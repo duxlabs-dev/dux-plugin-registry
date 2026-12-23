@@ -4891,7 +4891,7 @@ Expanded control center for Acer Nitro/Predator laptops (based on raphamzn/dms-a
 
 #### [AdGuard VPN](https://github.com/bernardopg/dms-adguard-vpn-plugin)
 
-Control, configure, and monitor adguardvpn-cli directly from DankBar
+Control, configure, and monitor adguardvpn-cli from the bar and the Control Center
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
@@ -4899,7 +4899,7 @@ Control, configure, and monitor adguardvpn-cli directly from DankBar
 - name: AdGuard VPN
 - author: Bernardo Gomes
 - compositors: any
-- capabilities: vpn, network, dankbar-widget
+- capabilities: vpn, network, dankbar-widget, control-center
 - dependencies: adguardvpn-cli
 - distro: any
 
