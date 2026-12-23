@@ -182,6 +182,41 @@ Translucent glass backgrounds for desktop apps on niri: terminals, GTK3, GTK4, Q
 
 
 
+#### [Apple Photos](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Featured Photos slideshow widget with smooth crossfade
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: applePhotos
+- name: Apple Photos
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [applePhotos](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/applePhotos) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/applePhotos.png)
+
+</details>
+
+
+
+
+
 #### [AudioFX](https://github.com/satoshoe-dev/dms-audiofx)
 
 Audio visualizer along a screen edge with eight styles, a glow that makes the bright spots of the wallpaper pulse to the music, and a round player disc desktop widget. By default cava only runs while something plays.
@@ -1406,6 +1441,41 @@ Near-live market prices for currencies, stocks, and commodities with charts, wit
 
 
 
+#### [Apple Music](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Now Playing widget with blurred album art backdrop
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleMusic
+- name: Apple Music
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleMusic](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleMusic) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleMusic.png)
+
+</details>
+
+
+
+
+
 #### [Audiobookshelf](https://github.com/jtcarrasco/audiobookshelf-player)
 
 Audiobookshelf client for DankBar: books and podcasts, resume and progress sync, chapters, covers, and a themed popout player.
@@ -2072,6 +2142,111 @@ Monitor Google Antigravity (agy) usage — the shared 5-hour and weekly limits f
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/FeikoWielsma/dms-antigravity-cli/main/screenshot2.png)
+
+</details>
+
+
+
+
+
+#### [Apple Battery](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Battery widget with Rings, Hero, and List layouts
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleBattery
+- name: Apple Battery
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleBattery](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleBattery) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleBattery.png)
+
+</details>
+
+
+
+
+
+#### [Apple Screen Time](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Screen Time tracker with 24-hour stacked bars and app rankings
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleScreenTime
+- name: Apple Screen Time
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleScreenTime](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleScreenTime) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleScreenTime.png)
+
+</details>
+
+
+
+
+
+#### [Apple Weather](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Weather widget with dynamic sky gradients and 5-day forecast
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleWeather
+- name: Apple Weather
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleWeather](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleWeather) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleWeather.png)
 
 </details>
 
@@ -4080,6 +4255,111 @@ Show ZeroTier network status in the bar and join/leave/route networks from a pop
 
 
 ### Productivity
+
+
+
+#### [Apple Calendar](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Calendar widget with Month, Date, and Up Next layouts powered by DMS CalendarService and optional local JSON events
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleCalendar
+- name: Apple Calendar
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleCalendar](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleCalendar) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleCalendar.png)
+
+</details>
+
+
+
+
+
+#### [Apple Notes](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+Plain-text .md and .txt notes widget with single-note and folder browser modes
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleNotes
+- name: Apple Notes
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleNotes](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleNotes) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleNotes.png)
+
+</details>
+
+
+
+
+
+#### [Apple Reminders](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Reminders widget with interactive checklists (.json & .md)
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleReminders
+- name: Apple Reminders
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleReminders](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleReminders) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleReminders.png)
+
+</details>
+
+
 
 
 
@@ -6635,6 +6915,76 @@ Browse application launchers from user and system directories in a draggable flo
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/Fansirsqi/dms-app-menu-editor/main/screenshot.png)
+
+</details>
+
+
+
+
+
+#### [Apple Clock](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS Sonoma/Sequoia-style analog clock widget
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleClock
+- name: Apple Clock
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleClock](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleClock) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleClock.png)
+
+</details>
+
+
+
+
+
+#### [Apple Shortcuts](https://github.com/DrVivekLinux/dms-apple-widgets)
+
+macOS-style Shortcuts launcher tiles powered by a local JSON file
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: appleShortcuts
+- name: Apple Shortcuts
+- author: DrVivekLinux
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [appleShortcuts](https://github.com/DrVivekLinux/dms-apple-widgets/tree/main/appleShortcuts) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleShortcuts.png)
 
 </details>
 
