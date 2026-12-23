@@ -6,7 +6,7 @@
     "repo": "https://github.com/erenglmz/kotabar",
     "path": "plugin",
     "author": "erenglmz",
-    "description": "Claude and Codex usage limits, whether they will last until they reset, and the running Claude Code, Codex and Hermes agents as a tree with their tokens, on cards you can arrange. Reads the Claude Code and Codex logins and the local agent logs and databases read-only, and queries only api.anthropic.com and chatgpt.com. May run claude -p (no model call) to refresh an expiring login, and codex app-server as a fallback.",
+    "description": "Claude and Codex usage limits, whether they will last until they reset, and the running Claude Code, Codex and Hermes agents as a tree with their tokens, on cards you can arrange. Reads the Claude Code and Codex logins and the local agent logs and databases read-only, and queries only api.anthropic.com and chatgpt.com. Finds running agents in /proc and reads only CODEX_HOME and CLAUDE_CODE_SESSION_ID from their environment. May run claude -p (no model call) to refresh an expiring login, and codex app-server as a fallback.",
     "dependencies": ["python3", "claude (optional, Claude Code CLI)", "codex (optional, Codex CLI)"],
     "compositors": ["any"],
     "distro": ["any"],
