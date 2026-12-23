@@ -797,6 +797,41 @@ Adds rounded corners to your desktop to mimic round bezels
 
 
 
+#### [Snowfall](https://github.com/Lambru99/dms-christmas)
+
+Gentle snow falling across your desktop, rendered on the GPU with Qt Quick particles
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: snowfall
+- name: Snowfall
+- author: Lambru99
+- compositors: any
+- capabilities: desktop-widget
+- dependencies: 
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [plugins/snowfall](https://github.com/Lambru99/dms-christmas/tree/main/plugins/snowfall) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://github.com/Lambru99/dms-christmas/raw/main/assets/snowfall.png)
+
+</details>
+
+
+
+
+
 #### [Spotify Matugen](https://github.com/Grant07/dms-spotify-matugen)
 
 Lock DMS dynamic colors to Spotify album art while music is playing
