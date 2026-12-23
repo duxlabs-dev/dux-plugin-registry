@@ -8137,6 +8137,36 @@ AI desktop assistant powered by Claude Code: chat panel that controls your deskt
 
 
 
+#### [DMS Clock](https://github.com/AlekseiTovkachev/dms-clock)
+
+Android Clock-style time suite for DMS 2.x with Alarms, World Clock (with optional DMS weather for saved cities), Timers, Stopwatch, and Pomodoro
+
+<strong>requires DMS version</strong>: <em>>=2.1.1</em>
+
+- id: dmsClock
+- name: DMS Clock
+- author: Aleksei Tovkachev
+- compositors: any
+- capabilities: launcher, daemon, dash-tab, dash-card, dankbar-widget, ipc
+- dependencies: coreutils (date, readlink, ls), sed, pw-play or paplay (optional, for alert sounds), sound-theme-freedesktop (default alert sounds)
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/AlekseiTovkachev/dms-clock/v0.2.2/docs/screenshots/world-clock.png)
+
+</details>
+
+
+
+
+
 #### [DMS Conky](https://github.com/suruibin/dms-conky)
 
 Classic Conky-style System Monitor + App Launcher
