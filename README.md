@@ -2931,7 +2931,7 @@ Monitor disk, ZFS pool, and Nix store usage with smart mount classification and 
 
 #### [Dux Herdr Fleet](https://github.com/arqueon/dux-herdr-fleet)
 
-Multi-machine and workspace agent monitor for herdr and optional Herdr Desktop App (hc/herdr-app) with live status filters, search, context tokens, machine filter, clickable notifications, and cross-machine pane focus. Switching the herdr window to another machine drives herdr's Go to picker through kitty remote control (needs listen_on); an opt-in setting can use a Wayland virtual keyboard instead. Compositor window focus is Niri-only. Fork of Mor-dev/herdr-agent-monitor.
+Multi-machine agent monitor and inline triage popup for Herdr Desktop App (herdr-app) and herdr-core (hc): per-state counts, read/reply/interrupt, launch spaces/tabs/agents, kill/remove terminals, and alerts. Fork of Mor-dev/herdr-agent-monitor.
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
@@ -2939,8 +2939,8 @@ Multi-machine and workspace agent monitor for herdr and optional Herdr Desktop A
 - name: Dux Herdr Fleet
 - author: arqueon
 - compositors: any
-- capabilities: dankbar-widget, monitoring, ipc
-- dependencies: herdr, python3, jq
+- capabilities: dankbar-widget, control-center, monitoring, ipc
+- dependencies: hc, herdr-app, python3
 - distro: any
 
 
