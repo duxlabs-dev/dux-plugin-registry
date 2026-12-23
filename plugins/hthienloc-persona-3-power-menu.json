@@ -1,0 +1,22 @@
+{
+    "id": "persona3PowerMenu",
+    "name": "Persona 3 Power Menu",
+    "capabilities": [
+        "daemon",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/hthienloc/dms-plugins",
+    "path": "persona3PowerMenu",
+    "author": "Loc Huynh",
+    "description": "Fullscreen Persona 3 Reload style power menu",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/persona3PowerMenu/screenshot.jpg",
+    "requires_dms": ">=2.0.0"
+}
