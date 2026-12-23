@@ -11742,6 +11742,41 @@ A bilingual Persian Jalali calendar with holidays, occasions, custom events, con
 
 
 
+#### [Persona 3 Power Menu](https://github.com/hthienloc/dms-plugins)
+
+Fullscreen Persona 3 Reload style power menu
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: persona3PowerMenu
+- name: Persona 3 Power Menu
+- author: Loc Huynh
+- compositors: any
+- capabilities: daemon, ipc
+- dependencies: qt6-multimedia
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [persona3PowerMenu](https://github.com/hthienloc/dms-plugins/tree/main/persona3PowerMenu) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/hthienloc/dms-plugins/main/persona3PowerMenu/screenshot.jpg)
+
+</details>
+
+
+
+
+
 #### [Persona 5 Calendar](https://github.com/hthienloc/dms-plugins)
 
 Layered Persona 5 / Royal desktop calendar HUD with animated weather
