@@ -10,7 +10,9 @@
     "path": "persona3PowerMenu",
     "author": "Loc Huynh",
     "description": "Fullscreen Persona 3 Reload style power menu",
-    "dependencies": [],
+    "dependencies": [
+        "qt6-multimedia"
+    ],
     "compositors": [
         "any"
     ],
