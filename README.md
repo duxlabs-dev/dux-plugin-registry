@@ -4059,6 +4059,41 @@ Shows live agent status (working/idle/blocked/done) across herdr panes in the ba
 
 
 
+#### [kotabar](https://github.com/erenglmz/kotabar)
+
+Claude and Codex usage limits, whether they will last until they reset, and the running Claude Code, Codex and Hermes agents as a tree with their tokens, on cards you can arrange. Reads the Claude Code and Codex logins and the local agent logs and databases read-only, and queries only api.anthropic.com and chatgpt.com. Finds running agents in /proc and reads only CODEX_HOME and CLAUDE_CODE_SESSION_ID from their environment. May run claude -p (no model call) to refresh an expiring login, and codex app-server as a fallback.
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: kotaBar
+- name: kotabar
+- author: erenglmz
+- compositors: any
+- capabilities: daemon, dankbar-widget
+- dependencies: python3, claude (optional, Claude Code CLI), codex (optional, Codex CLI)
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [plugin](https://github.com/erenglmz/kotabar/tree/main/plugin) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/erenglmz/kotabar/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [niri-duo](https://github.com/Wang-Yang-source/niri-Duo)
 
 Battery arc, Wi-Fi signal and volume dots with unread notifications in one circular, theme-aware DankBar button.
