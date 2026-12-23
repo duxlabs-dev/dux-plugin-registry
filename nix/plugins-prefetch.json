@@ -169,7 +169,8 @@
       "capabilities": [
         "vpn",
         "network",
-        "dankbar-widget"
+        "dankbar-widget",
+        "control-center"
       ],
       "category": "system",
       "compositors": [
@@ -178,7 +179,7 @@
       "dependencies": [
         "adguardvpn-cli"
       ],
-      "description": "Control, configure, and monitor adguardvpn-cli directly from DankBar",
+      "description": "Control, configure, and monitor adguardvpn-cli from the bar and the Control Center",
       "distro": [
         "any"
       ],
@@ -861,6 +862,376 @@
     "rootDir": "",
     "sha256": "1b85mx2crpyw4phwacj5s8hiq3yqx8jf6c0sknmjyw42qflwdcac",
     "url": "https://github.com/Fansirsqi/dms-app-menu-editor"
+  },
+  "appleBattery": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Battery widget with Rings, Hero, and List layouts",
+      "distro": [
+        "any"
+      ],
+      "id": "appleBattery",
+      "license": "MIT",
+      "name": "Apple Battery",
+      "path": "appleBattery",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleBattery.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleCalendar": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "productivity",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Calendar widget with Month, Date, and Up Next layouts powered by DMS CalendarService and optional local JSON events",
+      "distro": [
+        "any"
+      ],
+      "id": "appleCalendar",
+      "license": "MIT",
+      "name": "Apple Calendar",
+      "path": "appleCalendar",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleCalendar.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleClock": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS Sonoma/Sequoia-style analog clock widget",
+      "distro": [
+        "any"
+      ],
+      "id": "appleClock",
+      "license": "MIT",
+      "name": "Apple Clock",
+      "path": "appleClock",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleClock.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleMusic": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "media",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Now Playing widget with blurred album art backdrop",
+      "distro": [
+        "any"
+      ],
+      "id": "appleMusic",
+      "license": "MIT",
+      "name": "Apple Music",
+      "path": "appleMusic",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleMusic.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleNotes": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "productivity",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Plain-text .md and .txt notes widget with single-note and folder browser modes",
+      "distro": [
+        "any"
+      ],
+      "id": "appleNotes",
+      "license": "MIT",
+      "name": "Apple Notes",
+      "path": "appleNotes",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleNotes.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "applePhotos": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "appearance",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Featured Photos slideshow widget with smooth crossfade",
+      "distro": [
+        "any"
+      ],
+      "id": "applePhotos",
+      "license": "MIT",
+      "name": "Apple Photos",
+      "path": "applePhotos",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/applePhotos.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleReminders": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "productivity",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Reminders widget with interactive checklists (.json & .md)",
+      "distro": [
+        "any"
+      ],
+      "id": "appleReminders",
+      "license": "MIT",
+      "name": "Apple Reminders",
+      "path": "appleReminders",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleReminders.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleScreenTime": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Screen Time tracker with 24-hour stacked bars and app rankings",
+      "distro": [
+        "any"
+      ],
+      "id": "appleScreenTime",
+      "license": "MIT",
+      "name": "Apple Screen Time",
+      "path": "appleScreenTime",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleScreenTime.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleShortcuts": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Shortcuts launcher tiles powered by a local JSON file",
+      "distro": [
+        "any"
+      ],
+      "id": "appleShortcuts",
+      "license": "MIT",
+      "name": "Apple Shortcuts",
+      "path": "appleShortcuts",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleShortcuts.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
+  },
+  "appleWeather": {
+    "date": "2026-12-22T08:53:51+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "DrVivekLinux",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "monitoring",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "macOS-style Weather widget with dynamic sky gradients and 5-day forecast",
+      "distro": [
+        "any"
+      ],
+      "id": "appleWeather",
+      "license": "MIT",
+      "name": "Apple Weather",
+      "path": "appleWeather",
+      "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleWeather.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
+    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "rootDir": "",
+    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "archUpdates": {
     "date": "2026-11-11T00:54:45+01:00",
