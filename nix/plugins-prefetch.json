@@ -14559,6 +14559,42 @@
     "sha256": "15887wh90dqdplfa1l5j9c8icv3lbh9dydgxgv34l2fwzkxx29r5",
     "url": "https://github.com/lung595/Sands"
   },
+  "snowfall": {
+    "date": "2026-12-21T16:33:25+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-SYSUpLwKoAoecCR0OSjMhSjPBxKPifg7H7vazlJH3nc=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "Lambru99",
+      "capabilities": [
+        "desktop-widget"
+      ],
+      "category": "appearance",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Gentle snow falling across your desktop, rendered on the GPU with Qt Quick particles",
+      "distro": [
+        "any"
+      ],
+      "id": "snowfall",
+      "name": "Snowfall",
+      "path": "plugins/snowfall",
+      "repo": "https://github.com/Lambru99/dms-christmas",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://github.com/Lambru99/dms-christmas/raw/main/assets/snowfall.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/2rbxpfipiw0838nmp49zz45i6mqqipp6-dms-christmas",
+    "rev": "64811aef4a0143e9d7e7c86e300f1deaea813a14",
+    "rootDir": "",
+    "sha256": "0xyy8x9cxnmv3wxzi2cg283wya45rhl3jx14f0g0m80apjj99129",
+    "url": "https://github.com/Lambru99/dms-christmas"
+  },
   "splayerDesktopLyrics": {
     "date": "2026-08-06T15:16:36+08:00",
     "deepClone": false,
