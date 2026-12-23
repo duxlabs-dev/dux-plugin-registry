@@ -1,0 +1,22 @@
+{
+    "id": "appleMusic",
+    "name": "Apple Music",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "media",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "appleMusic",
+    "author": "DrVivekLinux",
+    "description": "macOS-style Now Playing widget with blurred album art backdrop",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleMusic.png",
+    "requires_dms": ">=2.2.0"
+}
