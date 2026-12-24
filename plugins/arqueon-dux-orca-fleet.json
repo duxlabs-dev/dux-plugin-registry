@@ -10,7 +10,7 @@
     "category": "monitoring",
     "repo": "https://github.com/arqueon/dux-orca-fleet",
     "description": "Your Orca bots in the bar: see which ones are waiting for you, read why, and answer with one click or your own words. Also shows each bot's work and the agents in your projects, on this computer and on paired Orca servers.",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "author": "arqueon",
     "icon": "smart_toy",
     "type": "widget",
