@@ -1,0 +1,14 @@
+{
+    "id": "duxagotchi",
+    "name": "Duxagotchi",
+    "capabilities": ["daemon", "dankbar-widget"],
+    "category": "utilities",
+    "repo": "https://github.com/rendarth/dms-duxagotchi",
+    "author": "rendarth",
+    "description": "A 1-bit desktop pet in your bar: feed, scrub, cuddle, and let it roam your desktop (window climbing is MangoWM-only; other compositors walk the screen floor). On Arch Linux, runs checkupdates (downloading repo databases from configured mirrors) and pacman -Qdtq every 30 minutes for pending-update and orphan effects.",
+    "requires_dms": ">=2.1.0",
+    "dependencies": ["pw-play"],
+    "compositors": ["niri", "hyprland", "mango", "sway", "labwc", "miracle"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/rendarth/dms-duxagotchi/main/screenshot.png"
+}
