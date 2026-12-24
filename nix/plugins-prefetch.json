@@ -121,12 +121,12 @@
     "url": "https://github.com/Dhruv1249/dms-acer-sense"
   },
   "activateLinux": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -150,10 +150,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/activateLinux/screenshot.png",
       "version": "2.2.4"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "adguardVPplugin": {
@@ -510,12 +510,12 @@
     "url": "https://github.com/lucyfire/dms-plugins"
   },
   "ambientSound": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -542,10 +542,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/ambientSound/screenshot.png",
       "version": "2.7.3"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "amdGpuMonitor": {
@@ -864,12 +864,12 @@
     "url": "https://github.com/Fansirsqi/dms-app-menu-editor"
   },
   "appleBattery": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -892,21 +892,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleBattery.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleCalendar": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -929,21 +929,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleCalendar.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleClock": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -966,21 +966,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleClock.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleMusic": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1003,21 +1003,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleMusic.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleNotes": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1040,21 +1040,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleNotes.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "applePhotos": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1077,21 +1077,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/applePhotos.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleReminders": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1114,21 +1114,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleReminders.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleScreenTime": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1151,21 +1151,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleScreenTime.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleShortcuts": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1188,21 +1188,21 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleShortcuts.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "appleWeather": {
-    "date": "2026-12-22T08:53:51+05:30",
+    "date": "2026-12-23T20:23:28+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MzzLI7sQeIkKhaNFcJexSdvp91FfkisOGRSVddJflms=",
+    "hash": "sha256-SBJEd2DMIYDVkv9uzIs60Vg2RcwKEvxwE9clClUCqtM=",
     "leaveDotGit": false,
     "meta": {
       "author": "DrVivekLinux",
@@ -1225,12 +1225,12 @@
       "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
       "requires_dms": ">=2.2.0",
       "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleWeather.png",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
-    "path": "/nix/store/i5pwr6b7l41svwjazmwxg6q1yi19qfpv-dms-apple-widgets",
-    "rev": "5d94098280bd1ae6baf481478d52712fd83c084c",
+    "path": "/nix/store/y0dhy496z5rx5bkgih79n0b954fpnbbw-dms-apple-widgets",
+    "rev": "054a9a7945e3dc3885d0e69c8b851596183629ae",
     "rootDir": "",
-    "sha256": "0swnbz97b58l3472p4jza7vykns9n6bp0id3hl58jy0hpciwng1k",
+    "sha256": "1lxa09ahl9fp2dqgq4hari2kcn6i7a5wqvpzjbaq08fcc1vl84j8",
     "url": "https://github.com/DrVivekLinux/dms-apple-widgets"
   },
   "archUpdates": {
@@ -1941,12 +1941,12 @@
     "url": "https://github.com/coldi1337/dms-bitwarden-cli"
   },
   "bongoCat": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -1973,10 +1973,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/bongoCat/screenshot.png",
       "version": "2.6.4"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "brSoccer": {
@@ -2018,12 +2018,12 @@
     "url": "https://github.com/Nadoutti/nadotti-br-soccer-plugin"
   },
   "breathing": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -2050,10 +2050,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/breathing/screenshot.png",
       "version": "2.2.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "browserGlass": {
@@ -3534,12 +3534,12 @@
     "url": "https://github.com/alcxyz/DankAIUsage"
   },
   "dankActions": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3563,10 +3563,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-actions.png",
       "version": "1.0.5"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankAlbumWidget": {
@@ -3931,12 +3931,12 @@
     "url": "https://github.com/NordicsSys/dankCleaner"
   },
   "dankClight": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -3964,10 +3964,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankClight/screenshot.png",
       "version": "1.0.1"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankConsoleSteam": {
@@ -4008,12 +4008,12 @@
     "url": "https://github.com/JessVolet/DankConsoleModeWithSteam"
   },
   "dankDesktopWeather": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4038,10 +4038,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-desktop-weather.png",
       "version": "1.0.1"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankDiskUsage": {
@@ -4079,12 +4079,12 @@
     "url": "https://github.com/alcxyz/DankDiskUsage"
   },
   "dankGearyMail": {
-    "date": "2026-09-05T07:56:21-07:00",
+    "date": "2026-12-23T09:20:54-08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-UIXmWBu1abMv1CXL+OftkvxXWlQNPwbn1wV4vhpSiC0=",
+    "hash": "sha256-xQz2jLiB1kpNtJFjxBcytDswcH9x3NqgveJR4DbThpQ=",
     "leaveDotGit": false,
     "meta": {
       "author": "schneik80",
@@ -4108,21 +4108,21 @@
       "path": "plugin",
       "repo": "https://github.com/schneik80/dms-geary-mail",
       "screenshot": "https://raw.githubusercontent.com/schneik80/dms-geary-mail/main/assets/screenshot.png",
-      "version": "0.1.1"
+      "version": "0.2.0"
     },
-    "path": "/nix/store/nmnhgylkcpdwwvkq1v71v35rm559jl1l-dms-geary-mail",
-    "rev": "1a26c98dd482cb8e0d03c849b6b27e6fe0befe64",
+    "path": "/nix/store/p3wcnmv6mknabjd3wcsxb90by6369n2z-dms-geary-mail",
+    "rev": "6d258d5ef75f4dbed4fcefee3d7ae6bdbb2f23c6",
     "rootDir": "",
-    "sha256": "0bc8a8dbwy05szkhcgqdaid5gz4jxpkzijr5shpv6sdm3dcfd1ah",
+    "sha256": "1546scvf0lg2pnhdmp3igxq30fxl68bw8qwini6lmml1p26gc365",
     "url": "https://github.com/schneik80/dms-geary-mail"
   },
   "dankGifSearch": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4151,10 +4151,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankGifSearch/screenshot.png",
       "version": "1.0.5"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankGithub": {
@@ -4231,12 +4231,12 @@
     "url": "https://github.com/huangkaile22-prog/dankhermes"
   },
   "dankHooks": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4260,19 +4260,19 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-hooks.png",
       "version": "1.0.9"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankHyprlandWindows": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4297,19 +4297,19 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankHyprlandWindows/screenshot.png",
       "version": "1.0.0"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankKDEConnect": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4339,19 +4339,19 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankKDEConnect/screenshot.png",
       "version": "3.1.0"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankLauncherKeys": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4376,10 +4376,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankLauncherKeys/screenshot.png",
       "version": "1.0.4"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankMenu": {
@@ -4529,12 +4529,12 @@
     "url": "https://github.com/Xn4m3d/dms-rss-widget"
   },
   "dankNotepadModule": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4561,10 +4561,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankNotepadModule/screenshot.png",
       "version": "1.0.0"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankObsidian": {
@@ -4642,12 +4642,12 @@
     "url": "https://github.com/pacman99/DankPinentry"
   },
   "dankPomodoroTimer": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4671,10 +4671,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugin-registry/master/assets/dank-pomodoro.png",
       "version": "1.1.6"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankQuickSearch": {
@@ -4945,12 +4945,12 @@
     "url": "https://github.com/alcxyz/DankSpotify"
   },
   "dankStickerSearch": {
-    "date": "2026-12-22T09:20:10-05:00",
+    "date": "2026-12-23T13:53:48-05:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-F3iUrI72NDPO40dBQvEhXL8NOX4YUAAMmtgEXNvzj4g=",
+    "hash": "sha256-vJ+kBY1HaVeM1vLEBz9fF9p7VHHRUG1WrpTPM9WiSqA=",
     "leaveDotGit": false,
     "meta": {
       "author": "Dux Labs",
@@ -4978,10 +4978,10 @@
       "screenshot": "https://raw.githubusercontent.com/duxlabs-dev/dux-plugins/refs/heads/master/DankStickerSearch/screenshot.png",
       "version": "1.0.5"
     },
-    "path": "/nix/store/bp1vl45qd6vq50ds24r0qigys4g40v3y-dux-plugins",
-    "rev": "31a85c965a161059fa56ab22050a1ce4d9480100",
+    "path": "/nix/store/i6c15k8qjclcl2q185ssqzvl3qsbvhca-dux-plugins",
+    "rev": "6c492c222574ce56b044efac94eae397d6e773ff",
     "rootDir": "",
-    "sha256": "124gygdmq16qk8600l0qgqwhvgsw47ql4ha7wg736d7nisn98y0p",
+    "sha256": "182albak7kwlmrb6sl6if5a7pnhpbwzhgi7jss65fsa7il2s97xw",
     "url": "https://github.com/duxlabs-dev/dux-plugins"
   },
   "dankStopwatch": {
@@ -5322,12 +5322,12 @@
     "url": "https://github.com/alcxyz/DankVault"
   },
   "dankbarPinentry": {
-    "date": "2026-10-21T11:09:26+02:00",
+    "date": "2026-12-23T11:09:54-03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-YCeVED8MF1zPz3pEhxW7MDHcqAPpR5qGI1L4cLLvq4k=",
+    "hash": "sha256-Jz/zEkHW/14pXu0bHUawczbLzpJsTt+gjBOxFys6snc=",
     "leaveDotGit": false,
     "meta": {
       "author": "augustocdias",
@@ -5353,12 +5353,12 @@
       "repo": "https://github.com/augustocdias/dank-pinentry",
       "requires_dms": ">=1.6.0",
       "screenshot": "https://raw.githubusercontent.com/augustocdias/dank-pinentry/main/screenshots/bad_phrase.png",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
-    "path": "/nix/store/nxjhivfakawgzihxcqzysgwk57jdj99z-dank-pinentry",
-    "rev": "3316dd9de7e5423b4e3fe6d565564cfef4c5f6af",
+    "path": "/nix/store/xsxjxcs3lk81hf3m93bc00dnx1185gsd-dank-pinentry",
+    "rev": "6776c6acf028b41642143f018e887cc23a391978",
     "rootDir": "",
-    "sha256": "12dbxyr71y2j4f39liz90fldqc9hpcaqfi3srz7mq5qc7w89a9v0",
+    "sha256": "0xxj78migc8kijhdykkcjb7cndkkn131s6zdbqlmxzyn849g6gr7",
     "url": "https://github.com/augustocdias/dank-pinentry"
   },
   "dankmailUnread": {
@@ -5853,12 +5853,12 @@
     "url": "https://github.com/Octobersbest/dux-widget-dimmer"
   },
   "desktopWidgetToggle": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -5884,10 +5884,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/desktopWidgetToggle/screenshot.png",
       "version": "1.4.7"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "devLauncher": {
@@ -7502,12 +7502,12 @@
     "url": "https://github.com/devnullvoid/dms-emoji-launcher"
   },
   "emojiPicker": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -7532,10 +7532,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/emojiPicker/screenshot.png",
       "version": "0.10.0"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "enderPulse": {
@@ -8695,12 +8695,12 @@
     "url": "https://github.com/devnullvoid/dms-hamqsl-propagation"
   },
   "handMirror": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -8726,10 +8726,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/handMirror/screenshot.png",
       "version": "1.2.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "herdrAgentMonitor": {
@@ -8769,12 +8769,12 @@
     "url": "https://github.com/Mor-dev/herdr-agent-monitor"
   },
   "hiddenBar": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -8799,10 +8799,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/hiddenBar/screenshot.png",
       "version": "2.5.9"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "homeAssistantDash": {
@@ -9034,12 +9034,12 @@
     "url": "https://github.com/derethil/dms-hue-manager"
   },
   "hydrate": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -9063,10 +9063,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/hydrate/screenshot.png",
       "version": "2.2.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "hyprMinimizeTray": {
@@ -9430,12 +9430,12 @@
     "url": "https://github.com/rollecode/dms-io-monitor"
   },
   "ipIndicator": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -9465,19 +9465,19 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/ipIndicator/screenshot.png",
       "version": "2.1.7"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "kaomojiPicker": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -9501,10 +9501,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/kaomojiPicker/screenshot.png",
       "version": "2.3.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "kbdBacklightOSD": {
@@ -10133,12 +10133,12 @@
     "url": "https://github.com/NyllRE/dms-plugins"
   },
   "lutrisLauncher": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -10165,10 +10165,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/lutrisLauncher/screenshot.png",
       "version": "2.1.6"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "lyricsEmbed": {
@@ -10616,12 +10616,12 @@
     "url": "https://github.com/lpv11/dms-media-controls-plus"
   },
   "mediaDownloader": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -10649,10 +10649,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/mediaDownloader/screenshot.png",
       "version": "1.1.4"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "mediaFrame": {
@@ -11521,12 +11521,12 @@
     "url": "https://github.com/Adnan0-IM/nipeControl"
   },
   "niriDS": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -11555,10 +11555,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/niriDS/screenshot.png",
       "version": "2.0.10"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "niriDSA": {
@@ -12135,12 +12135,12 @@
     "url": "https://github.com/kmf/dms-obsidian-search"
   },
   "ocrScanner": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -12169,10 +12169,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/ocrScanner/screenshot.png",
       "version": "2.2.4"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "ollamaUsage": {
@@ -12518,12 +12518,12 @@
     "url": "https://github.com/rassoulshah/dms-persian-calendar"
   },
   "persona3PowerMenu": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -12550,19 +12550,19 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/persona3PowerMenu/screenshot.jpg",
       "version": "1.0.0"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "persona5Calendar": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -12586,10 +12586,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/persona5Calendar/screenshot.png",
       "version": "1.2.3"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "personalDictionary": {
@@ -13230,12 +13230,12 @@
     "url": "https://github.com/lildengzi/pureLyrics"
   },
   "pureLyricsPlus": {
-    "date": "2026-12-11T11:21:44+01:00",
+    "date": "2026-12-24T01:06:46+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-ZegDDOfIyDOvKs9Ruddky7EjcJgaF71Oerm4BAAhbKQ=",
+    "hash": "sha256-ppEbnVu+few2Gr9YU/WWdrIflfJ5i7dzullXDlTgWHY=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -13256,21 +13256,21 @@
       "repo": "https://github.com/lung595/pureLyrics",
       "requires_dms": ">=2.1.2",
       "screenshot": "https://raw.githubusercontent.com/lung595/pureLyrics/main/docs/media/hero-v2.png",
-      "version": "2.16.3"
+      "version": "2.17.0"
     },
-    "path": "/nix/store/6035sc1v8hlszipwiwxrriysqv0bd0d5-pureLyrics",
-    "rev": "2a251f16ac1662baffb1fc38f01f15e83202964e",
+    "path": "/nix/store/vjs80dyif2jp4i3ik2kbzm7gcryckyda-pureLyrics",
+    "rev": "2ba9777436a721209cf47656c14f0373c3f62cda",
     "rootDir": "",
-    "sha256": "193c44009f5rg97bs5qsk1q27cfbckbvjlfg5apk7j68ww607s35",
+    "sha256": "0xjqw1a0wmsrp9rvg2vryaaizcknjvsm6n5z38vfqzdybffip4d6",
     "url": "https://github.com/lung595/pureLyrics"
   },
   "quickCapture": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -13305,10 +13305,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/quickCapture/screenshot.png",
       "version": "5.13.0"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "quickTote": {
@@ -13650,12 +13650,12 @@
     "url": "https://github.com/lucianosrp/DmsRogControl"
   },
   "roon": {
-    "date": "2026-12-09T03:03:01+09:00",
+    "date": "2026-12-24T03:13:42+09:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-sPkqTdXF2W3sDhKs/kDkkcnqNrUBhMsLZ8ezyGAKhWM=",
+    "hash": "sha256-WAa8M/7p1G8CS04jnJ9a68Q+g2iTRBA+/T5diuqcBlo=",
     "leaveDotGit": false,
     "meta": {
       "author": "Noa Himesaka",
@@ -13684,12 +13684,12 @@
       "repo": "https://github.com/NoaHimesaka1873/dms-plugin-roon",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/NoaHimesaka1873/dms-plugin-roon/refs/heads/senpai/screenshots/popout.png",
-      "version": "0.5.0"
+      "version": "0.6.1"
     },
-    "path": "/nix/store/ky7mifbnwarcza535mpq7fsg9b1h1d22-dms-plugin-roon",
-    "rev": "b5c7c2678844d896abb2e4a51f30c715bac1fc01",
+    "path": "/nix/store/bbq54g8b3d4wf6xznqp73scdjc4xk8gb-dms-plugin-roon",
+    "rev": "f819804f5b906725f3f273e2c4591b9eb3ab1197",
     "rootDir": "",
-    "sha256": "0qw519hcicy7cw5wp101nlvfmjciwi0gxb0j1vn6vnf5sm6jmydh",
+    "sha256": "0nh6kkm8lp9yzlz10i4kd21kxi7bbagrq8sf9c16zm79zqrvq1jq",
     "url": "https://github.com/NoaHimesaka1873/dms-plugin-roon"
   },
   "roundedCorners": {
@@ -14078,12 +14078,12 @@
     "url": "https://github.com/psyreactor/dms-screencastPicker.git"
   },
   "screenkey": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -14112,10 +14112,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/screenkey/screenshot.png",
       "version": "1.2.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "screenshotPlus": {
@@ -15346,12 +15346,12 @@
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-TailscaleDashboard"
   },
   "takeABreak": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -15377,10 +15377,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/takeABreak/screenshot.png",
       "version": "1.5.6"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "tasks": {
@@ -15609,12 +15609,12 @@
     "url": "https://github.com/fdmarcin/TimeUntil"
   },
   "timer": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -15643,10 +15643,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/timer/screenshot.png",
       "version": "3.1.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "tlpControl": {
@@ -15868,12 +15868,12 @@
     "url": "https://github.com/Lemon-mon-254/dms-plugin-TS6Monitor"
   },
   "typingSounds": {
-    "date": "2026-12-23T16:07:04+07:00",
+    "date": "2026-12-24T02:49:56+07:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-iKJ7N+eebWWZTz49s33/MytMLf0Kwy3Ikf/v1IF0yqo=",
+    "hash": "sha256-q9yPuT9wfBQUbtGTaCkgPmzZbr0kVEXPNzxUPL0hkqw=",
     "leaveDotGit": false,
     "meta": {
       "author": "Loc Huynh",
@@ -15903,10 +15903,10 @@
       "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/typingSounds/screenshot.png",
       "version": "1.5.5"
     },
-    "path": "/nix/store/yykz4x7mkvxfmasabh66hqlv7pxkdjlp-dms-plugins",
-    "rev": "3692419e6bc0a3efab92a74329a36f57429cb108",
+    "path": "/nix/store/h0d1aqv1njri3bz06fwbql9k98si57g5-dms-plugins",
+    "rev": "cbac590a0ade1fac239972e829de9dd1c5ad4fd7",
     "rootDir": "",
-    "sha256": "1anafj0x9vzzj742vhqazlnlqarkzxyv6g9y9ycnavcywwvpp8l8",
+    "sha256": "1b4j46ykqm1w6z7lam14pmpdjv1y40lni4yidqa18z3h7ywqzp5b",
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "umbrellaClock": {
@@ -17212,12 +17212,12 @@
     "url": "https://github.com/antikytheraton/DankWebcamViewer"
   },
   "wellbeingInsights": {
-    "date": "2026-12-22T18:58:55Z",
+    "date": "2026-12-23T19:11:41Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-GHYkXE42x+1uLGRgyUzg0ypeDtigJSDZiNryrqpxxeU=",
+    "hash": "sha256-H8gdy8dkrFwb1ycPAhWnF1uqG2yP91B1MbFk8KJ+GBY=",
     "leaveDotGit": false,
     "meta": {
       "author": "insadamt",
@@ -17242,12 +17242,12 @@
       "repo": "https://github.com/insadamt/wellbeingInsights",
       "requires_dms": ">=2.1.2",
       "screenshot": "https://raw.githubusercontent.com/insadamt/wellbeingInsights/master/screenshots/insights.png",
-      "version": "2.0.0-dev.39"
+      "version": "2.0.0-dev.41"
     },
-    "path": "/nix/store/yf0qvpbqnpids6gg7l2h7syqm72j399w-wellbeingInsights",
-    "rev": "5a14e62d2085fb543740b725cfbbe24a39d499ac",
+    "path": "/nix/store/av30mgl3qc6sc1yv5iv0n4dh7m89lmml-wellbeingInsights",
+    "rev": "8d4b10dcc4dc48adb036279e0481dd32014e777f",
     "rootDir": "",
-    "sha256": "1rf5f6maxwnsi3cj09d0v075wankw16cjq345ipfvirn9rf28xhq",
+    "sha256": "05hqgsig0r5i65sm1xwgdhdslnqplwah43r7swdmrb34qz5ivj0z",
     "url": "https://github.com/insadamt/wellbeingInsights"
   },
   "whatsappChat": {
