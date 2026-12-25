@@ -2,31 +2,31 @@
   "plugins": {
     "canvasGrades": {
       "first_failed": "2026-11-10T14:28:20+00:00",
-      "last_failed": "2026-12-24T13:21:45+00:00",
+      "last_failed": "2026-12-25T13:11:07+00:00",
       "repo": "https://github.com/mcwiseman97/dms-canvas-plugin",
       "status": "HTTP 404",
-      "strikes": 43
+      "strikes": 44
     },
     "combinedStatus": {
       "first_failed": "2026-10-30T12:14:30+00:00",
-      "last_failed": "2026-12-24T13:21:48+00:00",
+      "last_failed": "2026-12-25T13:11:10+00:00",
       "repo": "https://github.com/Wang-Yang-source/niri-Duo",
       "status": "HTTP 404",
-      "strikes": 54
+      "strikes": 55
     },
     "desktopBackup": {
       "first_failed": "2026-11-14T13:03:27+00:00",
-      "last_failed": "2026-12-24T13:21:38+00:00",
+      "last_failed": "2026-12-25T13:10:59+00:00",
       "repo": "https://github.com/iquantecho/enderbackup",
       "status": "HTTP 404",
-      "strikes": 39
+      "strikes": 40
     },
     "enderPulse": {
       "first_failed": "2026-11-14T13:03:27+00:00",
-      "last_failed": "2026-12-24T13:21:42+00:00",
+      "last_failed": "2026-12-25T13:11:03+00:00",
       "repo": "https://github.com/iquantecho/enderpulse",
       "status": "HTTP 404",
-      "strikes": 39
+      "strikes": 40
     }
   }
 }
