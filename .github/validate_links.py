@@ -114,7 +114,7 @@ def validate_url(url: str, timeout: int = 10) -> tuple[bool, str]:
 def validate_repo_path(repo_url: str, path: str) -> tuple[bool, str]:
     """
     Validate that a path exists in a git repository.
-    Supports GitHub, GitLab, Codeberg, and other common git hosting services.
+    Supports GitHub, GitLab, Codeberg, Tangled, and other common git hosting services.
 
     Returns:
         (is_valid, error_message)
@@ -151,6 +151,9 @@ def validate_repo_path(repo_url: str, path: str) -> tuple[bool, str]:
         base_url = f"https://{parsed.netloc}"
         api_url = f"{base_url}/api/v1/repos/{owner}/{repo}/contents/{path}"
         service_name = "Gitea/Forgejo"
+    elif parsed.netloc == "tangled.org":
+        api_url = f"https://tangled.org/{owner}/{repo}/tree/HEAD/{path}"
+        service_name = "Tangled"
     else:
         # Unknown hosting service - skip path validation with warning
         return True, f"Warning: Path validation skipped for {parsed.netloc} (unsupported hosting service)"
@@ -230,6 +233,9 @@ def fetch_plugin_json(repo_url: str, path: str = "") -> tuple[dict | None, str]:
     elif parsed.netloc == "codeberg.org" or "gitea" in parsed.netloc or "forgejo" in parsed.netloc:
         # Gitea/Forgejo raw file URL
         raw_url = f"https://{parsed.netloc}/{owner}/{repo}/raw/branch/HEAD/{plugin_json_path}"
+    elif parsed.netloc == "tangled.org":
+        # Tangled raw file URL (HEAD follows the repository's default branch)
+        raw_url = f"https://tangled.org/{owner}/{repo}/raw/HEAD/{plugin_json_path}"
     else:
         return None, f"Unsupported hosting service: {parsed.netloc}"
 
