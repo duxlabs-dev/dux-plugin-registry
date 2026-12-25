@@ -66,7 +66,7 @@ def get_default_branch(repo_url: str) -> str:
     parsed = urlparse(repo_url)
 
     # Extract owner/repo from path like /owner/repo or /owner/repo.git
-    path_parts = parsed.path.strip("/").rstrip(".git").split("/")
+    path_parts = parsed.path.strip("/").removesuffix(".git").split("/")
     if len(path_parts) < 2:
         return "main"
 
