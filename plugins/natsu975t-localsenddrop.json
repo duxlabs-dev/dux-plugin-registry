@@ -1,0 +1,29 @@
+{
+    "id": "localSendDrop",
+    "name": "LocalSend Drop",
+    "capabilities": [
+        "dankbar-widget",
+        "dash-tab",
+        "dash-card"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/Natsu975T/localsend-drop",
+    "path": "plugin",
+    "author": "Natsu975T",
+    "description": "Send files with LocalSend by dropping them on the Island; receive with confirmation from the dashboard. Needs the bundled localsend-dropd user service (./bootstrap.sh install). Receiving is on by default: the service listens on port 53317 on all interfaces (turn it off in the plugin settings). Discovery also probes every address of your local /24 networks each time the LocalSend tab or card opens (can be turned off), and while the tab, card or settings page is open the service announces itself by multicast every 30 seconds.",
+    "requires_dms": ">=2.1.0",
+    "dependencies": [
+        "python",
+        "openssl",
+        "systemd",
+        "iproute2",
+        "xdg-utils"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "arch"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/Natsu975T/localsend-drop/main/screenshots/tab.png"
+}
