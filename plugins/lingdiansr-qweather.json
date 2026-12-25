@@ -1,0 +1,24 @@
+{
+  "id": "qweather",
+  "name": "QWeather",
+  "capabilities": [
+    "weather-provider"
+  ],
+  "category": "weather",
+  "repo": "https://github.com/lingdiansr/dms-qweather",
+  "path": "qweather",
+  "author": "ldsr",
+  "description": "QWeather (和风天气) v1 provider for the DMS weather service. Requires the account API Host and an API Key or JWT credentials.",
+  "dependencies": [
+    "python3"
+  ],
+  "compositors": [
+    "any"
+  ],
+  "distro": [
+    "any"
+  ],
+  "requires_dms": ">=2.1.2",
+  "license": "MIT",
+  "screenshot": "https://raw.githubusercontent.com/lingdiansr/dms-qweather/main/screenshot.png"
+}
