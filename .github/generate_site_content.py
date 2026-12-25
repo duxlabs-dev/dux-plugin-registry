@@ -237,7 +237,7 @@ def generate_markdown(plugin: dict, plugin_filename: str, current_date: str) -> 
         else:
             # Handle non-GitHub repos (GitLab, Codeberg, etc.)
             parsed = urlparse(repo_url)
-            owner_repo = parsed.path.strip("/").rstrip(".git")
+            owner_repo = parsed.path.strip("/").removesuffix(".git")
 
         # Build raw URL for plugin.json
         parsed = urlparse(repo_url)
@@ -267,6 +267,9 @@ def generate_markdown(plugin: dict, plugin_filename: str, current_date: str) -> 
                 plugin_json_url = (
                     f"{base_url}/{owner_repo}/raw/branch/{branch}/plugin.json"
                 )
+        elif parsed.netloc == "tangled.org":
+            plugin_json_path = f"{plugin['path']}/plugin.json" if plugin.get("path") else "plugin.json"
+            plugin_json_url = f"https://tangled.org/{owner_repo}/raw/HEAD/{plugin_json_path}"
         else:
             # Unknown hosting service - try GitHub format as fallback
             if plugin.get("path"):
