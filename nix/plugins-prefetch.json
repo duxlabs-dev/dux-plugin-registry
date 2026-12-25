@@ -274,12 +274,12 @@
     "url": "https://github.com/devnullvoid/dms-ai-assistant"
   },
   "aiOverviewControl": {
-    "date": "2026-12-22T12:42:25-03:00",
+    "date": "2026-12-24T14:06:55-03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-1Fpv5WOIR+ePjeejqIxseoPjlHNuKVK2fvRdMauJYas=",
+    "hash": "sha256-o8no11DaGCunPIMVPcVtQcBLw1H2zu64xfipTN7Sbd4=",
     "leaveDotGit": false,
     "meta": {
       "author": "Bernardo Gomes",
@@ -308,12 +308,12 @@
       "repo": "https://github.com/bernardopg/AiOverviewControl",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/bernardopg/AiOverviewControl/main/screenshot.png",
-      "version": "2.11.2"
+      "version": "2.11.4"
     },
-    "path": "/nix/store/c7fz3pms9gwg6v2mmpcxrrgwq4v9z21b-AiOverviewControl",
-    "rev": "53ac7b9268c372846b3553a02d6d6263f8582d0d",
+    "path": "/nix/store/i1xn895g834hfki7wqq0cfwvni5lg68c-AiOverviewControl",
+    "rev": "b79664987fc648c1fcef492c5921927367d1f619",
     "rootDir": "",
-    "sha256": "1av1i6mk2pglgsv54abfffaf70vsdj6ai8z7in7yfiw8cgjnynnl",
+    "sha256": "1pkdsbg4ragqqnwfxkpna71lph21dp2ks5c37jkjn66sa3byijd3",
     "url": "https://github.com/bernardopg/AiOverviewControl"
   },
   "aiQuotas": {
@@ -2057,12 +2057,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "browserGlass": {
-    "date": "2026-12-22T02:00:36+01:00",
+    "date": "2026-12-24T14:24:51+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-+3Dt2Hiz5SFeA/fxywtb4ZeUAaMB9lOwGr3tmKB7wbg=",
+    "hash": "sha256-hLMR5sPm8ptsdK+caEB9WxHPWq6kpJs6ft9LnnOpk4A=",
     "leaveDotGit": false,
     "meta": {
       "author": "lung595",
@@ -2088,12 +2088,12 @@
       "repo": "https://github.com/lung595/browserGlass",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png",
-      "version": "1.9.3"
+      "version": "1.10.0"
     },
-    "path": "/nix/store/n86ffrdp85v2x6081wxg5g0za2sw25jk-browserGlass",
-    "rev": "864fec77724157135010fa13dc9bb39f881f33db",
+    "path": "/nix/store/rvcnanvg5qyymiywh9a20mjghnryripi-browserGlass",
+    "rev": "126cc96b06b0bacad6606676dad5a5e54fad1edd",
     "rootDir": "",
-    "sha256": "1f61gfh9ivdx3aq57xh1lc0r95z1bc5wpwgp0dg23rdkg3cfsw7v",
+    "sha256": "104km5rrwjyzgqx9p954mrdcy4avgm06i75gfin9pwp6qgk13cw4",
     "url": "https://github.com/lung595/browserGlass"
   },
   "caffeineRedesigned": {
@@ -4079,12 +4079,12 @@
     "url": "https://github.com/alcxyz/DankDiskUsage"
   },
   "dankGearyMail": {
-    "date": "2026-12-23T09:20:54-08:00",
+    "date": "2026-12-24T08:51:31-08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-xQz2jLiB1kpNtJFjxBcytDswcH9x3NqgveJR4DbThpQ=",
+    "hash": "sha256-tU6uxt9ftbEZr1iaDlt66BoenTEoQKccCDSmGVlZTdQ=",
     "leaveDotGit": false,
     "meta": {
       "author": "schneik80",
@@ -4108,12 +4108,12 @@
       "path": "plugin",
       "repo": "https://github.com/schneik80/dms-geary-mail",
       "screenshot": "https://raw.githubusercontent.com/schneik80/dms-geary-mail/main/assets/screenshot.png",
-      "version": "0.2.0"
+      "version": "0.3.2"
     },
-    "path": "/nix/store/p3wcnmv6mknabjd3wcsxb90by6369n2z-dms-geary-mail",
-    "rev": "6d258d5ef75f4dbed4fcefee3d7ae6bdbb2f23c6",
+    "path": "/nix/store/jd69x26m7s8jb7swf8nzh2l8cj1yj18h-dms-geary-mail",
+    "rev": "748ca0274e547f58d256dd3a808ca09ba2acfe93",
     "rootDir": "",
-    "sha256": "1546scvf0lg2pnhdmp3igxq30fxl68bw8qwini6lmml1p26gc365",
+    "sha256": "1m2db5cik9il10fafh1866fiw6p8g9dhx6jqmwcv3dazvz3awkmm",
     "url": "https://github.com/schneik80/dms-geary-mail"
   },
   "dankGifSearch": {
@@ -4862,12 +4862,12 @@
     "url": "https://github.com/alcxyz/DankSession"
   },
   "dankSoftwareDepot": {
-    "date": "2026-12-20T13:43:26+01:00",
+    "date": "2026-12-24T22:33:02+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-M7D4xg2BtQaI+ynZY2QlpGLkh8X7rfXMjZGIJhhDpfE=",
+    "hash": "sha256-E+7AB03Iarl/qwgGUCX6FSaa46cQ9DLb4uHAbDdCMh0=",
     "leaveDotGit": false,
     "meta": {
       "author": "Vincent Blok",
@@ -4898,12 +4898,12 @@
       "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png",
-      "version": "2.6.3"
+      "version": "2.8.1"
     },
-    "path": "/nix/store/c5kqfr11ar1lp0yd2zzha5jmfz4br9gw-DuxSoftwareDepot",
-    "rev": "389b7916923a731dd2ce89fb29ec86c83ea97675",
+    "path": "/nix/store/22lj9ivlzz94svcky1w7g52b2ky1xah8-DuxSoftwareDepot",
+    "rev": "3937ca6c9ede362a10122050621e98ef9829c081",
     "rootDir": "",
-    "sha256": "1wd58cc2d24iip6gbbgvqn3y8qm44mj67n99zf40ddc11p3gic1k",
+    "sha256": "079j88vnrh71wbdk5x0hlzirl9hmz8jm01h8mdzvjsn89l3w1vhk",
     "url": "https://github.com/vinceecniv/DuxSoftwareDepot"
   },
   "dankSpotify": {
@@ -11858,12 +11858,12 @@
     "url": "https://github.com/iahccc/NixPackageRunner"
   },
   "nothingClock": {
-    "date": "2026-08-03T23:44:09+05:30",
+    "date": "2026-12-24T12:34:27+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-aiQmFZzvWtCWYd8YT4PC248y5WLRwIPgrKaUlwJNF14=",
+    "hash": "sha256-/id143cRh1shWZj/owJqJm2NBCChPokd+54PDXuwaFU=",
     "leaveDotGit": false,
     "meta": {
       "author": "Sayan",
@@ -11886,10 +11886,10 @@
       "screenshot": "https://raw.githubusercontent.com/samgrande/Dank-Nothing-Clock/main/assets/screenshots/preview.png",
       "version": "1.1.0"
     },
-    "path": "/nix/store/009vb29az1j09x3cnmpaqn76kljf4rrq-Dank-Nothing-Clock",
-    "rev": "36a04d4073b8b741cfd28055897387fd54b2fd61",
+    "path": "/nix/store/a27a8ihsrzha8lyqs0h65lk9g7s6wr65-Dank-Nothing-Clock",
+    "rev": "0a5f3910d35103d5c42594a74fee93c0c951f18d",
     "rootDir": "",
-    "sha256": "0php9l19g556mkh87h6icbjk53yvqa1ly66zc6bd0npgkhajc93a",
+    "sha256": "0mb8n1xhs3wyzcfqjgm14028sv96d81a7zwqb4hmp1qifzipa9zy",
     "url": "https://github.com/samgrande/Dank-Nothing-Clock"
   },
   "ntfy": {
@@ -12664,12 +12664,12 @@
     "url": "https://github.com/DonKongPaPa/dms-plugin-pinyin-app-search"
   },
   "pokeDash": {
-    "date": "2026-08-02T21:09:34+05:30",
+    "date": "2026-12-24T11:52:48+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-sAHaP2Nh3+K8+rUXTbEII/gXtNGavsOuZA3YjuQ0HWo=",
+    "hash": "sha256-8iPLGvOPob+UyiHAp1wvUkbYR2NCvPYrad+mIhbIKHI=",
     "leaveDotGit": false,
     "meta": {
       "author": "Sayan",
@@ -12692,10 +12692,10 @@
       "screenshot": "https://raw.githubusercontent.com/samgrande/PokeDash/main/assets/screenshots/preview.png",
       "version": "0.1.0"
     },
-    "path": "/nix/store/ajhd5vkaf8sfklx93d1l2xiih6w9mlkx-PokeDash",
-    "rev": "408e18310988e36d30a89631363f87a8e574400d",
+    "path": "/nix/store/vbgh6wj985j1yqvdddcas94zkq9s34yb-PokeDash",
+    "rev": "aaf4cd5a5070a8f96af0eb18e241f9014897d113",
     "rootDir": "",
-    "sha256": "0shx6kj8xn0dcjpc7glss6s1gy1312qls5xmzayf5pv1cczxl0dh",
+    "sha256": "0wi8r0b259nzd4mzdg22cd3xhijj5xfagh11raabz8cgycdcn8zj",
     "url": "https://github.com/samgrande/PokeDash"
   },
   "polyglot": {
