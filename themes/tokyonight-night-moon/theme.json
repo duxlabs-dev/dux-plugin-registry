@@ -1,7 +1,7 @@
 {
   "id": "tokyoNightNightMoon",
   "name": "TokyoNight Night and Moon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Will Adams (adapted from Avenge Media)",
   "description": "Popular Tokyo Night color scheme with vibrant blues and purples, Night and Moon variant",
   "dark": {
@@ -23,7 +23,11 @@
     "surfaceContainerHigh": "#292e42",
     "error": "#f7768e",
     "warning": "#ff9e64",
-    "info": "#7dcfff"
+    "info": "#7dcfff",
+    "terminalColors": [
+      "#15161e", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#a9b1d6",
+      "#414868", "#ff899d", "#9fe044", "#faba4a", "#8db0ff", "#c7a9ff", "#a4daff", "#c0caf5"
+    ]
   },
   "light": {
     "primary": "#82aaff",
@@ -44,7 +48,11 @@
     "surfaceContainerHigh": "#444a73",
     "error": "#ff757f",
     "warning": "#ff966c",
-    "info": "#86e1fc"
+    "info": "#86e1fc",
+    "terminalColors": [
+      "#1b1d2b", "#ff757f", "#c3e88d", "#ffc777", "#82aaff", "#c099ff", "#86e1fc", "#828bb8",
+      "#444a73", "#ff8d94", "#c7fb6d", "#ffd8ab", "#9ab8ff", "#caabff", "#b2ebff", "#c8d3f5"
+    ]
   },
   "sourceDir": "tokyonight-night-moon"
 }

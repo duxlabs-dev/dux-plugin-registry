@@ -1,7 +1,7 @@
 {
   "id": "rosePine",
   "name": "Rosé Pine",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "ExistencialistaP",
   "description": "All natural pine, faux fur and a bit of soho vibes for the classy minimalist",
   "dark": {
@@ -44,7 +44,11 @@
           "surfaceContainerHigh": "#26233a",
           "surfaceContainerHighest": "#524f67",
           "primaryText": "#191724",
-          "surfaceTint": "#c4a7e7"
+          "surfaceTint": "#c4a7e7",
+          "terminalColors": [
+            "#26233a", "#eb6f92", "#31748f", "#f6c177", "#9ccfd8", "#c4a7e7", "#ebbcba", "#e0def4",
+            "#6e6a86", "#eb6f92", "#31748f", "#f6c177", "#9ccfd8", "#c4a7e7", "#ebbcba", "#e0def4"
+          ]
         },
         "light": {
           "surface": "#fffaf3",
@@ -56,7 +60,11 @@
           "surfaceContainerHigh": "#f2e9de",
           "surfaceContainerHighest": "#cecacd",
           "primaryText": "#faf4ed",
-          "surfaceTint": "#907aa9"
+          "surfaceTint": "#907aa9",
+          "terminalColors": [
+            "#f2e9e1", "#b4637a", "#286983", "#ea9d34", "#56949f", "#907aa9", "#d7827e", "#575279",
+            "#9893a5", "#b4637a", "#286983", "#ea9d34", "#56949f", "#907aa9", "#d7827e", "#575279"
+          ]
         }
       },
       {
@@ -72,7 +80,11 @@
           "surfaceContainerHigh": "#393552",
           "surfaceContainerHighest": "#56526e",
           "primaryText": "#232136",
-          "surfaceTint": "#c4a7e7"
+          "surfaceTint": "#c4a7e7",
+          "terminalColors": [
+            "#393552", "#eb6f92", "#3e8fb0", "#f6c177", "#9ccfd8", "#c4a7e7", "#ea9a97", "#e0def4",
+            "#6e6a86", "#eb6f92", "#3e8fb0", "#f6c177", "#9ccfd8", "#c4a7e7", "#ea9a97", "#e0def4"
+          ]
         },
         "light": {
           "surface": "#f2e9de",
@@ -84,7 +96,11 @@
           "surfaceContainerHigh": "#f2e9de",
           "surfaceContainerHighest": "#cecacd",
           "primaryText": "#faf4ed",
-          "surfaceTint": "#907aa9"
+          "surfaceTint": "#907aa9",
+          "terminalColors": [
+            "#f2e9e1", "#b4637a", "#286983", "#ea9d34", "#56949f", "#907aa9", "#d7827e", "#575279",
+            "#9893a5", "#b4637a", "#286983", "#ea9d34", "#56949f", "#907aa9", "#d7827e", "#575279"
+          ]
         }
       },
       {
@@ -100,7 +116,11 @@
           "surfaceContainerHigh": "#1f1d2e",
           "surfaceContainerHighest": "#524f67",
           "primaryText": "#191724",
-          "surfaceTint": "#907aa9"
+          "surfaceTint": "#907aa9",
+          "terminalColors": [
+            "#26233a", "#eb6f92", "#31748f", "#f6c177", "#9ccfd8", "#c4a7e7", "#ebbcba", "#e0def4",
+            "#6e6a86", "#eb6f92", "#31748f", "#f6c177", "#9ccfd8", "#c4a7e7", "#ebbcba", "#e0def4"
+          ]
         },
         "light": {
           "surface": "#fffaf3",
@@ -112,7 +132,11 @@
           "surfaceContainerHigh": "#f2e9de",
           "surfaceContainerHighest": "#dfdad9",
           "primaryText": "#faf4ed",
-          "surfaceTint": "#907aa9"
+          "surfaceTint": "#907aa9",
+          "terminalColors": [
+            "#f2e9e1", "#b4637a", "#286983", "#ea9d34", "#56949f", "#907aa9", "#d7827e", "#575279",
+            "#9893a5", "#b4637a", "#286983", "#ea9d34", "#56949f", "#907aa9", "#d7827e", "#575279"
+          ]
         }
       }
     ]

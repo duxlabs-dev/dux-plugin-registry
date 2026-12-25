@@ -1,7 +1,7 @@
 {
   "id": "nord",
   "name": "nord",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "author": "wirus",
   "description": "nord theme",
   "dark": {
@@ -23,7 +23,11 @@
     "surfaceContainerHigh": "#4c566a",
     "error": "#bf616a",
     "warning": "#d08770",
-    "info": "#88c0d0"
+    "info": "#88c0d0",
+    "terminalColors": [
+      "#3b4252", "#bf616a", "#a3be8c", "#ebcb8b", "#81a1c1", "#b48ead", "#88c0d0", "#e5e9f0",
+      "#4c566a", "#bf616a", "#a3be8c", "#ebcb8b", "#81a1c1", "#b48ead", "#8fbcbb", "#eceff4"
+    ]
 },
   "light": {
     "primary": "#3b6ea8",

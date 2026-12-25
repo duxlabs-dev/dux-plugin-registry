@@ -1,7 +1,7 @@
 {
   "id": "tokyoNightStorm",
   "name": "TokyoNight Storm",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Carlos Echenique (built from Tokyo Night Storm palette)",
   "description": "Official Tokyo Night Storm color scheme - softer contrast storm variant with deep blue-grey surfaces",
   "dark": {
@@ -25,7 +25,11 @@
     "error": "#f7768e",
     "warning": "#e0af68",
     "info": "#7dcfff",
-    "success": "#73daca"
+    "success": "#73daca",
+    "terminalColors": [
+      "#1d202f", "#f7768e", "#9ece6a", "#e0af68", "#7aa2f7", "#bb9af7", "#7dcfff", "#a9b1d6",
+      "#414868", "#ff899d", "#9fe044", "#faba4a", "#8db0ff", "#c7a9ff", "#a4daff", "#c0caf5"
+    ]
   },
   "light": {
     "primary": "#3a5bab",
