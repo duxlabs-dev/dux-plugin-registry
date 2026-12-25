@@ -8,9 +8,10 @@
   "repo": "https://github.com/lingdiansr/dms-qweather",
   "path": "qweather",
   "author": "ldsr",
-  "description": "QWeather (和风天气) v1 provider for the DMS weather service. Requires the account API Host and an API Key or JWT credentials.",
+  "description": "QWeather (和风天气) v1 provider for the DMS weather service. Requires the account API Host and an API Key or JWT credentials. The settings page is currently Chinese-only.",
   "dependencies": [
-    "python3"
+    "python3",
+    "python-cryptography (optional, JWT authentication)"
   ],
   "compositors": [
     "any"
