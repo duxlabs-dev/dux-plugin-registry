@@ -1,0 +1,13 @@
+{
+    "id": "dankPomodoroTimerPlusPlus",
+    "name": "Dank Pomodoro Timer++",
+    "capabilities": ["dankbar-widget", "daemon"],
+    "category": "productivity",
+    "repo": "https://github.com/niko091/dankpomodoro",
+    "author": "niko091",
+    "description": "Pomodoro timer and stopwatch with custom presets, daily goals, streaks and a dashboard for tracking focus time and sessions.",
+    "dependencies": [],
+    "compositors": ["niri"],
+    "distro": ["arch"],
+    "screenshot": "https://raw.githubusercontent.com/niko091/dankpomodoro/main/assets/preview.png"
+}
