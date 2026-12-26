@@ -3,7 +3,7 @@
   "name": "Dracula",
   "author": "Graplo",
   "description": "Dracula dark theme with Alucard light variant",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "dark": {
     "name": "Dracula Dark",
     "primary": "#bd93f9",
@@ -26,7 +26,11 @@
     "error": "#ff5555",
     "warning": "#f1fa8c",
     "info": "#8be9fd",
-    "matugen_type": "scheme-tonal-spot"
+    "matugen_type": "scheme-tonal-spot",
+    "terminalColors": [
+      "#21222c", "#ff5555", "#50fa7b", "#f1fa8c", "#bd93f9", "#ff79c6", "#8be9fd", "#f8f8f2",
+      "#6272a4", "#ff6e6e", "#69ff94", "#ffffa5", "#d6acff", "#ff92df", "#a4ffff", "#ffffff"
+    ]
   },
   "light": {
     "name": "Alucard Light",
