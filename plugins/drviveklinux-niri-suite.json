@@ -5,10 +5,10 @@
     "category": "utilities",
     "repo": "https://github.com/DrVivekLinux/dms-niri-suite",
     "author": "DrVivekLinux",
-    "description": "Hybrid scrolling + floating window manager suite for Niri 26.04+ inside DMS with Specular Glass controls, 64-slice Dock Genie, floating window shadows, and 9 live theme-synced GLSL shaders (open/close/resize shaders and floating shadows enabled by default). Appends an optional include line to ~/.config/niri/config.kdl (with backup) and offers opt-in GTK button-layout syncing via gsettings (off by default).",
+    "description": "Hybrid scrolling + floating window manager suite for Niri 26.04+ inside DMS with Specular Glass controls, 64-slice Dock Genie, floating window shadows, and 9 live theme-synced GLSL shaders (open/close/resize shaders and floating shadows enabled by default). Captures output in memory during minimize animations (up to 6 snapshots, never saved to disk or sent), sets tiled-state false on floating windows while loaded, appends an optional include line to ~/.config/niri/config.kdl (with backup), and offers opt-in GTK button-layout syncing via gsettings (off by default).",
     "dependencies": ["niri", "gsettings", "python3"],
     "compositors": ["niri"],
     "distro": ["any"],
-    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-niri-suite/v1.0.7/assets/preview.png",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-niri-suite/v1.0.8/assets/preview.png",
     "requires_dms": ">=2.2.0"
 }
