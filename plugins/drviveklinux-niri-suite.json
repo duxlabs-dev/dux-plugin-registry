@@ -9,6 +9,6 @@
     "dependencies": ["niri", "gsettings", "python3"],
     "compositors": ["niri"],
     "distro": ["any"],
-    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-niri-suite/v1.0.9/assets/preview.png",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-niri-suite/v1.0.10/assets/preview.png",
     "requires_dms": ">=2.2.0"
 }
