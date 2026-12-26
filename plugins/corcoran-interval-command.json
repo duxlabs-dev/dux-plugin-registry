@@ -9,5 +9,6 @@
     "dependencies": [],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/corcoran/dms-interval-command/main/screenshots/screenshot.png"
 }
