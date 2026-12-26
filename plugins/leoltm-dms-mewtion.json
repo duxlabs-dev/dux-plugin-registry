@@ -1,0 +1,14 @@
+{
+    "id": "dmsMewtion",
+    "name": "Mewtion Motion Cues",
+    "capabilities": ["control-center", "daemon"],
+    "category": "utilities",
+    "repo": "https://github.com/LeoLTM/dms-mewtion",
+    "author": "LeoLTM",
+    "description": "Reduce motion sickness with dots that follow the vehicle's movement. Needs a built-in accelerometer. Can download Mewtion from GitHub on request.",
+    "dependencies": ["mewtion", "gtk4", "util-linux"],
+    "compositors": ["niri"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/LeoLTM/dms-mewtion/main/assets/screenshot.png",
+    "requires_dms": ">=2.2.0"
+}
