@@ -11217,6 +11217,36 @@ Desktop MPRIS player with spinning album art, playback controls, a seekbar and a
 
 
 
+#### [Mewtion Motion Cues](https://github.com/LeoLTM/dms-mewtion)
+
+Reduce motion sickness with dots that follow the vehicle's movement. Needs a built-in accelerometer. Can download Mewtion (x86_64 only) from GitHub on request.
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: dmsMewtion
+- name: Mewtion Motion Cues
+- author: LeoLTM
+- compositors: any
+- capabilities: control-center, daemon
+- dependencies: mewtion, gtk4, util-linux, coreutils, tar, gzip, awk, ldd
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/LeoLTM/dms-mewtion/main/assets/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Mini Desktop](https://github.com/KadirJeager/dms-mini-desktop)
 
 A small desktop for any folder plus app shortcuts: one-click app icons on top, the folder's files below, placed freely or sorted, with custom icons, a context menu to create documents, folders and shortcuts, copy/paste, drag and drop and previews; copy and cut need a compositor with ext-data-control-v1
