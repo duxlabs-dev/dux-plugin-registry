@@ -4100,7 +4100,8 @@
       ],
       "dependencies": [
         "python3",
-        "geary"
+        "geary",
+        "pgrep"
       ],
       "description": "Unread mail counts for every account configured in Geary. Reads Geary's local database, so no IMAP credentials are needed. Bar badge plus a popout with per-account counts and recent unread messages.",
       "distro": [
@@ -4110,6 +4111,7 @@
       "name": "Dank Geary Mail",
       "path": "plugin",
       "repo": "https://github.com/schneik80/dms-geary-mail",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/schneik80/dms-geary-mail/main/assets/screenshot.png",
       "version": "0.3.2"
     },
