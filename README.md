@@ -4557,14 +4557,14 @@ dcal countdown and scrollable agenda with keyboard navigation, event copying, me
 
 Unread mail counts for every account configured in Geary. Reads Geary's local database, so no IMAP credentials are needed. Bar badge plus a popout with per-account counts and recent unread messages.
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankGearyMail
 - name: Dank Geary Mail
 - author: schneik80
 - compositors: any
 - capabilities: dankbar-widget
-- dependencies: python3, geary
+- dependencies: python3, geary, pgrep
 - distro: any
 
 
