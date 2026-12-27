@@ -1978,7 +1978,7 @@ Monitor Claude, Codex, OpenCode Go, Z.ai, Kimi Code, DeepSeek, OpenRouter, Grok,
 
 Monitor Codex and Claude subscription quotas, extra-usage credits, and local token history with switchable used/remaining views and quick bar controls
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankAIUsage
 - name: AI Usage
@@ -2903,7 +2903,7 @@ Disk usage as an animated progress bar in your DankBar, refreshed every 30 secon
 
 Monitor disk, ZFS pool, and Nix store usage with smart mount classification and expandable ZFS pool detail
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankDiskUsage
 - name: Disk Usage
@@ -5578,7 +5578,7 @@ GPG and SSH passphrase prompts inside DankMaterialShell: in the bar, as a dialog
 
 Save and restore Hyprland application sessions, workspaces, and window sizes, with automatic saving, login restoration, and app exclusions
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankSession
 - name: DankSession
@@ -8996,7 +8996,7 @@ Ente Auth for DMS: native codes, pins and tags that follow your desktop theme.
 
 CalDAV calendar widget with event listing, notifications, and event management via a stdlib-only Go binary with keyring credentials
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankCalendar
 - name: DankCalendar
@@ -12291,7 +12291,7 @@ Screenshot annotation and screen recording plugin.
 
 Minimal web search from the launcher with engine prefixes
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankQuickSearch
 - name: Quick Search
@@ -13121,14 +13121,14 @@ Scheduled wind-down mode with a fullscreen sleep overlay; extend awake time once
 
 Control Spotify playback and search tracks via ncspot
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankSpotify
 - name: Spotify
 - author: alcxyz
 - compositors: any
 - capabilities: launcher
-- dependencies: busctl, ncspot, wtype
+- dependencies: ncspot, wtype
 - distro: any
 
 
@@ -13561,7 +13561,7 @@ On-screen keyboard (wvkbd or the Virtual Keyboard plugin), tablet mode and auto-
 
 Translate text between languages using translate-shell
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankTranslate
 - name: Translate
@@ -13781,7 +13781,7 @@ Quick access to recent Visual Studio Code files, folders, and projects
 
 Search and copy passwords from your vault via rbw, pass, gopass, or op
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: dankVault
 - name: Vault
