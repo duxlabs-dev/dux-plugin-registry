@@ -1,11 +1,11 @@
 {
   "absPlayer": {
-    "date": "2026-11-06T20:18:06Z",
+    "date": "2026-12-26T20:31:24-08:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-wWjMtkn4nlDV2+zo4awUFwmumWYpfP4Exo3s31CpBbg=",
+    "hash": "sha256-CufRUk6LWoxPFxNepnznsdZ1fnwOppOnqMQaBTt+nok=",
     "leaveDotGit": false,
     "meta": {
       "author": "Jason Carrasco",
@@ -35,10 +35,10 @@
       "screenshot": "https://raw.githubusercontent.com/jtcarrasco/audiobookshelf-player/main/screenshots/dms.png",
       "version": "0.1.0"
     },
-    "path": "/nix/store/8dg015vq3gmkk1hga5hrbgrw69j2mcf8-audiobookshelf-player",
-    "rev": "8209dad2c67b7b26c17994687b16f6d8af26f2dc",
+    "path": "/nix/store/k7dyf85vdc2m81s60ydrr05l83p2ab81-audiobookshelf-player",
+    "rev": "dd33c00ff2bcdcf55beb7615a2a1837237228edc",
     "rootDir": "",
-    "sha256": "1f05m58dzv4dqq2gwz19cscsw28p2jnf3s7cvgam17pq96vcqs61",
+    "sha256": "12cygqxha6n4m2kr79hfgiz7bmmiwxyacphk2x7qqnlb9r9d3rqa",
     "url": "https://github.com/jtcarrasco/audiobookshelf-player"
   },
   "acerSense": {
@@ -3524,6 +3524,7 @@
       "id": "dankAIUsage",
       "name": "AI Usage",
       "repo": "https://github.com/alcxyz/DankAIUsage",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankAIUsage/main/docs/screenshot.png",
       "version": "3.0.1"
     },
@@ -3745,6 +3746,7 @@
       "id": "dankCalendar",
       "name": "DankCalendar",
       "repo": "https://github.com/alcxyz/DankCalendar",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankCalendar/main/docs/screenshot.png",
       "version": "0.8.1"
     },
@@ -4069,6 +4071,7 @@
       "id": "dankDiskUsage",
       "name": "Disk Usage",
       "repo": "https://github.com/alcxyz/DankDiskUsage",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankDiskUsage/main/docs/screenshot.png",
       "version": "0.5.0"
     },
@@ -4704,6 +4707,7 @@
       "id": "dankQuickSearch",
       "name": "Quick Search",
       "repo": "https://github.com/alcxyz/DankQuickSearch",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankQuickSearch/main/docs/screenshot.png",
       "version": "0.4.0"
     },
@@ -4852,6 +4856,7 @@
       "id": "dankSession",
       "name": "DankSession",
       "repo": "https://github.com/alcxyz/DankSession",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankSession/main/assets/screenshot.png",
       "version": "0.4.0"
     },
@@ -4924,7 +4929,6 @@
         "any"
       ],
       "dependencies": [
-        "busctl",
         "ncspot",
         "wtype"
       ],
@@ -4935,6 +4939,7 @@
       "id": "dankSpotify",
       "name": "Spotify",
       "repo": "https://github.com/alcxyz/DankSpotify",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankSpotify/main/docs/screenshot.png",
       "version": "0.4.0"
     },
@@ -5201,6 +5206,7 @@
       "id": "dankTranslate",
       "name": "Translate",
       "repo": "https://github.com/alcxyz/DankTranslate",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankTranslate/main/docs/screenshot.png",
       "version": "0.2.0"
     },
@@ -5312,6 +5318,7 @@
       "id": "dankVault",
       "name": "Vault",
       "repo": "https://github.com/alcxyz/DankVault",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/alcxyz/DankVault/main/docs/screenshot.png",
       "version": "0.5.0"
     },
@@ -13037,12 +13044,12 @@
     "url": "https://github.com/ultherego/dms-proton-pass"
   },
   "protonVPN": {
-    "date": "2026-12-03T22:10:00+05:30",
+    "date": "2026-12-27T15:18:27+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-aReBrWThk6fsKNTLYFuBPq41oM+GSFMpItcFWctdZ6A=",
+    "hash": "sha256-5hB0g2Zr7K/+kQoOam53TxLa9MR8P+z6GJJ+riZ1nRM=",
     "leaveDotGit": false,
     "meta": {
       "author": "JDKamalakar",
@@ -13074,12 +13081,12 @@
       "screenshot": "https://raw.githubusercontent.com/JDKamalakar/DMS-Proton_VPN/refs/heads/main/assets/POP-Up_UI.png",
       "settings": "./ProtonVPNSettings.qml",
       "type": "widget",
-      "version": "1.2.3"
+      "version": "1.2.7"
     },
-    "path": "/nix/store/as16w07fxkixp7fj48jfa65gr1hyggda-DMS-Proton_VPN",
-    "rev": "eaf5ba35e3457b725107428b29fd6a8895d35137",
+    "path": "/nix/store/c91fvyba1ivc3b0qn4gjb0n3ln3d9ma8-DMS-Proton_VPN",
+    "rev": "acacf2fc1dbf8ffdbce7152f9035ed81b8aeae01",
     "rootDir": "",
-    "sha256": "1837bp5mj1fp48lm6j46ryh3bbiyh5dn1jyl53nag4z1cjnq25v9",
+    "sha256": "04wxflkawzlj33xfqgvwqksdl4jgfxp6l3haj7zazv3bcs1p8476",
     "url": "https://github.com/JDKamalakar/DMS-Proton_VPN"
   },
   "proxyTraffic": {
