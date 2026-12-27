@@ -14598,6 +14598,41 @@ Feature-rich weather widget with current conditions, forecasts, and multiple vie
 
 
 
+#### [QWeather](https://github.com/lingdiansr/dms-qweather)
+
+QWeather (和风天气) v1 provider for the DMS weather service. Requires the account API Host and an API Key or JWT credentials.
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: qweather
+- name: QWeather
+- author: ldsr
+- compositors: any
+- capabilities: weather-provider
+- dependencies: python3, python-cryptography (optional, JWT authentication)
+- distro: any
+
+
+
+
+> [!NOTE]
+> This plugin is part of a monorepo, please copy the contents of the [qweather](https://github.com/lingdiansr/dms-qweather/tree/main/qweather) folder to your `~/.config/dms/plugins/` folder.
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lingdiansr/dms-qweather/main/screenshot.png)
+
+</details>
+
+
+
+
+
 ---
 
 
