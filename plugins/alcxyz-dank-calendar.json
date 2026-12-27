@@ -9,5 +9,6 @@
     "dependencies": ["secret-tool", "notify-send"],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/alcxyz/DankCalendar/main/docs/screenshot.png"
 }

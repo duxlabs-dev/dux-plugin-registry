@@ -6,8 +6,9 @@
     "repo": "https://github.com/alcxyz/DankSpotify",
     "author": "alcxyz",
     "description": "Control Spotify playback and search tracks via ncspot",
-    "dependencies": ["busctl", "ncspot", "wtype"],
+    "dependencies": ["ncspot", "wtype"],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/alcxyz/DankSpotify/main/docs/screenshot.png"
 }
