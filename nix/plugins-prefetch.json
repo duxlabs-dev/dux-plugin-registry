@@ -549,12 +549,12 @@
     "url": "https://github.com/hthienloc/dms-plugins"
   },
   "amdGpuMonitor": {
-    "date": "2026-10-21T20:49:25+02:00",
+    "date": "2026-12-27T17:23:38+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-jVxu4+8L4A/7mPh6DQ/0cReVuiAlejtrS70RAVyCC3g=",
+    "hash": "sha256-vF57Xk8m9SfUUMUr03HIsnvBF8MDHmTWLEQfMp3+wzQ=",
     "leaveDotGit": false,
     "meta": {
       "author": "navidagz",
@@ -576,12 +576,12 @@
       "name": "AMD GPU Monitor",
       "repo": "https://github.com/navidagz/dms-amd-gpu-monitor",
       "screenshot": "https://raw.githubusercontent.com/navidagz/dms-amd-gpu-monitor/refs/heads/main/screenshots/screenshot.png",
-      "version": "4.3.0"
+      "version": "4.4.0"
     },
-    "path": "/nix/store/j9mj849qydwbhqvnqr48w6wwhdbg9y1b-dms-amd-gpu-monitor",
-    "rev": "04692ce1b93dc5ddaa5b7d1e5db2fddef64ae14a",
+    "path": "/nix/store/lq3a5marbbw5jc5x6fkyr751lsgc7rh6-dms-amd-gpu-monitor",
+    "rev": "e42adb7e23aff22f3a56bed15549df4876c9086c",
     "rootDir": "",
-    "sha256": "0y0bh9f024dx9dmknyi542x9a5viyh7hsypqk3xhzq0bxzinwp4d",
+    "sha256": "0d63zsfk47s45kb687h3qcbw2yxjr1qx6ay5a3a2gx969xg7npmw",
     "url": "https://github.com/navidagz/dms-amd-gpu-monitor"
   },
   "amdGpuMonitorRevive": {
@@ -4867,12 +4867,12 @@
     "url": "https://github.com/alcxyz/DankSession"
   },
   "dankSoftwareDepot": {
-    "date": "2026-12-24T22:33:02+01:00",
+    "date": "2026-12-27T14:46:23+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-E+7AB03Iarl/qwgGUCX6FSaa46cQ9DLb4uHAbDdCMh0=",
+    "hash": "sha256-yPOrGg1plH9MbzwasRK4GMtOERVyIFAsaLHqfx9PXbM=",
     "leaveDotGit": false,
     "meta": {
       "author": "Vincent Blok",
@@ -4903,12 +4903,12 @@
       "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png",
-      "version": "2.8.1"
+      "version": "2.9.0"
     },
-    "path": "/nix/store/22lj9ivlzz94svcky1w7g52b2ky1xah8-DuxSoftwareDepot",
-    "rev": "3937ca6c9ede362a10122050621e98ef9829c081",
+    "path": "/nix/store/hf117dn95h65n1jzqbfg3qhv4lz9s2f7-DuxSoftwareDepot",
+    "rev": "b1216aa457cda56ea4d42aa1a409f71950b2efc1",
     "rootDir": "",
-    "sha256": "079j88vnrh71wbdk5x0hlzirl9hmz8jm01h8mdzvjsn89l3w1vhk",
+    "sha256": "1csx9wgpzsmid0n5083j2l8lxjqqp09b26iwdx67z5391ldapwy8",
     "url": "https://github.com/vinceecniv/DuxSoftwareDepot"
   },
   "dankSpotify": {
@@ -9438,6 +9438,7 @@
       "id": "intervalCommand",
       "name": "Interval Command",
       "repo": "https://github.com/corcoran/dms-interval-command",
+      "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/corcoran/dms-interval-command/main/screenshots/screenshot.png",
       "version": "0.11.2"
     },
