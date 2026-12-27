@@ -5726,7 +5726,7 @@ DankBar widget for selecting DMS output profiles.
 
 #### [Dux Software Depot](https://github.com/vinceecniv/DuxSoftwareDepot)
 
-Software & updates center: rich update cards with release notes, app store for system repos/Flathub/AppImage with ratings and reviews, installed-software management, firmware updates and an action log. Fedora first; Debian/Ubuntu and Arch experimental.
+Software center for Dux: update, install and remove system packages, Flatpaks, AppImages and more, with release notes, reviews, shareable app lists, firmware updates and an action log. Fedora, Debian/Ubuntu and Arch; Atomic Fedora experimental.
 
 <strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
