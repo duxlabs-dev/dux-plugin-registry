@@ -6647,6 +6647,51 @@
     "sha256": "09miww6rq90lqw7bgnzzykf8fw0r2aisnbhky5g0789kghbzm7vc",
     "url": "https://github.com/neoscaler/dms-lenovo-battery-settings"
   },
+  "dmsMewtion": {
+    "date": "2026-12-27T01:09:28+01:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-kC6o9XwyPHPcfvPYTa27xZGG8aq8NhZ9Sk9YocdZtzU=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "LeoLTM",
+      "capabilities": [
+        "control-center",
+        "daemon"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "mewtion",
+        "gtk4",
+        "util-linux",
+        "coreutils",
+        "tar",
+        "gzip",
+        "awk",
+        "ldd"
+      ],
+      "description": "Reduce motion sickness with dots that follow the vehicle's movement. Needs a built-in accelerometer. Can download Mewtion (x86_64 only) from GitHub on request.",
+      "distro": [
+        "any"
+      ],
+      "id": "dmsMewtion",
+      "name": "Mewtion Motion Cues",
+      "repo": "https://github.com/LeoLTM/dms-mewtion",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/LeoLTM/dms-mewtion/main/assets/screenshot.png",
+      "version": "1.0.1"
+    },
+    "path": "/nix/store/6z8cw7zgdm0plmrb28niv0fkshvwbbds-dms-mewtion",
+    "rev": "7b837fa7274fcff5c22f1dbb53f14bc6ba4395f1",
+    "rootDir": "",
+    "sha256": "0ddpb73s2n2g99yicdmwmbqqd4f5pfnlvn7kgvf76g1jgksshblh",
+    "url": "https://github.com/LeoLTM/dms-mewtion"
+  },
   "dmsNothingX": {
     "date": "2026-10-27T22:35:51+05:30",
     "deepClone": false,
