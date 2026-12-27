@@ -4891,7 +4891,7 @@
         "python3-apt (Debian/Ubuntu)",
         "pyalpm (Arch)"
       ],
-      "description": "Software & updates center: rich update cards with release notes, app store for system repos/Flathub/AppImage with ratings and reviews, installed-software management, firmware updates and an action log. Fedora first; Debian/Ubuntu and Arch experimental.",
+      "description": "Software center for Dux: update, install and remove system packages, Flatpaks, AppImages and more, with release notes, reviews, shareable app lists, firmware updates and an action log. Fedora, Debian/Ubuntu and Arch; Atomic Fedora experimental.",
       "distro": [
         "fedora",
         "debian",
@@ -13487,6 +13487,46 @@
     "rootDir": "",
     "sha256": "1bv752jlwdz13dba4f0qcy23xbi65zmzqqv7c3r1jgx68aik1ffq",
     "url": "https://codeberg.org/MezoAhmedII/quranWidget"
+  },
+  "qweather": {
+    "date": "2026-12-25T19:04:45+08:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-WDzOiCEFficnxdNHxyOKKEuG9RCcByLfbZyuMnqbIEY=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "ldsr",
+      "capabilities": [
+        "weather-provider"
+      ],
+      "category": "weather",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "python3",
+        "python-cryptography (optional, JWT authentication)"
+      ],
+      "description": "QWeather (\u548c\u98ce\u5929\u6c14) v1 provider for the DMS weather service. Requires the account API Host and an API Key or JWT credentials.",
+      "distro": [
+        "any"
+      ],
+      "id": "qweather",
+      "license": "MIT",
+      "name": "QWeather",
+      "path": "qweather",
+      "repo": "https://github.com/lingdiansr/dms-qweather",
+      "requires_dms": ">=2.1.2",
+      "screenshot": "https://raw.githubusercontent.com/lingdiansr/dms-qweather/main/screenshot.png",
+      "version": "1.1.0"
+    },
+    "path": "/nix/store/wdx4pcmrnd3dnspmm6jbkkrsfs34xh82-dms-qweather",
+    "rev": "9c985fbc34f20c1cf2777434b06e85e910ff5512",
+    "rootDir": "",
+    "sha256": "0ii0kdx35blwdpgj41ww23sqcjr8i8iwfiykqlkjfzh5464cwg2q",
+    "url": "https://github.com/lingdiansr/dms-qweather"
   },
   "radioAtlasLite": {
     "date": "2026-09-04T11:41:24+06:00",
