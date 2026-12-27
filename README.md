@@ -10621,7 +10621,7 @@ On-screen touch keyboard. Candidates, preedit and input-method state are drawn i
 
 Run a command on a custom interval and display its output in the bar. Supports multiple instances with different commands.
 
-
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
 
 - id: intervalCommand
 - name: Interval Command
