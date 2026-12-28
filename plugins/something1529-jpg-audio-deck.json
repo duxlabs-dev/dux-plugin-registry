@@ -11,7 +11,6 @@
     "description": "Pavucontrol-style per-app and per-device mixer with Control Center integration, input/capture controls, and an optional live Cava spectrum.",
     "dependencies": [
         "pipewire",
-        "pipewire-utils",
         "cava"
     ],
     "compositors": [
@@ -21,6 +20,6 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/something1529-jpg/dms-audio-deck/main/screenshots/audio-deck.png",
-    "requires_dms": ">=2.0.0",
-    "version": "1.0.5"
+    "requires_dms": ">=2.2.0",
+    "version": "1.0.7"
 }
