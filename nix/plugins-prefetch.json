@@ -10747,12 +10747,12 @@
     "url": "https://codeberg.org/claymorwan/dms-plugins"
   },
   "mediaPlayer": {
-    "date": "2026-10-28T16:33:04-03:00",
+    "date": "2026-12-28T00:35:58-03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-b9rRJL4tlSJYmLZ4wD1CElP+TUSnHDNXcLOpzs/Dw74=",
+    "hash": "sha256-AKYHH0Zzlidvw02l16YvY105oyE1JQ/6EXUB82oCutE=",
     "leaveDotGit": false,
     "meta": {
       "author": "Bernardo Gomes (originally by Abdur Rahman Rifat)",
@@ -10775,10 +10775,10 @@
       "screenshot": "https://raw.githubusercontent.com/bernardopg/mediaPlayer/main/assets/screenshot.png",
       "version": "2.0.0"
     },
-    "path": "/nix/store/qmwjd5x78ivcnkn0hk9xd0d873q875cp-mediaPlayer",
-    "rev": "0d4b75e7fe67942e1920e416124ef572c76e5dce",
+    "path": "/nix/store/bvn8m0mgsz2bzws87hlggpdxhjziq8lc-mediaPlayer",
+    "rev": "2c45cc6baa731d25d36412ada3504a679952f289",
     "rootDir": "",
-    "sha256": "1gn3qg7wxadkf1bk67578i6zwlqj88yw0y5nk1c2559dpqjd3nkg",
+    "sha256": "1lds09mg60bm27x0y99m46ikjpb35ykdg9adqdpjg5kk8qghg9h0",
     "url": "https://github.com/bernardopg/mediaPlayer"
   },
   "micControl": {
