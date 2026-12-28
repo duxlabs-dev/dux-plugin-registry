@@ -7066,14 +7066,14 @@ macOS-style Shortcuts launcher tiles powered by a local JSON file
 
 Pavucontrol-style per-app and per-device mixer with Control Center integration, input/capture controls, and an optional live Cava spectrum.
 
-<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
 
 - id: audioDeck
 - name: Audio Deck
 - author: ghost
 - compositors: any
 - capabilities: dankbar-widget, control-center
-- dependencies: pipewire, pipewire-utils, cava
+- dependencies: pipewire (pw-metadata), cava
 - distro: any
 
 
