@@ -9,7 +9,7 @@
     "category": "monitoring",
     "repo": "https://github.com/syncshell/syncshell",
     "author": "ilyaZar",
-    "description": "Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go program for x86_64 and aarch64, can install an optional Syncthing Web UI theme",
+    "description": "Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go program for x86_64 and aarch64 that opens a token-protected 127.0.0.1 port for the Web UI. Optional: a Syncthing Web UI theme and start/stop of the Syncthing user service",
     "dependencies": [
         "syncthing",
         "xdg-utils"
