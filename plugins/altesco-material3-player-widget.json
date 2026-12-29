@@ -1,7 +1,7 @@
 {
     "id": "m3PlayerWidget",
     "name": "Material 3 Player Widget",
-    "capabilities": ["desktop-widget"],
+    "capabilities": ["daemon", "desktop-widget"],
     "category": "media",
     "repo": "https://github.com/altesco/dux-material3-player-widget",
     "author": "altesco",
