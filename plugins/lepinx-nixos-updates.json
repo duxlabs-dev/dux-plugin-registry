@@ -1,0 +1,32 @@
+{
+    "id": "nixosUpdates",
+    "name": "NixOS Updates",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "ipc"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/lepinx/dms-nixos-updates",
+    "author": "lepinx",
+    "description": "Shows what a NixOS update would bring before bumping flake.lock: flake inputs with new commits and package version changes, with changelogs and compare links.",
+    "dependencies": [
+        "nix",
+        "jq",
+        "bash",
+        "coreutils",
+        "grep",
+        "sed",
+        "diffutils",
+        "timeout",
+        "systemd"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/lepinx/dms-nixos-updates/main/screenshot.png",
+    "requires_dms": ">=2.0.0"
+}
