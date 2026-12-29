@@ -1,0 +1,14 @@
+{
+    "id": "dday",
+    "name": "D-Day",
+    "capabilities": ["dankbar-widget", "desktop-widget", "dash-card", "launcher", "daemon"],
+    "category": "utilities",
+    "repo": "https://github.com/noas-slopware/dms-plugin-dday",
+    "author": "Noa Himesaka",
+    "description": "D-Day (and some date styles) counter, inspired by The Day Before",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/noas-slopware/dms-plugin-dday/refs/heads/senpai/screenshots/preview.png",
+    "requires_dms": ">=2.0.0"
+}
