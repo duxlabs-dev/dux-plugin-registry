@@ -5,7 +5,7 @@
     "category": "media",
     "repo": "https://github.com/altesco/dux-material3-player-widget",
     "author": "altesco",
-    "description": "Android 16 / Material 3 YouTube Music-style desktop media widget with official M3 shapes, dynamic rhythm morphing, and animated play/pause",
+    "description": "Android 16 / Material 3 YouTube Music-style desktop media widget with official M3 shapes, animated play/pause, and optional beat-synced morphing via local system audio capture (parec + libaubio; python3, aubio, and parec are only needed for the beat features)",
     "dependencies": ["python3", "aubio", "parec"],
     "compositors": ["any"],
     "distro": ["any"],
