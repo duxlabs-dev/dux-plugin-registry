@@ -1,0 +1,14 @@
+{
+    "id": "m3PlayerWidget",
+    "name": "Material 3 Player Widget",
+    "capabilities": ["desktop-widget"],
+    "category": "media",
+    "repo": "https://github.com/altesco/dux-material3-player-widget",
+    "author": "altesco",
+    "description": "Android 16 / Material 3 YouTube Music-style desktop media widget with official M3 shapes, dynamic rhythm morphing, and animated play/pause",
+    "dependencies": ["python3", "aubio", "parec"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/altesco/dux-material3-player-widget/main/screenshots/preview.png",
+    "requires_dms": ">=2.0.0"
+}
