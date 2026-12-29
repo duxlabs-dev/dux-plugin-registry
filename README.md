@@ -8137,6 +8137,36 @@ Highly customizable start menu and launcher: search, categories, app tiles and b
 
 
 
+#### [D-Day](https://github.com/noas-slopware/dms-plugin-dday)
+
+D-Day (and some date styles) counter, inspired by The Day Before
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: dday
+- name: D-Day
+- author: Noa Himesaka
+- compositors: any
+- capabilities: dankbar-widget, desktop-widget, dash-card, launcher, daemon
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/noas-slopware/dms-plugin-dday/refs/heads/senpai/screenshots/preview.png)
+
+</details>
+
+
+
+
+
 #### [DMS AI Agent](https://github.com/Cha1000000/dms-ai-agent)
 
 AI desktop assistant powered by Claude Code: chat panel that controls your desktop in natural language, with live tool progress, local voice input (Whisper; needs pw-record and the faster-whisper venv from install.sh, or a venv set in the plugin settings), model and effort selection from the CLI, conversation history, and a per-monitor chat you can drag between screens. Tool calls ask for confirmation by default; an optional autonomous mode runs them without asking.
