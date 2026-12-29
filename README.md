@@ -7497,6 +7497,36 @@ A calculator plugin that evaluates mathematical expressions and copies results t
 
 
 
+#### [Calculator Widget](https://github.com/NotInterested473/dms-calculator-widget)
+
+Keypad calculator in the bar that shows answers and errors on the pill
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: calculatorWidget
+- name: Calculator Widget
+- author: notinterested
+- compositors: any
+- capabilities: dankbar-widget
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/NotInterested473/dms-calculator-widget/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Campeonatos BR](https://github.com/Nadoutti/nadotti-br-soccer-plugin)
 
 Próximos jogos de Libertadores, Sudamericana e Brasileirão
