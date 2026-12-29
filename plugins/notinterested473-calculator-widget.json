@@ -7,7 +7,7 @@
     "author": "notinterested",
     "description": "Keypad calculator in the bar that shows answers and errors on the pill",
     "dependencies": [],
-    "compositors": ["niri"],
+    "compositors": ["any"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/NotInterested473/dms-calculator-widget/main/screenshot.png",
     "requires_dms": ">=2.2.0"
