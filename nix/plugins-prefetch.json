@@ -8057,12 +8057,12 @@
     "url": "https://github.com/clementpoiret/dms-fwfanctrl"
   },
   "gameControllerBattery": {
-    "date": "2026-05-07T20:59:46+03:00",
+    "date": "2026-12-28T21:12:08+03:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-irWI2LI8IOhva/DpfF8nI23wQMKyOPGNv86G9ZDjJ4g=",
+    "hash": "sha256-ehFt9z0gBeD+ctlD/AOg87t8Qog00S+7YBmPAtUYK3A=",
     "leaveDotGit": false,
     "meta": {
       "author": "Mohammad Hujair",
@@ -8085,21 +8085,21 @@
       "name": "Game Controller Battery",
       "repo": "https://github.com/Hujair/gameControllerBattery",
       "screenshot": "https://raw.githubusercontent.com/Hujair/gameControllerBattery/v1.0.0/dms-screenshot-1773854869435.png",
-      "version": "1.2.0"
+      "version": "1.2.1"
     },
-    "path": "/nix/store/1hvz6385pvs2zvm8pxgdjcmi9xpysjbx-gameControllerBattery",
-    "rev": "8ab63f4274e505cbefc2432e9a2e1dd8a1809113",
+    "path": "/nix/store/b8kdmgya935jgcmm6gbhz7c2x8hnrfgg-gameControllerBattery",
+    "rev": "69a6a0b9697375408b4baf6df688d36a8c93f37d",
     "rootDir": "",
-    "sha256": "1217wf8gb1nfpy6z2f5jq90g0v934xgprsghddpyh81wnbc8idca",
+    "sha256": "0w1b33ah53qrc2xjzl9li117rfzkl01zqhyrfbzf01907pvns4bs",
     "url": "https://github.com/Hujair/gameControllerBattery"
   },
   "gamechatMix": {
-    "date": "2026-11-20T12:04:50+01:00",
+    "date": "2026-12-28T18:57:12+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-X35D4KZ3d94bWQ3R+d6fiKPNyrC+B3cfHl8eE4Nh/PY=",
+    "hash": "sha256-gTelmqype/lQw0/1o6Ft3vwwh8YD2UIh27scxGUeOuY=",
     "leaveDotGit": false,
     "meta": {
       "author": "Shochraos",
@@ -8126,12 +8126,12 @@
       "path": "dms",
       "repo": "https://github.com/Shochraos/game-chat-mix",
       "screenshot": "https://raw.githubusercontent.com/Shochraos/game-chat-mix/main/assets/screenshot.png",
-      "version": "1.2.0"
+      "version": "2.0.0"
     },
-    "path": "/nix/store/yhbbny6llyflnh5d1pzwabxrv3gi3xs1-game-chat-mix",
-    "rev": "6bae33aad11bd5c6b549008e8a511cfb1f982b93",
+    "path": "/nix/store/6710a3abzrl3y03nryvb4ys73j3h0fkv-game-chat-mix",
+    "rev": "169777619d4e4052219d41613f209a1ffd414d8b",
     "rootDir": "",
-    "sha256": "1xpwc61i67jz3qgpf1xyn35cv8w8kzggkl8db4dxwxvplvh46zjz",
+    "sha256": "1ris3rjw875vvchl5n83qs3k1z6ydnhs7xagqd8gjyx9mjdaadw1",
     "url": "https://github.com/Shochraos/game-chat-mix"
   },
   "gazeAuth": {
@@ -8348,12 +8348,12 @@
     "url": "https://github.com/luckjokerwang/dms-githubhub"
   },
   "githubInbox": {
-    "date": "2026-10-27T18:37:32+01:00",
+    "date": "2026-12-28T23:26:32Z",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-QQW111QA626jLCP/CKXOxL8JxaYF5/MInZoDbGWZ/v8=",
+    "hash": "sha256-XfYJLjvYuCeDTVh0dfmrh9EUdfqCap1/DllrGYAgVPw=",
     "leaveDotGit": false,
     "meta": {
       "author": "TMS-Namespace",
@@ -8400,10 +8400,10 @@
       "type": "widget",
       "version": "2.0.0"
     },
-    "path": "/nix/store/117wrs0nkvi3gywibxx7n31r9bplfb0j-DMS-GitHub-Inbox-Plugin",
-    "rev": "262a5e7de915f3ca4e5560051eb18259d0c02f33",
+    "path": "/nix/store/75mp3ldfwwjym8a00jcg2d2xwm834r33-DMS-GitHub-Inbox-Plugin",
+    "rev": "06b80491a9ad1e02f9217e4670574191275bb81f",
     "rootDir": "",
-    "sha256": "1zzyk5jnq0wskl4g7rq5lv2hkgy4rsjhizr35jinxsq0akbva1a1",
+    "sha256": "1z2l4201jssr1rzrssl2z9si9lc7mgwpax2q9n1jgf6q7cp0kxjx",
     "url": "https://github.com/TMS-Namespace/DMS-GitHub-Inbox-Plugin"
   },
   "githubNotifier": {
