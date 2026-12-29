@@ -9,9 +9,10 @@
     "category": "monitoring",
     "repo": "https://github.com/syncshell/syncshell",
     "author": "ilyaZar",
-    "description": "Monitor synchronization and manage Syncthing folders, devices, sharing and requests",
+    "description": "Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go program for x86_64 and aarch64, can install an optional Syncthing Web UI theme",
     "dependencies": [
-        "syncthing"
+        "syncthing",
+        "xdg-utils"
     ],
     "compositors": [
         "hyprland"
