@@ -2175,6 +2175,41 @@
     "sha256": "122q1hfph1gngc9m8jg0vghq733b6gial4lydhq2n8bwpvxz4k8p",
     "url": "https://github.com/rochacbruno/DankCalculator"
   },
+  "calculatorWidget": {
+    "date": "2026-12-29T07:21:17+05:30",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-pnnHz2oDFJpYcywJ7sgAIBrmJZhwBdWxXaYPEIPQQbk=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "notinterested",
+      "capabilities": [
+        "dankbar-widget"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Keypad calculator in the bar that shows answers and errors on the pill",
+      "distro": [
+        "any"
+      ],
+      "id": "calculatorWidget",
+      "name": "Calculator Widget",
+      "repo": "https://github.com/NotInterested473/dms-calculator-widget",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/NotInterested473/dms-calculator-widget/main/screenshot.png",
+      "version": "2.6.1"
+    },
+    "path": "/nix/store/z7438bhqxlaqcilmihn7yabrpmzjrw10-dms-calculator-widget",
+    "rev": "d71270b8bd9b9ba1b164a2313c75c15291d6c7a8",
+    "rootDir": "",
+    "sha256": "1fa1s21i03x6bnqxa1bhk0jyc6i0034fw29cfdc9l503db7wfyd6",
+    "url": "https://github.com/NotInterested473/dms-calculator-widget"
+  },
   "caldavTasks": {
     "date": "2026-11-06T13:57:03-03:00",
     "deepClone": false,
