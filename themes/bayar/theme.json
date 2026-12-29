@@ -38,10 +38,11 @@
           "error": "#FF6467",
           "warning": "#FFAD61",
           "info": "#4FB3FF",
-          "success": "#3FB950",
           "matugen_type": "scheme-fidelity",
           "outlineVariant": "#2C2C2C",
-          "surfaceBright": "#232323"
+          "surfaceBright": "#232323",
+          "secondaryContainer": "#2A2A2A",
+          "onSecondaryContainer": "#E9ECF1"
         }
       },
       {
@@ -63,8 +64,9 @@
           "error": "#D64545",
           "warning": "#C97F00",
           "info": "#2E8FD9",
-          "success": "#3A9A52",
-          "matugen_type": "scheme-fidelity"
+          "matugen_type": "scheme-fidelity",
+          "secondaryContainer": "#E6E6E6",
+          "onSecondaryContainer": "#1F1F1F"
         }
       }
     ],
@@ -78,14 +80,10 @@
           "softPrimaryContainer": "#FBE3B8",
           "onPrimaryContainer": "#0B0E14",
           "secondary": "#2E8FD9",
-          "secondaryContainer": "#E6E6E6",
-          "onSecondaryContainer": "#1F1F1F",
-          "tertiary": "#5AA9E6",
           "tertiaryContainer": "#EFEFEF",
           "onTertiaryContainer": "#1F1F1F",
           "surfaceTint": "#E8920C",
-          "primaryContainer": "#F9A825",
-          "primaryFixed": "#FFDDB5"
+          "primaryContainer": "#F9A825"
         },
         "notch": {
           "primary": "#F9A825",
@@ -93,14 +91,11 @@
           "softPrimaryContainer": "#2A2A2A",
           "onPrimaryContainer": "#FFCC7B",
           "secondary": "#FFCC7B",
-          "secondaryContainer": "#2A2A2A",
           "onSecondaryContainer": "#FFCC7B",
-          "tertiary": "#8FCFFF",
           "tertiaryContainer": "#232323",
           "onTertiaryContainer": "#DFDFE5",
           "surfaceTint": "#F9A825",
-          "primaryContainer": "#2A2A2A",
-          "primaryFixed": "#FFDDB5"
+          "primaryContainer": "#2A2A2A"
         }
       },
       {
@@ -111,16 +106,14 @@
           "primaryText": "#0B0E14",
           "primaryContainer": "#F6E0C2",
           "secondary": "#F07171",
-          "surfaceTint": "#F29718",
-          "tertiary": "#F2AE49"
+          "surfaceTint": "#F29718"
         },
         "notch": {
-          "primary": "#F9A825",
+          "primary": "#FF8F40",
           "primaryText": "#0B0E14",
-          "primaryContainer": "#4A3510",
+          "primaryContainer": "#5E3D25",
           "secondary": "#4FB3FF",
-          "surfaceTint": "#F9A825",
-          "tertiary": "#8FCFFF"
+          "surfaceTint": "#FF8F40"
         }
       },
       {
@@ -131,16 +124,14 @@
           "primaryText": "#0B0E14",
           "primaryContainer": "#F6E6CE",
           "secondary": "#F07171",
-          "surfaceTint": "#F2AE49",
-          "tertiary": "#FA8D3E"
+          "surfaceTint": "#F2AE49"
         },
         "notch": {
           "primary": "#E6B450",
           "primaryText": "#121314",
           "primaryContainer": "#57482B",
           "secondary": "#4FB3FF",
-          "surfaceTint": "#E6B450",
-          "tertiary": "#8FCFFF"
+          "surfaceTint": "#E6B450"
         }
       },
       {
@@ -151,16 +142,14 @@
           "primaryText": "#0B0E14",
           "primaryContainer": "#DCE8BC",
           "secondary": "#F07171",
-          "surfaceTint": "#86B300",
-          "tertiary": "#4CBF99"
+          "surfaceTint": "#86B300"
         },
         "notch": {
           "primary": "#AAD94C",
           "primaryText": "#121314",
           "primaryContainer": "#45532A",
           "secondary": "#4FB3FF",
-          "surfaceTint": "#AAD94C",
-          "tertiary": "#8FCFFF"
+          "surfaceTint": "#AAD94C"
         }
       },
       {
@@ -171,16 +160,14 @@
           "primaryText": "#0B0E14",
           "primaryContainer": "#CDEAE2",
           "secondary": "#F07171",
-          "surfaceTint": "#4CBF99",
-          "tertiary": "#86B300"
+          "surfaceTint": "#4CBF99"
         },
         "notch": {
           "primary": "#95E6CB",
           "primaryText": "#121314",
           "primaryContainer": "#3E5750",
           "secondary": "#4FB3FF",
-          "surfaceTint": "#95E6CB",
-          "tertiary": "#8FCFFF"
+          "surfaceTint": "#95E6CB"
         }
       },
       {
@@ -191,16 +178,14 @@
           "primaryText": "#0B0E14",
           "primaryContainer": "#CFE8F1",
           "secondary": "#F07171",
-          "surfaceTint": "#55B4D4",
-          "tertiary": "#A37ACC"
+          "surfaceTint": "#55B4D4"
         },
         "notch": {
           "primary": "#39BAE6",
           "primaryText": "#121314",
           "primaryContainer": "#234A58",
           "secondary": "#4FB3FF",
-          "surfaceTint": "#39BAE6",
-          "tertiary": "#8FCFFF"
+          "surfaceTint": "#39BAE6"
         }
       },
       {
@@ -211,16 +196,14 @@
           "primaryText": "#0B0E14",
           "primaryContainer": "#F6D7D8",
           "secondary": "#FA8D3E",
-          "surfaceTint": "#F07171",
-          "tertiary": "#F2AE49"
+          "surfaceTint": "#F07171"
         },
         "notch": {
           "primary": "#F07178",
           "primaryText": "#121314",
           "primaryContainer": "#5A3437",
           "secondary": "#4FB3FF",
-          "surfaceTint": "#F07178",
-          "tertiary": "#8FCFFF"
+          "surfaceTint": "#F07178"
         }
       }
     ]
