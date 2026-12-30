@@ -20,7 +20,7 @@
     "distro": [
         "any"
     ],
-    "requires_dms": ">=2.0.0",
+    "requires_dms": ">=2.2.0",
     "i18n": true,
     "screenshot": "https://raw.githubusercontent.com/Conava/dux-plugins/master/Cast/screenshots/overview.png"
 }
