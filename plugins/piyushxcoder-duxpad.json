@@ -1,0 +1,15 @@
+{
+    "id": "duxpad",
+    "name": "Duxpad",
+    "capabilities": ["daemon", "ipc"],
+    "category": "productivity",
+    "repo": "https://github.com/PiyushXCoder/duxpad",
+    "path": "store",
+    "author": "Piyush",
+    "description": "Rich text notes in the notepad slide panel: images, checklists, tables and links, saved as Markdown. Includes a prebuilt C++ library for x86_64, built on GitHub from the same repo.",
+    "dependencies": [],
+    "compositors": ["niri"],
+    "distro": ["arch"],
+    "requires_dms": ">=2.2.0",
+    "screenshot": "https://raw.githubusercontent.com/PiyushXCoder/duxpad/master/docs/dark.png"
+}
