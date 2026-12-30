@@ -9,7 +9,7 @@
     "category": "monitoring",
     "repo": "https://github.com/lepinx/dms-nixos-updates",
     "author": "lepinx",
-    "description": "Shows what a NixOS update would bring before bumping flake.lock: flake inputs with new commits and package version changes, with changelogs and compare links.",
+    "description": "Shows what a NixOS update would bring before bumping flake.lock: flake inputs with new commits and package version changes, with changelogs and compare links. The panel can also run a user-set update command and Nix garbage collection.",
     "dependencies": [
         "nix",
         "jq",
@@ -19,14 +19,15 @@
         "sed",
         "diffutils",
         "timeout",
-        "systemd"
+        "systemd",
+        "xdg-utils"
     ],
     "compositors": [
         "any"
     ],
     "distro": [
-        "any"
+        "nixos"
     ],
     "screenshot": "https://raw.githubusercontent.com/lepinx/dms-nixos-updates/main/screenshot.png",
-    "requires_dms": ">=2.0.0"
+    "requires_dms": ">=2.2.0"
 }
