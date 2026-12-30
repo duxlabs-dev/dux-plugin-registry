@@ -1,0 +1,38 @@
+{
+    "id": "qBitControl",
+    "name": "qBit Control",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget"
+    ],
+    "category": "networking",
+    "repo": "https://github.com/TEJASJONDHALE/qBitControl",
+    "author": "Tejas Jondhale",
+    "description": "qBittorrent transfers, seeding, peers, files, trackers and everyday controls from the DankBar.",
+    "dependencies": [
+        "python3"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/TEJASJONDHALE/qBitControl/main/assets/overview.png",
+    "version": "1.0.0",
+    "icon": "download",
+    "type": "composite",
+    "components": {
+        "daemon": "./TransferDaemon.qml",
+        "widget": "./TransferWidget.qml"
+    },
+    "settings": "./Settings.qml",
+    "requires_dms": ">=2.0.0",
+    "permissions": [
+        "settings_read",
+        "settings_write",
+        "process",
+        "network"
+    ]
+}
+
