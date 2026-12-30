@@ -3759,6 +3759,36 @@ Real-time CPU, memory and swap usage with circular progress indicators
 
 
 
+#### [Syncshell](https://github.com/syncshell/syncshell)
+
+Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go program for x86_64 and aarch64 that opens a token-protected 127.0.0.1 port for the Web UI. Optional: a full replacement Web UI for Syncthing (minified bundle, source in syncshell/syncshell-webui), start/stop of the Syncthing user service, and buttons for the separate apps syncshell-tui and syncshell-gui
+
+<strong>requires DMS version</strong>: <em>>=2.1.2</em>
+
+- id: syncshell
+- name: Syncshell
+- author: ilyaZar
+- compositors: hyprland
+- capabilities: daemon, dankbar-widget, monitoring
+- dependencies: syncthing, bash, find, systemd, xdg-open, xdg-mime, gtk-launch
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/syncshell/syncshell/main/assets/published/dux-shell.png)
+
+</details>
+
+
+
+
+
 #### [System Monitor](https://github.com/chr314/dms-system-monitor)
 
 Real-time CPU, temperature, RAM, network, disk and GPU line charts for the DankBar
