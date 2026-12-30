@@ -1,0 +1,20 @@
+{
+    "id": "pureLyricsPlus",
+    "name": "Pure Lyrics+",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "media",
+    "repo": "https://github.com/lung595/pureLyrics",
+    "author": "lung595",
+    "description": "Synced lyrics as a desktop widget, built on a copy of DMS's lyrics view and on DMS's LyricsService: word-by-word fill in the theme colour, one colour and side per singer with a singer name chip, player buttons with a switch-source button when several players are open. Optional, off by default: follow the newest player, which also sets DMS's active player.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/lung595/pureLyrics/main/docs/media/hero-v2.png",
+    "requires_dms": ">=2.1.2"
+}

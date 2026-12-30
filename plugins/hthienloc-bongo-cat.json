@@ -19,5 +19,6 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/bongoCat/screenshot.png",
-    "path": "bongoCat"
+    "path": "bongoCat",
+    "requires_dms": ">=2.0.0"
 }

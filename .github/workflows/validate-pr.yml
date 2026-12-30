@@ -48,7 +48,7 @@ jobs:
         id: changed
         run: |
           ALL_CHANGED=$(gh pr diff ${{ github.event.pull_request.number }} --name-only)
-          CHANGED=$(echo "$ALL_CHANGED" | grep '^plugins/' || true)
+          CHANGED=$(echo "$ALL_CHANGED" | grep -E '^([a-z0-9-]+/)?plugins/' || true)
           if [ -n "$CHANGED" ]; then
             echo "files<<EOF" >> "$GITHUB_OUTPUT"
             echo "$CHANGED" >> "$GITHUB_OUTPUT"

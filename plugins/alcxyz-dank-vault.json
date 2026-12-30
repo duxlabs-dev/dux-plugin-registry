@@ -9,5 +9,6 @@
     "dependencies": ["wl-copy"],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/alcxyz/DankVault/main/docs/screenshot.png"
 }

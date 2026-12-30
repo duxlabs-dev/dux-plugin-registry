@@ -1,0 +1,30 @@
+{
+    "id": "syncshell",
+    "name": "Syncshell",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "monitoring"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/syncshell/syncshell",
+    "author": "ilyaZar",
+    "description": "Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go program for x86_64 and aarch64 that opens a token-protected 127.0.0.1 port for the Web UI. Optional: a full replacement Web UI for Syncthing (minified bundle, source in syncshell/syncshell-webui), start/stop of the Syncthing user service, and buttons for the separate apps syncshell-tui and syncshell-gui",
+    "dependencies": [
+        "syncthing",
+        "bash",
+        "find",
+        "systemd",
+        "xdg-open",
+        "xdg-mime",
+        "gtk-launch"
+    ],
+    "compositors": [
+        "hyprland"
+    ],
+    "distro": [
+        "any"
+    ],
+    "requires_dms": ">=2.1.2",
+    "screenshot": "https://raw.githubusercontent.com/syncshell/syncshell/main/assets/published/dux-shell.png"
+}

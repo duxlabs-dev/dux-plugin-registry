@@ -19,5 +19,6 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/breathing/screenshot.png",
-    "path": "breathing"
+    "path": "breathing",
+    "requires_dms": ">=2.0.0"
 }

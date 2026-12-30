@@ -1,0 +1,25 @@
+{
+    "id": "browserGlass",
+    "name": "Browser Glass",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "theming",
+        "launcher"
+    ],
+    "category": "appearance",
+    "repo": "https://github.com/lung595/browserGlass",
+    "author": "lung595",
+    "description": "Translucent glass for Firefox-family browsers on niri (LibreWolf, Firefox, Zen, Floorp, Waterfox): the wallpaper shows blurred through the browser bars and page backgrounds, text, pictures and video stay sharp. Opacity, blur and colours follow DMS, light or dark. Needs DMS background blur on. Writes userChrome.css, userContent.css and user.js in each browser profile and adds an include line to the niri config.kdl. Optional Live control (off by default) installs a companion add-on, signed by Mozilla, and a native messaging host, so the launcher's glass commands apply without a browser restart. If the signed add-on cannot be used (it no longer matches the plugin's extension/ files), an unsigned one is installed instead and add-on signature checks are turned off in the profiles that get it.",
+    "dependencies": [
+        "python3"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/lung595/browserGlass/main/screenshots/hero.png",
+    "requires_dms": ">=2.0.0"
+}

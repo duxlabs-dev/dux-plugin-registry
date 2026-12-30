@@ -23,14 +23,14 @@ from urllib.parse import quote, urlparse
 import requests
 
 import ensure_issues
+from apps import PLUGIN_DIRS
 
 REPO_ROOT = Path(__file__).parent.parent
-PLUGINS_DIR = REPO_ROOT / "plugins"
 PREFETCH_PATH = REPO_ROOT / "nix" / "plugins-prefetch.json"
 STATE_PATH = REPO_ROOT / ".github" / "plugin-health.json"
 
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
-GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "AvengeMedia/dms-plugin-registry")
+GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "duxlabs-dev/dux-plugin-registry")
 BASE_BRANCH = os.environ.get("BASE_BRANCH", "master")
 MODERATORS = [m.strip().lstrip("@") for m in os.environ.get("PLUGIN_MODERATORS", "").split(",") if m.strip()]
 REQUIRED_STRIKES = int(os.environ.get("REQUIRED_STRIKES", "3"))
@@ -47,7 +47,7 @@ REMOVAL_LABEL = "plugin-removal"
 REMOVAL_LABEL_COLOR = "b60205"
 
 CONTROL_REPOS = {
-    "github.com": "https://github.com/AvengeMedia/dms-plugin-registry",
+    "github.com": "https://github.com/duxlabs-dev/dux-plugin-registry",
     "gitlab.com": "https://gitlab.com/gitlab-org/gitlab",
     "codeberg.org": "https://codeberg.org/forgejo/forgejo",
 }
@@ -78,7 +78,7 @@ def run(*args: str, check: bool = True) -> subprocess.CompletedProcess:
 
 def load_plugins() -> dict[str, dict]:
     plugins = {}
-    for json_file in sorted(PLUGINS_DIR.glob("*.json")):
+    for json_file in (f for d in PLUGIN_DIRS for f in sorted(d.glob("*.json"))):
         with open(json_file) as f:
             plugin = json.load(f)
         plugin_id = plugin.get("id")
@@ -263,11 +263,11 @@ def open_removal_pr(plugin: dict, entry: dict, issue_number: int) -> int:
         plugin["_file"].unlink()
         prune_prefetch(plugin_id)
         run(sys.executable, ".github/generate.py")
-        run("git", "add", "--all", "plugins", "nix/plugins-prefetch.json", "README.md")
+        run("git", "add", "--all", str(plugin["_file"]), "nix/plugins-prefetch.json", "README.md")
         run(
             "git",
-            "-c", "user.name=dms-ci[bot]",
-            "-c", "user.email=dms-ci[bot]@users.noreply.github.com",
+            "-c", "user.name=dux-ci[bot]",
+            "-c", "user.email=344434142+dux-ci[bot]@users.noreply.github.com",
             "commit", "-m", f"chore: remove {name} plugin (upstream repository gone)",
         )
         run("git", "push", "--force", "origin", f"HEAD:refs/heads/{branch}")

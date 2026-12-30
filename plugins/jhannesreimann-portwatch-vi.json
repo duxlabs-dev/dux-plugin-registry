@@ -1,0 +1,14 @@
+{
+    "id": "portwatchVi",
+    "name": "PortWatch VI",
+    "capabilities": ["dankbar-widget"],
+    "category": "monitoring",
+    "repo": "https://github.com/jhannesreimann/dux-portwatch",
+    "author": "jhannesreimann",
+    "description": "Track GTA VI PC port progress in DankBar with live data from portwatch-vi.xyz: PortWatch Lab community scores with RT on/off, ranked builds, builds that need testers and the points a report earns, nominated and retired builds, Windows/Linux and GPU labels, PortWatch's mod catalogue, the repo tracker with GPU filters and pros/cons, team builds, news, and PortWatch's pinned message.",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/jhannesreimann/dux-portwatch/main/assets/screenshot.png",
+    "requires_dms": ">=2.0.0"
+}

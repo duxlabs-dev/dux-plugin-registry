@@ -1,0 +1,22 @@
+{
+    "id": "appleNotes",
+    "name": "Apple Notes",
+    "capabilities": [
+        "desktop-widget"
+    ],
+    "category": "productivity",
+    "repo": "https://github.com/DrVivekLinux/dms-apple-widgets",
+    "path": "appleNotes",
+    "author": "DrVivekLinux",
+    "description": "Plain-text .md and .txt notes widget with single-note and folder browser modes",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "license": "MIT",
+    "screenshot": "https://raw.githubusercontent.com/DrVivekLinux/dms-apple-widgets/main/screenshots/appleNotes.png",
+    "requires_dms": ">=2.2.0"
+}

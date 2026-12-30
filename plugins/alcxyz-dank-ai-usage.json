@@ -9,5 +9,6 @@
     "dependencies": ["dankaiusage", "codex", "claude"],
     "compositors": ["any"],
     "distro": ["any"],
+    "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/alcxyz/DankAIUsage/main/docs/screenshot.png"
 }

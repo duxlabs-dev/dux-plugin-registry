@@ -1,13 +1,14 @@
 {
     "id": "whisperer",
     "name": "Whisperer",
-    "capabilities": ["dankbar-widget"],
+    "capabilities": ["dankbar-widget", "ipc"],
     "category": "utilities",
     "repo": "https://github.com/dwright134/dms-whisperer",
     "path": "",
     "author": "dwright134",
-    "description": "Voice dictation: records your voice, transcribes it locally with whisper.cpp, and types the result at the cursor. Optional cloud AI (OpenRouter / Gemini) transcribes and formats in one pass.",
-    "dependencies": ["pipewire", "ffmpeg", "wtype", "whisper.cpp", "libsecret"],
+    "description": "Voice dictation: records your voice, transcribes it locally with whisper.cpp or faster-whisper (or a cloud AI model), and types the result at the cursor",
+    "dependencies": ["pipewire", "ffmpeg", "wtype", "curl", "util-linux"],
+    "requires_dms": ">=2.0.0",
     "compositors": ["any"],
     "distro": ["any"],
     "screenshot": "https://raw.githubusercontent.com/dwright134/dms-whisperer/main/docs/popout.png"

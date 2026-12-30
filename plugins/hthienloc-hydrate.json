@@ -16,5 +16,6 @@
         "any"
     ],
     "screenshot": "https://raw.githubusercontent.com/hthienloc/dms-plugins/main/hydrate/screenshot.png",
-    "path": "hydrate"
+    "path": "hydrate",
+    "requires_dms": ">=2.0.0"
 }

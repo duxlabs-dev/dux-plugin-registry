@@ -2,12 +2,14 @@
     "id": "dankCalendarAgenda",
     "name": "Dank Calendar Agenda",
     "capabilities": [
-        "dankbar-widget"
+        "dankbar-widget",
+        "ipc"
     ],
     "category": "productivity",
     "repo": "https://github.com/arqueon/dms-dankcalendar",
-    "description": "Next-event countdown for dcal with a scrollable agenda popout grouped by day: click an event to open it in DankCalendar, + creates a new one, right click refreshes, middle click toggles the calendar window. Happening-now events in green, past ones dimmed.",
-    "version": "1.2.0",
+    "description": "dcal countdown and scrollable agenda with keyboard navigation, event copying, meeting links and IPC shortcuts; opens events in DankCalendar and keeps the countdown width stable.",
+    "version": "1.5.6",
+    "requires_dms": ">=2.0.0",
     "author": "arqueon",
     "icon": "calendar_today",
     "type": "widget",
