@@ -6,10 +6,10 @@
     "repo": "https://github.com/PiyushXCoder/duxpad",
     "path": "store",
     "author": "Piyush",
-    "description": "Rich text notes in the notepad slide panel: images, checklists, tables and links, saved as Markdown. Includes a prebuilt C++ library for x86_64, built on GitHub from the same repo.",
+    "description": "Rich text notes in their own slide panel: images, checklists, tables and links, saved as Markdown. Has no bar button; bind a key to: dms ipc call duxpad toggle. Includes a prebuilt C++ library for x86_64, built on GitHub from the same repo.",
     "dependencies": [],
-    "compositors": ["niri"],
-    "distro": ["arch"],
+    "compositors": ["any"],
+    "distro": ["any"],
     "requires_dms": ">=2.2.0",
     "screenshot": "https://raw.githubusercontent.com/PiyushXCoder/duxpad/master/docs/dark.png"
 }
