@@ -7,7 +7,7 @@
     "author": "lepinx",
     "description": "Monkeytype-style typing test in a floating panel: time and words modes, English/Spanish wordlists, live WPM and accuracy, and today's best in the bar.",
     "dependencies": [],
-    "compositors": ["niri", "hyprland"],
+    "compositors": ["any"],
     "distro": ["any"],
     "requires_dms": ">=2.0.0",
     "screenshot": "https://raw.githubusercontent.com/lepinx/dms-typer/main/screenshot.png"
