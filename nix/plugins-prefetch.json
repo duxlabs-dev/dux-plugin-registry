@@ -8130,47 +8130,6 @@
     "sha256": "0w1b33ah53qrc2xjzl9li117rfzkl01zqhyrfbzf01907pvns4bs",
     "url": "https://github.com/Hujair/gameControllerBattery"
   },
-  "gamechatMix": {
-    "date": "2026-12-28T18:57:12+01:00",
-    "deepClone": false,
-    "fetchLFS": false,
-    "fetchSubmodules": false,
-    "fetchTags": false,
-    "hash": "sha256-gTelmqype/lQw0/1o6Ft3vwwh8YD2UIh27scxGUeOuY=",
-    "leaveDotGit": false,
-    "meta": {
-      "author": "Shochraos",
-      "capabilities": [
-        "dankbar-widget",
-        "daemon",
-        "audio"
-      ],
-      "category": "audio",
-      "compositors": [
-        "any"
-      ],
-      "dependencies": [
-        "pactl",
-        "gawk",
-        "flock"
-      ],
-      "description": "Balance game audio against Discord/chat audio with a single slider, with the routing daemon built in",
-      "distro": [
-        "any"
-      ],
-      "id": "gamechatMix",
-      "name": "Game / Chat Mix",
-      "path": "dms",
-      "repo": "https://github.com/Shochraos/game-chat-mix",
-      "screenshot": "https://raw.githubusercontent.com/Shochraos/game-chat-mix/main/assets/screenshot.png",
-      "version": "2.0.0"
-    },
-    "path": "/nix/store/6710a3abzrl3y03nryvb4ys73j3h0fkv-game-chat-mix",
-    "rev": "169777619d4e4052219d41613f209a1ffd414d8b",
-    "rootDir": "",
-    "sha256": "1ris3rjw875vvchl5n83qs3k1z6ydnhs7xagqd8gjyx9mjdaadw1",
-    "url": "https://github.com/Shochraos/game-chat-mix"
-  },
   "gazeAuth": {
     "date": "2026-11-25T00:29:16-06:00",
     "deepClone": false,
