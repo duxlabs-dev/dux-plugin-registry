@@ -10,7 +10,8 @@
     "author": "Tejas Jondhale",
     "description": "qBittorrent transfers, seeding, peers, files, trackers and everyday controls from the DankBar.",
     "dependencies": [
-        "python3"
+        "python3",
+        "secret-tool"
     ],
     "compositors": [
         "any"
