@@ -5176,44 +5176,6 @@
     "sha256": "0hpa454ai4d4xrjvz46kq402rfjpvc2nsybf3jbsrr1akjs6nzyd",
     "url": "https://github.com/deepu105/dms-dank-todo"
   },
-  "dankTodoman": {
-    "date": "2026-11-25T17:57:26+01:00",
-    "deepClone": false,
-    "fetchLFS": false,
-    "fetchSubmodules": false,
-    "fetchTags": false,
-    "hash": "sha256-XfhhNSRXoyF56wuG0InZl4ubPz/Gqt23KQOzUvsmKII=",
-    "leaveDotGit": false,
-    "meta": {
-      "author": "shochraos",
-      "capabilities": [
-        "dankbar-widget"
-      ],
-      "category": "productivity",
-      "compositors": [
-        "any"
-      ],
-      "dependencies": [
-        "todoman",
-        "python3"
-      ],
-      "description": "CalDAV tasks in the bar via todoman: list, complete, and create todos with a popout.",
-      "distro": [
-        "any"
-      ],
-      "id": "dankTodoman",
-      "name": "Todoman Tasks",
-      "repo": "https://github.com/Shochraos/dms-todoman-plugin",
-      "requires_dms": ">=1.5",
-      "screenshot": "https://raw.githubusercontent.com/Shochraos/dms-todoman-plugin/main/screenshot.png",
-      "version": "0.4.0"
-    },
-    "path": "/nix/store/a215ncz64hlp7h4m911yiybcrhg04l6s-dms-todoman-plugin",
-    "rev": "378effad47a6c7ff9884064128136480c3636a28",
-    "rootDir": "",
-    "sha256": "10i84vxm5cq356vxvan67wzrp2wpv64x11hbxdwj38sp4hsn3y2x",
-    "url": "https://github.com/Shochraos/dms-todoman-plugin"
-  },
   "dankTranslate": {
     "date": "2026-12-25T16:22:42+01:00",
     "deepClone": false,
