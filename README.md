@@ -1395,41 +1395,6 @@ Switch audio ports on a 3.5mm combo jack (internal mic vs headset mic) dynamical
 
 
 
-#### [Game / Chat Mix](https://github.com/Shochraos/game-chat-mix)
-
-Balance game audio against Discord/chat audio with a single slider, with the routing daemon built in
-
-
-
-- id: gamechatMix
-- name: Game / Chat Mix
-- author: Shochraos
-- compositors: any
-- capabilities: dankbar-widget, daemon, audio
-- dependencies: pactl, gawk, flock
-- distro: any
-
-
-
-
-> [!NOTE]
-> This plugin is part of a monorepo, please copy the contents of the [dms](https://github.com/Shochraos/game-chat-mix/tree/main/dms) folder to your `~/.config/dms/plugins/` folder.
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/Shochraos/game-chat-mix/main/assets/screenshot.png)
-
-</details>
-
-
-
-
-
 ---
 
 
@@ -3429,6 +3394,36 @@ Monitor Nix store disk usage and system generations with integrated system manag
 
 
 
+#### [NixOS Updates](https://github.com/lepinx/dms-nixos-updates)
+
+Shows what a NixOS update would bring before bumping flake.lock: flake inputs with new commits and package version changes, with changelogs and compare links. The panel can also run a user-set update command and Nix garbage collection.
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: nixosUpdates
+- name: NixOS Updates
+- author: lepinx
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: nix, jq, bash, coreutils, grep, sed, diffutils, timeout, systemd, xdg-utils
+- distro: nixos
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lepinx/dms-nixos-updates/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Ollama Cloud Usage](https://gitlab.com/lobstermane/dms-ollama-usage)
 
 Unofficial Ollama Cloud usage widget for the 5-hour and weekly windows, with used/remaining percentages and per-model request bars. Requires the ollama-cloud-usage helper, built from the plugin repo with Go or Nix; it scrapes ollama.com/settings using a browser session cookie you paste in.
@@ -3768,7 +3763,7 @@ Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go pro
 - id: syncshell
 - name: Syncshell
 - author: ilyaZar
-- compositors: hyprland
+- compositors: niri, hyprland
 - capabilities: daemon, dankbar-widget, monitoring
 - dependencies: syncthing, bash, find, systemd, xdg-open, xdg-mime, gtk-launch
 - distro: any
@@ -5036,36 +5031,6 @@ Todoist tasks in the bar: see what's due, add tasks, and check them off, without
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/robwilkerson/dux-todoist/main/docs/screenshot.png)
-
-</details>
-
-
-
-
-
-#### [Todoman Tasks](https://github.com/Shochraos/dms-todoman-plugin)
-
-CalDAV tasks in the bar via todoman: list, complete, and create todos with a popout.
-
-<strong>requires DMS version</strong>: <em>>=1.5</em>
-
-- id: dankTodoman
-- name: Todoman Tasks
-- author: shochraos
-- compositors: any
-- capabilities: dankbar-widget
-- dependencies: todoman, python3
-- distro: any
-
-
-
-
-
-
-<details>
-<summary>Screenshot</summary>
-
-![screenshot](https://raw.githubusercontent.com/Shochraos/dms-todoman-plugin/main/screenshot.png)
 
 </details>
 
@@ -7624,9 +7589,9 @@ Courses, grades, upcoming assignments, missing work, and announcements from Canv
 
 #### [Cast](https://github.com/Conava/dux-plugins)
 
-Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files, music, playlists, slideshows and links on Chromecast. Needs cast-helper (AUR package or release download, guided in the plugin settings): https://github.com/Conava/dux-cast#install
+Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files, music, playlists, slideshows and links on Chromecast, DLNA and Sonos. Needs cast-helper (AUR package or release download, guided in the plugin settings): https://github.com/Conava/cast-helper#install
 
-<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
 
 - id: cast
 - name: Cast
@@ -7635,7 +7600,7 @@ Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files,
 - capabilities: daemon, dankbar-widget, control-center
 - dependencies: cast-helper
 - distro: any
-
+- translations: 🌐 centrally translated via the DMS POEditor project
 
 
 
@@ -13695,6 +13660,36 @@ Monitor and manage your system trash directly from your status bar. Features rea
 <summary>Screenshot</summary>
 
 ![screenshot](https://raw.githubusercontent.com/kerojiang/dms-transBin/refs/heads/main/images/bin-full.png)
+
+</details>
+
+
+
+
+
+#### [Typer](https://github.com/lepinx/dms-typer)
+
+Monkeytype-style typing test in a floating panel: time and words modes, English/Spanish wordlists, live WPM and accuracy, and today's best in the bar.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: typer
+- name: Typer
+- author: lepinx
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lepinx/dms-typer/main/screenshot.png)
 
 </details>
 

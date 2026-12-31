@@ -20,6 +20,7 @@
         "gtk-launch"
     ],
     "compositors": [
+        "niri",
         "hyprland"
     ],
     "distro": [

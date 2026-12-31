@@ -1,0 +1,14 @@
+{
+    "id": "typer",
+    "name": "Typer",
+    "capabilities": ["daemon", "dankbar-widget", "ipc"],
+    "category": "utilities",
+    "repo": "https://github.com/lepinx/dms-typer",
+    "author": "lepinx",
+    "description": "Monkeytype-style typing test in a floating panel: time and words modes, English/Spanish wordlists, live WPM and accuracy, and today's best in the bar.",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "requires_dms": ">=2.0.0",
+    "screenshot": "https://raw.githubusercontent.com/lepinx/dms-typer/main/screenshot.png"
+}
