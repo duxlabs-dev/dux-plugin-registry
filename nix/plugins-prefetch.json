@@ -16054,6 +16054,43 @@
     "sha256": "07y35fnxkk5mdya64f4gkrwamifx40hcrzsjjv9wz6vms330b6gc",
     "url": "https://github.com/Lemon-mon-254/dms-plugin-TS6Monitor"
   },
+  "typer": {
+    "date": "2026-12-30T17:59:39-03:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-S6LyQ1tlxl1erU1HoF/lNwJKZmdQpU7CrKU0vNHfXkg=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "lepinx",
+      "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "ipc"
+      ],
+      "category": "utilities",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [],
+      "description": "Monkeytype-style typing test in a floating panel: time and words modes, English/Spanish wordlists, live WPM and accuracy, and today's best in the bar.",
+      "distro": [
+        "any"
+      ],
+      "id": "typer",
+      "name": "Typer",
+      "repo": "https://github.com/lepinx/dms-typer",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/lepinx/dms-typer/main/screenshot.png",
+      "version": "1.0.0"
+    },
+    "path": "/nix/store/jb26b4h80fgl8bjbbcw7ykvwm0bn63pq-dms-typer",
+    "rev": "1ff36615e5953cc49e2daa423641bb014dd97ce9",
+    "rootDir": "",
+    "sha256": "0j2yvz8vqd55mk14x9ahcxk4l0ipwmgs0isdmmg5vik5bd1z58jb",
+    "url": "https://github.com/lepinx/dms-typer"
+  },
   "typingSounds": {
     "date": "2026-12-30T00:52:27+07:00",
     "deepClone": false,
