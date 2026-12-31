@@ -13732,6 +13732,36 @@ Monitor and manage your system trash directly from your status bar. Features rea
 
 
 
+#### [Typer](https://github.com/lepinx/dms-typer)
+
+Monkeytype-style typing test in a floating panel: time and words modes, English/Spanish wordlists, live WPM and accuracy, and today's best in the bar.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: typer
+- name: Typer
+- author: lepinx
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: 
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lepinx/dms-typer/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Typing Sounds](https://github.com/hthienloc/dms-plugins)
 
 Play mechanical keyboard sounds as you type
