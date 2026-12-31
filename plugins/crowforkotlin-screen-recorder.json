@@ -10,7 +10,9 @@
   "description": "Record screen or selected area using wf-recorder with configurable codec, framerate, quality, resolution, format and save path",
   "dependencies": [
     "wf-recorder",
-    "zenity"
+    "slurp",
+    "zenity",
+    "ffmpeg"
   ],
   "compositors": [
     "niri",
@@ -20,5 +22,6 @@
   "distro": [
     "any"
   ],
-  "screenshot": "https://raw.githubusercontent.com/crowforkotlin/dms-screen-recorder/main/Screenshot.png"
+  "screenshot": "https://raw.githubusercontent.com/crowforkotlin/dms-screen-recorder/main/Screenshot.png",
+  "requires_dms": ">=2.0.0"
 }

@@ -6,6 +6,7 @@ on:
       - master
     paths:
       - 'plugins/**'
+      - '*/plugins/**'
   workflow_dispatch:
 
 permissions:

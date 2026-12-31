@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate README.md from plugins/*.json and themes/*.json using README_TEMPLATE.md."""
+"""Generate README.md from the plugin folders and themes/*.json using README_TEMPLATE.md."""
 
 import json
 import re
@@ -10,8 +10,12 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader
 
 import check_wcag
+from apps import APPS, PLUGIN_DIRS, REPO_ROOT
 
 CAMEL_CASE_PATTERN = re.compile(r"^[a-z][a-zA-Z0-9]*$")
+REQUIRES_APP_PATTERN = re.compile(r">=\d+\.\d+\.\d+", re.ASCII)
+# The id names the install folder, so no dots or separators.
+PLUGIN_ID_PATTERN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*", re.ASCII)
 THEME_REQUIRED_FIELDS = [
     "id",
     "name",
@@ -23,16 +27,13 @@ THEME_REQUIRED_FIELDS = [
 ]
 
 
-def load_plugins(plugins_dir: Path) -> dict[str, list[dict]]:
-    """Load all plugin JSON files and group them by category."""
-    categories = defaultdict(list)
+def load_plugins(plugins_dir: Path) -> list[dict]:
+    plugins = []
 
     for json_file in plugins_dir.glob("*.json"):
         try:
             with open(json_file) as f:
-                plugin_data = json.load(f)
-                category = plugin_data.get("category", "uncategorized")
-                categories[category].append(plugin_data)
+                plugins.append(json.load(f))
         except json.JSONDecodeError as e:
             print(f"Error parsing {json_file}: {e}", file=sys.stderr)
             sys.exit(1)
@@ -40,7 +41,7 @@ def load_plugins(plugins_dir: Path) -> dict[str, list[dict]]:
             print(f"Error reading {json_file}: {e}", file=sys.stderr)
             sys.exit(1)
 
-    return categories
+    return sorted(plugins, key=lambda p: p.get("name", ""))
 
 
 def validate_plugin(plugin: dict, filename: str) -> bool:
@@ -67,6 +68,23 @@ def validate_plugin(plugin: dict, filename: str) -> bool:
         )
         return False
 
+    if not isinstance(plugin["id"], str) or not PLUGIN_ID_PATTERN.fullmatch(plugin["id"]):
+        print(
+            f"Validation error in {filename}: 'id' may only use letters, digits, '-' and '_'",
+            file=sys.stderr,
+        )
+        return False
+
+    for field in ("capabilities", "dependencies"):
+        value = plugin[field]
+        if isinstance(value, list) and all(isinstance(item, str) for item in value):
+            continue
+        print(
+            f"Validation error in {filename}: '{field}' must be a list of strings",
+            file=sys.stderr,
+        )
+        return False
+
     if "i18n" in plugin and not isinstance(plugin["i18n"], bool):
         print(
             f"Validation error in {filename}: 'i18n' must be a boolean",
@@ -74,20 +92,64 @@ def validate_plugin(plugin: dict, filename: str) -> bool:
         )
         return False
 
+    for field in (app["requires"] for app in APPS):
+        requires = plugin.get(field)
+        if requires is None:
+            continue
+        if isinstance(requires, str) and REQUIRES_APP_PATTERN.fullmatch(requires):
+            continue
+        print(
+            f"Validation error in {filename}: '{field}' must look like '>=1.2.3'",
+            file=sys.stderr,
+        )
+        return False
+
     return True
 
 
-def validate_all_plugins(plugins_dir: Path) -> bool:
-    """Validate all plugin JSON files."""
+def validate_app_entry(plugin: dict, json_file: Path) -> bool:
+    """The folder decides the app: an entry carries its own folder's capability and no other's."""
+    capabilities = plugin.get("capabilities", [])
+    errors = []
+
+    for app in APPS:
+        capability = app["capability"]
+        in_folder = REPO_ROOT / app["dir"] == json_file.parent
+        if in_folder and capability not in capabilities:
+            errors.append(f"entries in {app['dir']}/ must list the capability '{capability}'")
+        if not in_folder and capability in capabilities:
+            errors.append(f"capability '{capability}' is only for entries in {app['dir']}/")
+        if not in_folder:
+            continue
+        if "requires_dms" in plugin:
+            errors.append(f"entries in {app['dir']}/ use '{app['requires']}', not 'requires_dms'")
+        if app["dependency"] not in plugin.get("dependencies", []):
+            errors.append(f"entries in {app['dir']}/ must list '{app['dependency']}' in dependencies")
+
+    for error in errors:
+        print(f"Validation error in {json_file.name}: {error}", file=sys.stderr)
+    return not errors
+
+
+def validate_all_plugins() -> bool:
     all_valid = True
+
+    for folder in sorted(set(REPO_ROOT.glob("*/plugins")) - set(PLUGIN_DIRS)):
+        print(
+            f"{folder.relative_to(REPO_ROOT)}/ is not a known app folder, add it to .github/apps.py",
+            file=sys.stderr,
+        )
+        all_valid = False
     seen_ids = {}
     seen_names = {}
 
-    for json_file in plugins_dir.glob("*.json"):
+    for json_file in (f for d in PLUGIN_DIRS for f in d.glob("*.json")):
         try:
             with open(json_file) as f:
                 plugin_data = json.load(f)
                 if not validate_plugin(plugin_data, json_file.name):
+                    all_valid = False
+                if not validate_app_entry(plugin_data, json_file):
                     all_valid = False
 
                 plugin_id = plugin_data.get("id")
@@ -95,24 +157,24 @@ def validate_all_plugins(plugins_dir: Path) -> bool:
                     if plugin_id in seen_ids:
                         print(
                             f"Duplicate ID '{plugin_id}' found in {json_file.name} "
-                            f"(previously in {seen_ids[plugin_id]})",
+                            f"(previously in {seen_ids[plugin_id].name})",
                             file=sys.stderr,
                         )
                         all_valid = False
                     else:
-                        seen_ids[plugin_id] = json_file.name
+                        seen_ids[plugin_id] = json_file
 
                 plugin_name = plugin_data.get("name")
                 if plugin_name:
                     if plugin_name in seen_names:
                         print(
                             f"Duplicate name '{plugin_name}' found in {json_file.name} "
-                            f"(previously in {seen_names[plugin_name]})",
+                            f"(previously in {seen_names[plugin_name].name})",
                             file=sys.stderr,
                         )
                         all_valid = False
                     else:
-                        seen_names[plugin_name] = json_file.name
+                        seen_names[plugin_name] = json_file
 
         except json.JSONDecodeError as e:
             print(f"JSON parse error in {json_file}: {e}", file=sys.stderr)
@@ -120,6 +182,15 @@ def validate_all_plugins(plugins_dir: Path) -> bool:
         except Exception as e:
             print(f"Error reading {json_file}: {e}", file=sys.stderr)
             all_valid = False
+
+    for value in sorted(seen_ids.keys() & seen_names.keys()):
+        if seen_ids[value] == seen_names[value]:
+            continue
+        print(
+            f"ID '{value}' in {seen_ids[value]} is also the name of the plugin in {seen_names[value]}",
+            file=sys.stderr,
+        )
+        all_valid = False
 
     return all_valid
 
@@ -233,12 +304,12 @@ def load_themes(themes_dir: Path) -> list[dict]:
 
 def generate_readme(validate_only: bool = False) -> int:
     """Generate README.md from template and plugin/theme data."""
-    repo_root = Path(__file__).parent.parent
+    repo_root = REPO_ROOT
     plugins_dir = repo_root / "plugins"
     themes_dir = repo_root / "themes"
     output_file = repo_root / "README.md"
 
-    plugins_valid = validate_all_plugins(plugins_dir)
+    plugins_valid = validate_all_plugins()
     themes_valid = validate_all_themes(themes_dir)
 
     if not plugins_valid or not themes_valid:
@@ -248,15 +319,15 @@ def generate_readme(validate_only: bool = False) -> int:
         print("Validation successful!")
         return 0
 
-    categories_dict = load_plugins(plugins_dir)
-    sorted_categories = sorted(categories_dict.keys())
+    categories_dict = defaultdict(list)
+    for plugin in load_plugins(plugins_dir):
+        categories_dict[plugin.get("category", "uncategorized")].append(plugin)
 
-    categories = []
-    for category_name in sorted_categories:
-        plugins = sorted(
-            categories_dict[category_name], key=lambda p: p.get("name", "")
-        )
-        categories.append({"name": category_name.title(), "plugins": plugins})
+    categories = [
+        {"name": category_name.title(), "plugins": categories_dict[category_name]}
+        for category_name in sorted(categories_dict)
+    ]
+    apps = [{**app, "plugins": load_plugins(repo_root / app["dir"])} for app in APPS]
 
     themes = load_themes(themes_dir)
 
@@ -264,7 +335,7 @@ def generate_readme(validate_only: bool = False) -> int:
     template = env.get_template("README_TEMPLATE.md")
 
     try:
-        rendered = template.render(categories=categories, themes=themes)
+        rendered = template.render(categories=categories, apps=apps, themes=themes)
     except Exception as e:
         print(f"Error rendering template: {e}", file=sys.stderr)
         return 1

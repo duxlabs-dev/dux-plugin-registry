@@ -7,7 +7,7 @@
     "category": "system",
     "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
     "author": "Vincent Blok",
-    "description": "Software & updates center: rich update cards with release notes, app store for system repos/Flathub/AppImage with ratings and reviews, installed-software management, firmware updates and an action log. Fedora first; Debian/Ubuntu and Arch experimental.",
+    "description": "Software center for Dux: update, install and remove system packages, Flatpaks, AppImages and more, with release notes, reviews, shareable app lists, firmware updates and an action log. Fedora, Debian/Ubuntu and Arch; Atomic Fedora experimental.",
     "dependencies": [
         "python3",
         "python3-gobject",

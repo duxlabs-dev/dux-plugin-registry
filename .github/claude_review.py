@@ -10,12 +10,15 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 
+from apps import APPS, PLUGIN_ROOTS
+
 REPO_ROOT = Path(__file__).parent.parent
-PLUGINS_DIR = REPO_ROOT / "plugins"
+REGISTRY_DIRS = ", ".join(f"{root}/" for root in [*PLUGIN_ROOTS, "themes"])
 REVIEW_DIR = REPO_ROOT / "review"
 PR_DIR = REVIEW_DIR / "pr"
 SOURCE_DIR = REVIEW_DIR / "src"
 DMS_DIR = REVIEW_DIR / "dms"
+APPS_DIR = REVIEW_DIR / "apps"
 
 MARKER = "<!-- claude-review -->"
 BOT_LOGIN = "github-actions[bot]"
@@ -40,7 +43,7 @@ UNTRUSTED_AGENT_CONFIG = {".claude", "CLAUDE.md", "CLAUDE.local.md"}
 
 REPO_URL = re.compile(r"^https://(github\.com|gitlab\.com|codeberg\.org)/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", re.ASCII)
 SAFE_PATH = re.compile(r"^[\w.-]+(?:/[\w.-]+)*$", re.ASCII)
-PLUGIN_FILE = re.compile(r"^plugins/(\w[\w.-]*)\.json$", re.ASCII)
+PLUGIN_FILE = re.compile(rf"^(?:{'|'.join(map(re.escape, PLUGIN_ROOTS))})/\w[\w.-]*\.json$", re.ASCII)
 THEME_FILE = re.compile(r"^themes/(\w[\w.-]*)/", re.ASCII)
 PLUGIN_MARKER = re.compile(r"<!--\s*dms-plugin-id:\s*([A-Za-z0-9]+)\s*-->")
 BLOB_URL = {
@@ -106,10 +109,10 @@ def review_comments(repo: str, number: int) -> list[dict]:
     ]
 
 
-def registry_stem(plugin_id: str) -> str | None:
-    for path in sorted(PLUGINS_DIR.glob("*.json")):
+def registry_file(plugin_id: str) -> str | None:
+    for path in (f for root in PLUGIN_ROOTS for f in sorted((REPO_ROOT / root).glob("*.json"))):
         if (read_json(path) or {}).get("id") == plugin_id:
-            return path.stem
+            return path.relative_to(REPO_ROOT).as_posix()
     return None
 
 
@@ -191,7 +194,7 @@ def targets() -> None:
     set_output("targets", json.dumps(picked))
 
 
-def fetch_source(stem: str, plugin: dict) -> dict:
+def fetch_source(key: str, plugin: dict) -> dict:
     match = REPO_URL.match(str(plugin.get("repo", "")))
     if not match:
         return {"error": "repo is not a github.com, gitlab.com or codeberg.org repository URL, source not fetched"}
@@ -202,7 +205,7 @@ def fetch_source(stem: str, plugin: dict) -> dict:
     if subdir and not safe_path(subdir):
         return {"url": url, "error": "path is not a plain relative path, source not fetched"}
 
-    dest = SOURCE_DIR / stem
+    dest = SOURCE_DIR / key
     try:
         run("git", "clone", "--depth", "1", "--no-tags", "--quiet", "--", f"{url}.git", str(dest), timeout=CLONE_TIMEOUT)
         sha = run("git", "rev-parse", "HEAD", cwd=dest).strip()
@@ -220,8 +223,7 @@ def fetch_source(stem: str, plugin: dict) -> dict:
     }
 
 
-def plugin_entry(stem: str, entry_root: Path, fetch: bool) -> dict:
-    rel = f"plugins/{stem}.json"
+def plugin_entry(rel: str, entry_root: Path, fetch: bool) -> dict:
     entry = entry_root / rel
     if not entry.exists():
         return {"file": rel, "status": "removed"}
@@ -233,7 +235,7 @@ def plugin_entry(stem: str, entry_root: Path, fetch: bool) -> dict:
         return {**base, "error": "not a valid JSON object, CI reports this"}
     if not fetch:
         return {**base, "error": f"over the {MAX_SOURCES} plugin limit, source not fetched"}
-    return {**base, "source": fetch_source(stem, plugin)}
+    return {**base, "source": fetch_source(rel.removesuffix(".json"), plugin)}
 
 
 def fetch_dms() -> str:
@@ -244,6 +246,27 @@ def fetch_dms() -> str:
         return run("git", "rev-parse", "HEAD", cwd=DMS_DIR).strip()
     except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
         return ""
+
+
+def app_of(rel: str) -> dict | None:
+    return next((app for app in APPS if rel.startswith(f"{app['dir']}/")), None)
+
+
+def guide_dir(app: dict) -> Path:
+    return APPS_DIR / app["dir"].split("/")[0]
+
+
+def fetch_guides(plugins: list[dict]) -> None:
+    for app in APPS:
+        if not any(app_of(p["file"]) is app for p in plugins):
+            continue
+        dest = guide_dir(app)
+        try:
+            run("git", "clone", "--depth", "1", "--filter=blob:none", "--sparse", "--quiet", app["repo"], str(dest),
+                timeout=CLONE_TIMEOUT)
+            run("git", "sparse-checkout", "set", "--no-cone", f"/{app['guide']}", cwd=dest, timeout=CLONE_TIMEOUT)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            continue
 
 
 def strip_untrusted(root: Path) -> None:
@@ -271,32 +294,32 @@ def stage_pr(pr: int) -> tuple[str, list[str], list[dict], list[str]]:
     write_diff(pr)
 
     paths = [f["path"] for f in info["files"]]
-    stems = sorted({m.group(1) for p in paths if (m := PLUGIN_FILE.match(p))})
+    entries = sorted(p for p in paths if PLUGIN_FILE.match(p))
     themes = sorted({m.group(1) for p in paths if (m := THEME_FILE.match(p))})
-    plugins = [plugin_entry(stem, PR_DIR, fetch=i < MAX_SOURCES) for i, stem in enumerate(stems)]
+    plugins = [plugin_entry(rel, PR_DIR, fetch=i < MAX_SOURCES) for i, rel in enumerate(entries)]
     header = [
         f"# Pull request #{pr}",
         "",
         "- PR title, body, author and changed files: review/pr.json",
         "- Diff: review/pr.diff",
         f"- PR head checkout at {head[:7]}: review/pr",
-        "- Registry at the base branch: repository root (plugins/, themes/, CONTRIBUTING.md, .github/)",
+        f"- Registry at the base branch: repository root ({REGISTRY_DIRS}, CONTRIBUTING.md, .github/)",
     ]
     return head, header, plugins, themes
 
 
 def stage_plugin(issue: int, plugin_id: str) -> tuple[str, list[str], list[dict], list[str]]:
-    stem = registry_stem(plugin_id)
-    if stem is None:
-        sys.exit(f"{plugin_id} is not in plugins/")
+    rel = registry_file(plugin_id)
+    if rel is None:
+        sys.exit(f"{plugin_id} is not in the registry")
 
     header = [
         f"# Listed plugin {plugin_id}",
         "",
         f"Already in the registry, tracking issue #{issue}. There is no pull request: review its entry and current source.",
-        "- Registry: repository root (plugins/, themes/, CONTRIBUTING.md). Its own entry there is not a duplicate.",
+        f"- Registry: repository root ({REGISTRY_DIRS}, CONTRIBUTING.md). Its own entry there is not a duplicate.",
     ]
-    return "", header, [plugin_entry(stem, REPO_ROOT, fetch=True)], []
+    return "", header, [plugin_entry(rel, REPO_ROOT, fetch=True)], []
 
 
 def context_lines(header: list[str], plugins: list[dict], themes: list[str], dms_sha: str) -> list[str]:
@@ -308,6 +331,10 @@ def context_lines(header: list[str], plugins: list[dict], themes: list[str], dms
 
     for plugin in plugins:
         lines += ["", f"## {plugin['file']} ({plugin['status']})"]
+        if app := app_of(plugin["file"]):
+            guide = guide_dir(app) / app["guide"]
+            where = guide.relative_to(REPO_ROOT).as_posix() if guide.exists() else f"{app['guide']} in {app['repo']}"
+            lines.append(f"- {app['name']} plugin, not a shell plugin. Plugin guide: {where}")
         if "entry" in plugin:
             lines.append(f"- Entry under review: {plugin['entry']}")
         if plugin["status"] in ("updated", "removed"):
@@ -341,6 +368,7 @@ def prepare() -> None:
 
     sources = [p["source"] for p in plugins if "sha" in p.get("source", {})]
     dms_sha = fetch_dms() if sources else ""
+    fetch_guides(plugins)
     strip_untrusted(REVIEW_DIR)
 
     context = "\n".join(context_lines(header, plugins, themes, dms_sha)) + "\n"

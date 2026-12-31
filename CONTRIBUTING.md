@@ -115,6 +115,14 @@ If you prefer to hand-craft the full card image, there is a web generator at [`h
    - Create a PR to this repository
    - Include a brief description of your plugin in the PR
 
+## Dux Edit Plugins
+
+A plugin for [Dux Edit](https://github.com/duxlabs-dev/dux-edit) goes in `edit/plugins/` instead of `plugins/`, with the same file naming and fields. DMS installs entries from that folder into Dux Edit's plugin folder, never into the shell.
+
+- **capabilities**: `["dux-edit"]`
+- **dependencies**: include `dedit`
+- **requires_dux_edit** (optional): the Dux Edit version the plugin needs, e.g. `">=0.2.4"`. Leave out `requires_dms`.
+
 ## Guidelines
 
 - Keep descriptions concise and informative

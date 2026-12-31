@@ -1,0 +1,15 @@
+{
+    "id": "snowfall",
+    "name": "Snowfall",
+    "capabilities": ["desktop-widget"],
+    "category": "appearance",
+    "repo": "https://github.com/Lambru99/dms-christmas",
+    "path": "plugins/snowfall",
+    "author": "Lambru99",
+    "description": "Gentle snow falling across your desktop, rendered on the GPU with Qt Quick particles",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://github.com/Lambru99/dms-christmas/raw/main/assets/snowfall.png",
+    "requires_dms": ">=2.0.0"
+}

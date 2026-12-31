@@ -17,10 +17,14 @@ from urllib.parse import urlparse
 
 import requests
 
+from apps import PLUGIN_DIRS
+
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN")
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "duxlabs-dev/dux-plugin-registry")
 API_BASE = "https://api.github.com"
 DIRECTORY_URL = "https://duxlabs.dev/plugins"
+
+REPO_ROOT = Path(__file__).parent.parent
 
 PLUGIN_LABEL = "plugin"
 PLUGIN_LABEL_COLOR = "1f6feb"
@@ -58,9 +62,9 @@ def api(method: str, path: str, **kwargs) -> requests.Response:
     return response
 
 
-def load_plugins(plugins_dir: Path) -> dict[str, dict]:
+def load_plugins(plugin_dirs: list[Path]) -> dict[str, dict]:
     plugins = {}
-    for json_file in sorted(plugins_dir.glob("*.json")):
+    for json_file in (f for d in plugin_dirs for f in sorted(d.glob("*.json"))):
         with open(json_file) as f:
             plugin = json.load(f)
         plugin_id = plugin.get("id")
@@ -311,8 +315,7 @@ def reconcile() -> int:
         print("GITHUB_TOKEN is required", file=sys.stderr)
         return 1
 
-    plugins_dir = Path(__file__).parent.parent / "plugins"
-    plugins = load_plugins(plugins_dir)
+    plugins = load_plugins(PLUGIN_DIRS)
     names = {plugin_id: plugin.get("name", plugin_id) for plugin_id, plugin in plugins.items()}
 
     if ONLY:
