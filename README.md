@@ -7654,9 +7654,9 @@ Courses, grades, upcoming assignments, missing work, and announcements from Canv
 
 #### [Cast](https://github.com/Conava/dux-plugins)
 
-Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files, music, playlists, slideshows and links on Chromecast. Needs cast-helper (AUR package or release download, guided in the plugin settings): https://github.com/Conava/dux-cast#install
+Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files, music, playlists, slideshows and links on Chromecast, DLNA and Sonos. Needs cast-helper (AUR package or release download, guided in the plugin settings): https://github.com/Conava/cast-helper#install
 
-<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
 
 - id: cast
 - name: Cast
@@ -7665,7 +7665,7 @@ Mirror your screen to Chromecast, Google TV and AirPlay devices, and play files,
 - capabilities: daemon, dankbar-widget, control-center
 - dependencies: cast-helper
 - distro: any
-
+- translations: 🌐 centrally translated via the DMS POEditor project
 
 
 
