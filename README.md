@@ -3429,6 +3429,36 @@ Monitor Nix store disk usage and system generations with integrated system manag
 
 
 
+#### [NixOS Updates](https://github.com/lepinx/dms-nixos-updates)
+
+Shows what a NixOS update would bring before bumping flake.lock: flake inputs with new commits and package version changes, with changelogs and compare links. The panel can also run a user-set update command and Nix garbage collection.
+
+<strong>requires DMS version</strong>: <em>>=2.2.0</em>
+
+- id: nixosUpdates
+- name: NixOS Updates
+- author: lepinx
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: nix, jq, bash, coreutils, grep, sed, diffutils, timeout, systemd, xdg-utils
+- distro: nixos
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/lepinx/dms-nixos-updates/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Ollama Cloud Usage](https://gitlab.com/lobstermane/dms-ollama-usage)
 
 Unofficial Ollama Cloud usage widget for the 5-hour and weekly windows, with used/remaining percentages and per-model request bars. Requires the ollama-cloud-usage helper, built from the plugin repo with Go or Nix; it scrapes ollama.com/settings using a browser session cookie you paste in.
