@@ -3768,7 +3768,7 @@ Manage Syncthing folders, devices, sharing and requests. Ships a prebuilt Go pro
 - id: syncshell
 - name: Syncshell
 - author: ilyaZar
-- compositors: hyprland
+- compositors: niri, hyprland
 - capabilities: daemon, dankbar-widget, monitoring
 - dependencies: syncthing, bash, find, systemd, xdg-open, xdg-mime, gtk-launch
 - distro: any
