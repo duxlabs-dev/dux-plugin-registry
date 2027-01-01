@@ -4828,6 +4828,36 @@ Assigned Jira Cloud tickets in the DankBar with quick actions — open, transiti
 
 
 
+#### [Linear Tickets](https://github.com/wzygadlo/dms-linear)
+
+Sign in to Linear (API key or OAuth 2.0), show assigned ticket counts by status in DankBar, and triage tickets in an interactive popout.
+
+<strong>requires DMS version</strong>: <em>>=2.0.0</em>
+
+- id: linear
+- name: Linear Tickets
+- author: wzygadlo
+- compositors: any
+- capabilities: daemon, dankbar-widget, ipc
+- dependencies: python3, secret-tool
+- distro: any
+
+
+
+
+
+
+<details>
+<summary>Screenshot</summary>
+
+![screenshot](https://raw.githubusercontent.com/wzygadlo/dms-linear/main/screenshot.png)
+
+</details>
+
+
+
+
+
 #### [Mail Checker](https://github.com/Rocho-EL-Locho/dms-mail-checker)
 
 Unread mail checker for IMAP mailboxes: bar indicator with unread count, popout with message list, desktop notifications. Not a mail client, just a checker.
