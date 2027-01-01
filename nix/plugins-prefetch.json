@@ -4904,12 +4904,12 @@
     "url": "https://github.com/alcxyz/DankSession"
   },
   "dankSoftwareDepot": {
-    "date": "2026-12-30T12:19:20+01:00",
+    "date": "2026-12-31T11:23:51+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-P+G5Z8PQde9gVQoqeqQPLd/oaQYxt1JeElSYo95oQGs=",
+    "hash": "sha256-YAwHBFuww6aSguliaOJGZpP8LjE8XnpSEeXYTEgVIwI=",
     "leaveDotGit": false,
     "meta": {
       "author": "Vincent Blok",
@@ -4940,12 +4940,12 @@
       "repo": "https://github.com/vinceecniv/DuxSoftwareDepot",
       "requires_dms": ">=2.0.0",
       "screenshot": "https://raw.githubusercontent.com/vinceecniv/DuxSoftwareDepot/main/screenshot.png",
-      "version": "2.9.1"
+      "version": "2.9.2"
     },
-    "path": "/nix/store/7n7kam7xca2bvy5x54kp03j8hgy3j1c2-DuxSoftwareDepot",
-    "rev": "482adfd948e205c6619930b818a80bbab40010e8",
+    "path": "/nix/store/hlv71h6dn51fjz8h7a12qcjbkg10d55p-DuxSoftwareDepot",
+    "rev": "9a610f830a317277ca8215d8648ddf532ec790a2",
     "rootDir": "",
-    "sha256": "0ss0d3ga762l29g55dri0rlyiprd1yj7lahaamhfyxfhqdkvkq9z",
+    "sha256": "00i32m44rn752597lpiw64pgr4v68vi6hqp9ha9adhxhbc20f330",
     "url": "https://github.com/vinceecniv/DuxSoftwareDepot"
   },
   "dankSpotify": {
@@ -14794,12 +14794,12 @@
     "url": "https://github.com/Dukko/dms-skykeep-reminders"
   },
   "sleepTime": {
-    "date": "2026-11-29T18:09:21+01:00",
+    "date": "2026-12-31T17:13:48+01:00",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-MZ3LXv6rI6XGk9aMqlNRrtekAnK0LfVDxaUG4QfOXBQ=",
+    "hash": "sha256-20ZvE8F5g6Gl03ElsoBcoaMZgX/55ZhIPymBxDNShWE=",
     "leaveDotGit": false,
     "meta": {
       "author": "jw2122-kiwi",
@@ -14824,10 +14824,10 @@
       "screenshot": "https://raw.githubusercontent.com/jw2122-kiwi/SleepTime/main/screenshots/overlay.png",
       "version": "1.5.1"
     },
-    "path": "/nix/store/cnp5icg9psapc3l2nvxg0m7r40k35k67-SleepTime",
-    "rev": "9ef6a630bd931410cdbaeb1c88ba063726c93642",
+    "path": "/nix/store/xjsqmswpmi8dgkzyz3i29y46ilkpsl2p-SleepTime",
+    "rev": "bc4d9e14ecfcc7e41368897990faa9632f5bf12b",
     "rootDir": "",
-    "sha256": "052wrq3y21m5qm1zabdlf81a9mxfa59sm36njg3aa8xbzrgcp79i",
+    "sha256": "0qc5a8rw90997x49irgrgy0ik8x1bj0b49bisfjs30vrq49nyinv",
     "url": "https://github.com/jw2122-kiwi/SleepTime"
   },
   "smartTimer": {
