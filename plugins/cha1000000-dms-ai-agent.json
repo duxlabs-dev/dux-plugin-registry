@@ -7,12 +7,12 @@
     "category": "utilities",
     "repo": "https://github.com/Cha1000000/dms-ai-agent",
     "author": "Cha1000000 (fork of Francisdelca/dms-agent)",
-    "description": "AI desktop assistant powered by Claude Code: chat panel that controls your desktop in natural language, with live tool progress, local voice input (Whisper; needs pw-record and the faster-whisper venv from install.sh, or a venv set in the plugin settings), model and effort selection from the CLI, conversation history, and a per-monitor chat you can drag between screens. Tool calls ask for confirmation by default; an optional autonomous mode runs them without asking.",
+    "description": "AI desktop assistant for DankMaterialShell: multi-provider chat panel supporting Claude Code, CheapVibeCode, Qoder, Kimi Code, Antigravity (agy), local Ollama with built-in tools & stdio MCP hub, and custom ACP/Codex/Claude-CLI/OpenAI providers. Features live tool progress, per-monitor draggable chat, Liquid Glass & theme presets, local voice dialog (faster-whisper + Silero v5 / Edge / Piper TTS + silence auto-stop + CPU Vosk wake-word), shared local MEMORY.md (/remember), and optional Telegram/MAX/WhatsApp remote channels with confirmation-gated MCP.",
     "dependencies": [
-        "claude",
         "python3",
-        "pipewire (pw-record, voice input only)",
-        "faster-whisper (voice input only, installed into its own venv by install.sh)"
+        "bash",
+        "pipewire (optional, for voice input/output and wake-word)",
+        "at least one agent CLI (claude, agy, qodercli, kimi, or local ollama)"
     ],
     "compositors": [
         "niri"
