@@ -8,10 +8,9 @@
     "category": "utilities",
     "repo": "https://github.com/WilliamAWSOFTWARE/dms-minimized-manager",
     "author": "WilliamAWSOFTWARE",
-    "description": "Visual minimized window manager for Hyprland (0.57+ Lua) with real-time ScreencopyView live previews and native DMS theming.",
+    "description": "Visual minimized window manager for Hyprland (0.57+ Lua) with live ScreencopyView previews and native DMS theming. Requires adding hyprland-snippet.lua to ~/.config/hypr/hyprland.lua so windows receive the minimized tag.",
     "dependencies": [
-        "hyprland",
-        "quickshell"
+        "hyprctl"
     ],
     "compositors": [
         "hyprland"
