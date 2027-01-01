@@ -1,0 +1,25 @@
+{
+    "id": "smartSharePicker",
+    "name": "Smart Share Picker",
+    "capabilities": [
+        "daemon",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/WilliamAWSOFTWARE/dms-smart-share-picker",
+    "author": "WilliamAWSOFTWARE",
+    "description": "Anti-cheat-safe custom screen-share picker for xdg-desktop-portal-hyprland with automatic game detection, live ScreencopyView previews, and restore tokens.",
+    "dependencies": [
+        "hyprland",
+        "xdg-desktop-portal-hyprland",
+        "quickshell"
+    ],
+    "compositors": [
+        "hyprland"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/WilliamAWSOFTWARE/dms-smart-share-picker/main/assets/preview.png",
+    "requires_dms": ">=2.0.0"
+}
