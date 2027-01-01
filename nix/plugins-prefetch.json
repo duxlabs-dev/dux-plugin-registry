@@ -9988,6 +9988,46 @@
     "sha256": "1w8j73r0jmc837ip42wnrx5snfq6lr9f4v39x6wv1524ks6hzw8q",
     "url": "https://github.com/demic-dev/airpods-widget-DMS"
   },
+  "linear": {
+    "date": "2026-12-31T13:56:14-07:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-MrVu4isL3fTnON3DmnZcYHzwr11UIb1EeWC/NAhxCck=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "wzygadlo",
+      "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "ipc"
+      ],
+      "category": "productivity",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "python3",
+        "secret-tool"
+      ],
+      "description": "Sign in to Linear (API key or OAuth 2.0), show assigned ticket counts by status in DankBar, and triage tickets in an interactive popout.",
+      "distro": [
+        "any"
+      ],
+      "id": "linear",
+      "name": "Linear Tickets",
+      "repo": "https://github.com/wzygadlo/dms-linear",
+      "requires_dms": ">=2.0.0",
+      "screenshot": "https://raw.githubusercontent.com/wzygadlo/dms-linear/main/screenshot.png",
+      "version": "0.1.0"
+    },
+    "path": "/nix/store/bp9s3d40ay6waazn4mh2ajkyba992d27-dms-linear",
+    "rev": "5010629f7099ad6ed13c5e7cc19ec04d6f22ea27",
+    "rootDir": "",
+    "sha256": "1j89f4439gv0g52bs8albnpz0z30biv9mhyx73kz9p8b5gi6xd9j",
+    "url": "https://github.com/wzygadlo/dms-linear"
+  },
   "linuxWallpaperEngine": {
     "date": "2026-12-02T08:52:55+03:00",
     "deepClone": false,
