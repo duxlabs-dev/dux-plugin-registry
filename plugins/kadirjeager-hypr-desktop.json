@@ -1,0 +1,15 @@
+{
+    "id": "hyprDesktop",
+    "name": "Hypr Desktop",
+    "capabilities": ["daemon", "dankbar-widget", "ipc"],
+    "category": "utilities",
+    "repo": "https://github.com/KadirJeager/dms-hypr-desktop",
+    "path": "plugin",
+    "author": "KadirJeager",
+    "description": "Floating desktop workflow and Show Desktop bar button for Hyprland (Lua >= 0.56): window snapping (halves/quarters & drag preview), linked resize, independent maximize, persistent per-app size, live Alt+Tab switcher, window overview and titlebar context menu. Bundled plugin/setup.sh builds hyprpm C++ plugins directly from the installed plugin checkout, appends pcall(require, \"masaustu\") to hyprland.lua, configures floating-by-default rules, 3 persistent workspaces, Super-tap spotlight and Alt+Tab binds in Lua, and installs a systemd user path unit watching ~/.cache/dms/dms-colors.json to reload Hyprland on theme change: https://github.com/KadirJeager/dms-hypr-desktop#installation",
+    "dependencies": ["hyprpm", "jq", "python3", "git"],
+    "compositors": ["hyprland"],
+    "distro": ["any"],
+    "requires_dms": ">=2.2.0",
+    "screenshot": "https://raw.githubusercontent.com/KadirJeager/dms-hypr-desktop/main/assets/screenshot.png"
+}
