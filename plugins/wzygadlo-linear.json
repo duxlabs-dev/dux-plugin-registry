@@ -1,0 +1,14 @@
+{
+    "id": "linear",
+    "name": "Linear Tickets",
+    "capabilities": ["daemon", "dankbar-widget", "ipc"],
+    "category": "productivity",
+    "repo": "https://github.com/wzygadlo/dms-linear",
+    "author": "wzygadlo",
+    "description": "Sign in to Linear (API key or OAuth 2.0), show assigned ticket counts by status in DankBar, and triage tickets in an interactive popout.",
+    "dependencies": ["python3", "secret-tool"],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/wzygadlo/dms-linear/main/screenshot.png",
+    "requires_dms": ">=2.0.0"
+}
