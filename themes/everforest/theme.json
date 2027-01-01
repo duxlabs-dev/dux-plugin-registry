@@ -1,7 +1,7 @@
 {
   "id": "everforest",
   "name": "Everforest",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "fontaine",
   "description": "Everforest is a green based color scheme, designed to be warm and soft",
   "dark": {
@@ -44,7 +44,11 @@
           "surfaceContainerHigh": "#374145",
           "surfaceContainerHighest": "#414b50",
           "primaryText": "#1e2326",
-          "surfaceTint": "#3c4841"
+          "surfaceTint": "#3c4841",
+          "terminalColors": [
+            "#414b50", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa",
+            "#414b50", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa"
+          ]
         },
         "light": {
           "surface": "#f2efdf",
@@ -56,7 +60,11 @@
           "surfaceContainerHigh": "#edeada",
           "surfaceContainerHighest": "#e8e5d5",
           "primaryText": "#f2efdf",
-          "surfaceTint": "#f3f5d9"
+          "surfaceTint": "#f3f5d9",
+          "terminalColors": [
+            "#5c6a72", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#edeada",
+            "#5c6a72", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#edeada"
+          ]
         }
       },
       {
@@ -73,7 +81,11 @@
           "surfaceContainerHigh": "#3d484d",
           "surfaceContainerHighest": "#475258",
           "primaryText": "#232a2e",
-          "surfaceTint": "#425047"
+          "surfaceTint": "#425047",
+          "terminalColors": [
+            "#475258", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa",
+            "#475258", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa"
+          ]
         },
         "light": {
           "surface": "#efebd4",
@@ -85,7 +97,11 @@
           "surfaceContainerHigh": "#e6e2cc",
           "surfaceContainerHighest": "#e0dcc7",
           "primaryText": "#efebd4",
-          "surfaceTint": "#f0f1d2"
+          "surfaceTint": "#f0f1d2",
+          "terminalColors": [
+            "#5c6a72", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#e6e2cc",
+            "#5c6a72", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#e6e2cc"
+          ]
         }
       },
       {
@@ -102,7 +118,11 @@
           "surfaceContainerHigh": "#434f55",
           "surfaceContainerHighest": "#4d5960",
           "primaryText": "#293136",
-          "surfaceTint": "#48584e"
+          "surfaceTint": "#48584e",
+          "terminalColors": [
+            "#4d5960", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa",
+            "#4d5960", "#e67e80", "#a7c080", "#dbbc7f", "#7fbbb3", "#d699b6", "#83c092", "#d3c6aa"
+          ]
         },
         "light": {
           "surface": "#e5dfc5",
@@ -114,7 +134,11 @@
           "surfaceContainerHigh": "#ddd8be",
           "surfaceContainerHighest": "#d8d3ba",
           "primaryText": "#e5dfc5",
-          "surfaceTint": "#e5e6c5"
+          "surfaceTint": "#e5e6c5",
+          "terminalColors": [
+            "#5c6a72", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#ddd8be",
+            "#5c6a72", "#f85552", "#8da101", "#dfa000", "#3a94c5", "#df69ba", "#35a77c", "#ddd8be"
+          ]
         }
       }
     ]

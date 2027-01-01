@@ -1,7 +1,7 @@
 {
   "id": "kanagawaWl",
   "name": "Kanagawa-wave-lotus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "wirus",
   "description": "Kanagawa theme using Lotus for light mode and Wave for dark mode.",
   "dark": {
@@ -23,7 +23,11 @@
     "surfaceContainerHigh": "#2d4f67",
     "error": "#e82424",
     "warning": "#ff9e3b",
-    "info": "#7fb4ca"
+    "info": "#7fb4ca",
+    "terminalColors": [
+      "#090618", "#c34043", "#76946a", "#c0a36e", "#7e9cd8", "#957fb8", "#6a9589", "#c8c093",
+      "#727169", "#e82424", "#98bb6c", "#e6c384", "#7fb4ca", "#938aa9", "#7aa89f", "#dcd7ba"
+    ]
   },
   "light": {
     "primary": "#c84053",
@@ -44,6 +48,10 @@
     "surfaceContainerHigh": "#ddd39a",
     "error": "#c84053",
     "warning": "#dca561",
-    "info": "#658594"
+    "info": "#658594",
+    "terminalColors": [
+      "#1f1f28", "#c84053", "#6f894e", "#77713f", "#4d699b", "#b35b79", "#597b75", "#545464",
+      "#8a8980", "#d7474b", "#6e915f", "#836f4a", "#6693bf", "#624c83", "#5e857a", "#43436c"
+    ]
   }
 }

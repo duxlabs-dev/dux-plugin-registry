@@ -1,7 +1,7 @@
 {
   "id": "modus",
   "name": "Modus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Jeremy Cowgar",
   "description": "Accessible themes conforming to the highest color-contrast standard (WCAG AAA)",
   "dark": {},
@@ -37,7 +37,11 @@
           "surfaceContainerHighest": "#ababab",
           "error": "#a60000",
           "warning": "#6f5500",
-          "info": "#005e8b"
+          "info": "#005e8b",
+          "terminalColors": [
+            "#000000", "#a60000", "#006800", "#6f5500", "#0031a9", "#721045", "#005e8b", "#a6a6a6",
+            "#595959", "#972500", "#00663f", "#884900", "#3548cf", "#531ab6", "#005f5f", "#ffffff"
+          ]
         }
       },
       {
@@ -58,7 +62,11 @@
           "surfaceContainerHighest": "#b3a093",
           "error": "#a60000",
           "warning": "#6f5500",
-          "info": "#005e8b"
+          "info": "#005e8b",
+          "terminalColors": [
+            "#000000", "#a60000", "#006300", "#6d5000", "#0031a9", "#721045", "#00598b", "#a6a6a6",
+            "#595959", "#972500", "#00603f", "#894000", "#3546c2", "#531ab6", "#005f5f", "#ffffff"
+          ]
         }
       },
       {
@@ -79,7 +87,11 @@
           "surfaceContainerHighest": "#ababab",
           "error": "#d00000",
           "warning": "#884900",
-          "info": "#005e8b"
+          "info": "#005e8b",
+          "terminalColors": [
+            "#000000", "#a60000", "#006800", "#695500", "#0031a9", "#721045", "#005e8b", "#a6a6a6",
+            "#595959", "#972500", "#00663f", "#973300", "#3548cf", "#531ab6", "#005f5f", "#ffffff"
+          ]
         }
       },
       {
@@ -100,7 +112,11 @@
           "surfaceContainerHighest": "#ababab",
           "error": "#a0132f",
           "warning": "#695500",
-          "info": "#005f5f"
+          "info": "#005f5f",
+          "terminalColors": [
+            "#000000", "#a60000", "#006800", "#695500", "#0031a9", "#721045", "#005e8b", "#a6a6a6",
+            "#595959", "#b21100", "#00663f", "#973300", "#3548cf", "#531ab6", "#005f5f", "#ffffff"
+          ]
         }
       },
       {
@@ -121,7 +137,11 @@
           "surfaceContainerHighest": "#6a6a6a",
           "error": "#ff5f59",
           "warning": "#d0bc00",
-          "info": "#00d3d0"
+          "info": "#00d3d0",
+          "terminalColors": [
+            "#000000", "#ff5f59", "#44bc44", "#d0bc00", "#2fafff", "#feacd0", "#00d3d0", "#a6a6a6",
+            "#595959", "#ff6b55", "#00c06f", "#fec43f", "#79a8ff", "#b6a0ff", "#6ae4b9", "#ffffff"
+          ]
         }
       },
       {
@@ -142,7 +162,11 @@
           "surfaceContainerHighest": "#5f6480",
           "error": "#ff5f59",
           "warning": "#d0bc00",
-          "info": "#00d3d0"
+          "info": "#00d3d0",
+          "terminalColors": [
+            "#000000", "#ff5f59", "#44bc44", "#d0bc00", "#2fafff", "#feacd0", "#00d3d0", "#a6a6a6",
+            "#595959", "#ff6b55", "#11c777", "#fec43f", "#79a8ff", "#b6a0ff", "#6ae4b9", "#ffffff"
+          ]
         }
       },
       {
@@ -163,7 +187,11 @@
           "surfaceContainerHighest": "#6a6a6a",
           "error": "#ff5f59",
           "warning": "#fec43f",
-          "info": "#00d3d0"
+          "info": "#00d3d0",
+          "terminalColors": [
+            "#000000", "#ff5f59", "#44bc44", "#cabf00", "#2fafff", "#feacd0", "#00d3d0", "#a6a6a6",
+            "#595959", "#ff6b55", "#00c06f", "#ffa00f", "#79a8ff", "#b6a0ff", "#6ae4b9", "#ffffff"
+          ]
         }
       },
       {
@@ -184,7 +212,11 @@
           "surfaceContainerHighest": "#6a6a6a",
           "error": "#ff7f86",
           "warning": "#cabf00",
-          "info": "#6ae4b9"
+          "info": "#6ae4b9",
+          "terminalColors": [
+            "#000000", "#ff5f59", "#44bc44", "#cabf00", "#2fafff", "#feacd0", "#00d3d0", "#a6a6a6",
+            "#595959", "#ff6740", "#00c06f", "#ffa00f", "#79a8ff", "#b6a0ff", "#6ae4b9", "#ffffff"
+          ]
         }
       }
     ],

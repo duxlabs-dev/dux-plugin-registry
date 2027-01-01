@@ -1,7 +1,7 @@
 {
   "id": "gruvboxMaterial",
   "name": "Gruvbox Material",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "fontaine",
   "description": "Material version of the popular Gruvbox theme with retro groove colors",
   "dark": {
@@ -44,7 +44,11 @@
           "surfaceContainerHigh": "#3c3836",
           "surfaceContainerHighest": "#504945",
           "primaryText": "#141617",
-          "surfaceTint": "#333e34"
+          "surfaceTint": "#333e34",
+          "terminalColors": [
+            "#504945", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98",
+            "#504945", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98"
+          ]
         },
         "light": {
           "surface": "#f3eac7",
@@ -56,7 +60,11 @@
           "surfaceContainerHigh": "#f2e5bc",
           "surfaceContainerHighest": "#ebdbb2",
           "primaryText": "#f3eac7",
-          "surfaceTint": "#dde5c2"
+          "surfaceTint": "#dde5c2",
+          "terminalColors": [
+            "#654735", "#c14a4a", "#6c782e", "#b47109", "#45707a", "#945e80", "#4c7a5d", "#ebdbb2",
+            "#654735", "#c14a4a", "#6c782e", "#b47109", "#45707a", "#945e80", "#4c7a5d", "#ebdbb2"
+          ]
         }
       },
       {
@@ -72,7 +80,11 @@
           "surfaceContainerHigh": "#45403d",
           "surfaceContainerHighest": "#5a524c",
           "primaryText": "#1b1b1b",
-          "surfaceTint": "#3b4439"
+          "surfaceTint": "#3b4439",
+          "terminalColors": [
+            "#5a524c", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98",
+            "#5a524c", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98"
+          ]
         },
         "light": {
           "surface": "#f2e5bc",
@@ -84,7 +96,11 @@
           "surfaceContainerHigh": "#eee0b7",
           "surfaceContainerHighest": "#ddccab",
           "primaryText": "#f2e5bc",
-          "surfaceTint": "#dee2b6"
+          "surfaceTint": "#dee2b6",
+          "terminalColors": [
+            "#654735", "#c14a4a", "#6c782e", "#b47109", "#45707a", "#945e80", "#4c7a5d", "#ddccab",
+            "#654735", "#c14a4a", "#6c782e", "#b47109", "#45707a", "#945e80", "#4c7a5d", "#ddccab"
+          ]
         }
       },
       {
@@ -100,7 +116,11 @@
           "surfaceContainerHigh": "#504945",
           "surfaceContainerHighest": "#665c54",
           "primaryText": "#252423",
-          "surfaceTint": "#424a3e"
+          "surfaceTint": "#424a3e",
+          "terminalColors": [
+            "#665c54", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98",
+            "#665c54", "#ea6962", "#a9b665", "#d8a657", "#7daea3", "#d3869b", "#89b482", "#d4be98"
+          ]
         },
         "light": {
           "surface": "#ebdbb2",
@@ -112,7 +132,11 @@
           "surfaceContainerHigh": "#e6d5ae",
           "surfaceContainerHighest": "#d5c4a1",
           "primaryText": "#ebdbb2",
-          "surfaceTint": "#d7d9ae"
+          "surfaceTint": "#d7d9ae",
+          "terminalColors": [
+            "#654735", "#c14a4a", "#6c782e", "#b47109", "#45707a", "#945e80", "#4c7a5d", "#d5c4a1",
+            "#654735", "#c14a4a", "#6c782e", "#b47109", "#45707a", "#945e80", "#4c7a5d", "#d5c4a1"
+          ]
         }
       }
     ]

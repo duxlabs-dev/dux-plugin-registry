@@ -1,7 +1,7 @@
 {
     "id": "solarizedOsakaNight",
     "name": "Solarized Osaka Night",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "setiapam",
     "description": "Solarized Osaka inspired theme darker",
     "dark": {
@@ -26,7 +26,11 @@
         "error": "#db302d",
         "warning": "#b28500",
         "info": "#268bd3",
-        "matugen_type": "scheme-fidelity"
+        "matugen_type": "scheme-fidelity",
+        "terminalColors": [
+          "#001419", "#db302d", "#849900", "#b28500", "#268bd3", "#d23681", "#29a298", "#9eabac",
+          "#001419", "#db302d", "#849900", "#b28500", "#268bd3", "#d23681", "#29a298", "#839395"
+        ]
     },
     "light": {
         "name": "Solarized Osaka Night Light",
@@ -50,6 +54,10 @@
         "error": "#db302d",
         "warning": "#b28500",
         "info": "#1a6397",
-        "matugen_type": "scheme-fidelity"
+        "matugen_type": "scheme-fidelity",
+        "terminalColors": [
+          "#ffffff", "#db302d", "#849900", "#b28500", "#268bd3", "#d23681", "#29a298", "#637981",
+          "#fdf5e2", "#db302d", "#849900", "#b28500", "#268bd3", "#d23681", "#29a298", "#576d74"
+        ]
     }
 }

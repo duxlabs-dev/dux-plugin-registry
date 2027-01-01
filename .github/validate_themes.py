@@ -48,6 +48,7 @@ NON_COLOR_FIELDS = {
     "containerTint": (int, float),
     "accents": dict,
     "matugen_type": str,
+    "terminalColors": list,
 }
 
 HEX_COLOR_PATTERN = re.compile(r"^#[0-9A-Fa-f]{6}$")
@@ -86,6 +87,14 @@ def validate_color_scheme(
             errors.append(
                 f"{scheme_name}.{field} must be a valid hex color (got: {value})"
             )
+
+    terminal_colors = scheme.get("terminalColors")
+    if terminal_colors is not None and not (
+        isinstance(terminal_colors, list)
+        and len(terminal_colors) == 16
+        and all(isinstance(c, str) and is_valid_hex_color(c) for c in terminal_colors)
+    ):
+        errors.append(f"{scheme_name}.terminalColors must be exactly 16 hex colors")
 
     return errors
 
