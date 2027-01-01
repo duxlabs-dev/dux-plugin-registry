@@ -15570,12 +15570,12 @@
     "url": "https://github.com/HotcocoaCanary/Canary-DMS-TailscaleDashboard"
   },
   "tasks": {
-    "date": "2026-07-05T13:03:35+05:30",
+    "date": "2027-01-01T13:00:51+05:30",
     "deepClone": false,
     "fetchLFS": false,
     "fetchSubmodules": false,
     "fetchTags": false,
-    "hash": "sha256-foogvVcO89hUiZ78RpCpaRFXSzxy6V3mI4BIEoI3lso=",
+    "hash": "sha256-O8TBcLdCXqb7cD2Qugne8qXy/26N/CkCPrd4wJc5Qsc=",
     "leaveDotGit": false,
     "meta": {
       "author": "Yasiru Dharmathilaka",
@@ -15598,12 +15598,12 @@
       "name": "Tasks",
       "repo": "https://github.com/AyoItsYas/dms-tasks",
       "screenshot": "https://raw.githubusercontent.com/AyoItsYas/dms-tasks/refs/heads/main/screenshot.png",
-      "version": "1.1.5"
+      "version": "2.0.0"
     },
-    "path": "/nix/store/zl8a03q212q4rbzhirb3hwbi96796pms-dms-tasks",
-    "rev": "da212be5e329053a9a1e77b3826221674c6bbe77",
+    "path": "/nix/store/shzbfipkxzlh5lnyzv3pw4qfs6sdi84h-dms-tasks",
+    "rev": "d3c05811a8603dcb6b3deb383332249886ee5ee6",
     "rootDir": "",
-    "sha256": "1jln6y114j404gk5vsbj7i5mf4b9m684dz4yi5adiwqfayyj12ky",
+    "sha256": "1is276bw0y5p7q12kz4ddvzz59gjvq4vm41xf3xscpj2nxqc3i1v",
     "url": "https://github.com/AyoItsYas/dms-tasks"
   },
   "taskwarrior": {
