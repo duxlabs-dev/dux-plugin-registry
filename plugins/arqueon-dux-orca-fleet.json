@@ -1,0 +1,37 @@
+{
+    "id": "duxOrcaFleet",
+    "name": "Dux Orca Fleet",
+    "capabilities": [
+        "dankbar-widget",
+        "control-center",
+        "monitoring",
+        "ipc"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/arqueon/dux-orca-fleet",
+    "description": "Your Orca bots in the bar: see which ones are waiting for you, read why, and answer with one click or your own words. Also shows each bot's work and the agents in your projects, on this computer and on paired Orca servers.",
+    "version": "0.2.2",
+    "author": "arqueon",
+    "icon": "smart_toy",
+    "type": "widget",
+    "component": "./OrcaFleetWidget.qml",
+    "settings": "./OrcaFleetSettings.qml",
+    "startupCheck": "./StartupCheck.qml",
+    "permissions": [
+        "process",
+        "settings_read",
+        "settings_write"
+    ],
+    "requires_dms": ">=2.0.0",
+    "dependencies": [
+        "orca-ide",
+        "python3"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/arqueon/dux-orca-fleet/main/assets/screenshot.png"
+}
