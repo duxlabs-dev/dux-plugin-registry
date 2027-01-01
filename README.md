@@ -14830,7 +14830,7 @@ A lekker colorscheme — warm coffee-toned backgrounds with Selenized-bright acc
 Soothing pastel theme for the high-spirited
 
 - **Author:** Dux Labs
-- **ID:** `catppuccin` **Version:** `1.0.0`
+- **ID:** `catppuccin` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -14886,7 +14886,7 @@ Deep navy shadows infused with high-voltage crimson energy.
 Theme based on https://github.com/scottmckendry/cyberdream.nvim
 
 - **Author:** Frostspanner
-- **ID:** `cyberdream` **Version:** `1.0.0`
+- **ID:** `cyberdream` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -14984,7 +14984,7 @@ Detroit Techno-inspired theme.
 Dracula dark theme with Alucard light variant
 
 - **Author:** Graplo
-- **ID:** `dracula` **Version:** `1.0.2`
+- **ID:** `dracula` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -14998,7 +14998,7 @@ Dracula dark theme with Alucard light variant
 Everforest is a green based color scheme, designed to be warm and soft
 
 - **Author:** fontaine
-- **ID:** `everforest` **Version:** `1.0.0`
+- **ID:** `everforest` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15012,7 +15012,7 @@ Everforest is a green based color scheme, designed to be warm and soft
 Inky color scheme for prose and code by Steph Ango
 
 - **Author:** Euan Deas
-- **ID:** `flexoki` **Version:** `1.0.0`
+- **ID:** `flexoki` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15026,7 +15026,7 @@ Inky color scheme for prose and code by Steph Ango
 GNOME-inspired theme with Adwaita accent variants
 
 - **Author:** ciyoxe
-- **ID:** `gnomeAdwaita` **Version:** `1.0.0`
+- **ID:** `gnomeAdwaita` **Version:** `1.1.0`
 
 ![WCAG AAA body](https://img.shields.io/badge/WCAG_contrast-AAA_body-brightgreen)
 
@@ -15040,7 +15040,7 @@ GNOME-inspired theme with Adwaita accent variants
 Material version of the popular Gruvbox theme with retro groove colors
 
 - **Author:** fontaine
-- **ID:** `gruvboxMaterial` **Version:** `1.0.0`
+- **ID:** `gruvboxMaterial` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15054,7 +15054,7 @@ Material version of the popular Gruvbox theme with retro groove colors
 Gruvbox Material + Classic with hard/medium/soft and green/blue/yellow/purple primary accents
 
 - **Author:** Useekaw
-- **ID:** `gruvboxMulti` **Version:** `1.0.0`
+- **ID:** `gruvboxMulti` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15082,7 +15082,7 @@ A neon-lit colorscheme — cool blue-grey backgrounds with cyberpunk-bright acce
 Kanagawa theme using Lotus for light mode and Wave for dark mode.
 
 - **Author:** wirus
-- **ID:** `kanagawaWl` **Version:** `1.0.0`
+- **ID:** `kanagawaWl` **Version:** `1.1.0`
 
 ![WCAG AA body](https://img.shields.io/badge/WCAG_contrast-AA_body-green)
 
@@ -15110,7 +15110,7 @@ A red & purple color scheme based on the game 'Milk outside a bag of milk'.
 Accessible themes conforming to the highest color-contrast standard (WCAG AAA)
 
 - **Author:** Jeremy Cowgar
-- **ID:** `modus` **Version:** `1.0.0`
+- **ID:** `modus` **Version:** `1.1.0`
 
 ![WCAG below AA](https://img.shields.io/badge/WCAG_contrast-below_AA-lightgrey)
 
@@ -15236,7 +15236,7 @@ Blue & teal theme inspired by https://github.com/drcmda/poimandres-theme
 All natural pine, faux fur and a bit of soho vibes for the classy minimalist
 
 - **Author:** ExistencialistaP
-- **ID:** `rosePine` **Version:** `1.0.0`
+- **ID:** `rosePine` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15264,7 +15264,7 @@ because it's too sharp to exist
 Solarized Osaka inspired theme darker
 
 - **Author:** setiapam
-- **ID:** `solarizedOsakaNight` **Version:** `1.0.0`
+- **ID:** `solarizedOsakaNight` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15306,7 +15306,7 @@ Synthwave Electric color palette with contrasting colors, vibrant blues and suns
 Popular Tokyo Night color scheme with vibrant blues and purples
 
 - **Author:** Dux Labs
-- **ID:** `tokyoNight` **Version:** `1.0.0`
+- **ID:** `tokyoNight` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15320,7 +15320,7 @@ Popular Tokyo Night color scheme with vibrant blues and purples
 A TokyoNight Dark variant.
 
 - **Author:** irunatbullets
-- **ID:** `tokyoNightDark` **Version:** `1.0.0`
+- **ID:** `tokyoNightDark` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15334,7 +15334,7 @@ A TokyoNight Dark variant.
 Popular Tokyo Night color scheme with vibrant blues and purples, Night and Moon variant
 
 - **Author:** Will Adams (adapted from Avenge Media)
-- **ID:** `tokyoNightNightMoon` **Version:** `1.0.0`
+- **ID:** `tokyoNightNightMoon` **Version:** `1.1.0`
 
 ![WCAG AA (Partial)](https://img.shields.io/badge/WCAG_contrast-AA_(Partial)-green)
 
@@ -15348,7 +15348,7 @@ Popular Tokyo Night color scheme with vibrant blues and purples, Night and Moon 
 Official Tokyo Night Storm color scheme - softer contrast storm variant with deep blue-grey surfaces
 
 - **Author:** Carlos Echenique (built from Tokyo Night Storm palette)
-- **ID:** `tokyoNightStorm` **Version:** `1.0.0`
+- **ID:** `tokyoNightStorm` **Version:** `1.1.0`
 
 ![WCAG AA](https://img.shields.io/badge/WCAG_contrast-AA-green)
 
@@ -15432,7 +15432,7 @@ Theme inspired by the https://github.com/diegoulloao/neofusion.nvim
 nord theme
 
 - **Author:** wirus
-- **ID:** `nord` **Version:** `1.0.1`
+- **ID:** `nord` **Version:** `1.1.0`
 
 ![WCAG AA body](https://img.shields.io/badge/WCAG_contrast-AA_body-green)
 
@@ -15446,7 +15446,7 @@ nord theme
 Retrobox dark theme with retro groove colors
 
 - **Author:** dacyberduck
-- **ID:** `retrobox` **Version:** `1.0.0`
+- **ID:** `retrobox` **Version:** `1.1.0`
 
 ![WCAG AA body](https://img.shields.io/badge/WCAG_contrast-AA_body-green)
 
