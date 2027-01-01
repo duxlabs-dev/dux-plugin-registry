@@ -50,6 +50,7 @@ CONTROL_REPOS = {
     "github.com": "https://github.com/duxlabs-dev/dux-plugin-registry",
     "gitlab.com": "https://gitlab.com/gitlab-org/gitlab",
     "codeberg.org": "https://codeberg.org/forgejo/forgejo",
+    "tangled.org": "https://tangled.org/tangled.org/core",
 }
 
 DRY_RUN = "--dry-run" in sys.argv
@@ -126,6 +127,8 @@ def api_endpoint(repo_url: str) -> str:
         return f"https://gitlab.com/api/v4/projects/{quote(f'{owner}/{repo}', safe='')}"
     if host == "codeberg.org":
         return f"https://codeberg.org/api/v1/repos/{owner}/{repo}"
+    if host == "tangled.org":
+        return f"https://tangled.org/{owner}/{repo}"
     return ""
 
 

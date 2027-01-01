@@ -41,7 +41,7 @@ DMS_PATHS = [
 ]
 UNTRUSTED_AGENT_CONFIG = {".claude", "CLAUDE.md", "CLAUDE.local.md"}
 
-REPO_URL = re.compile(r"^https://(github\.com|gitlab\.com|codeberg\.org)/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", re.ASCII)
+REPO_URL = re.compile(r"^https://(github\.com|gitlab\.com|codeberg\.org|tangled\.org)/([\w.@:-]+)/([\w.-]+?)(?:\.git)?/?$", re.ASCII)
 SAFE_PATH = re.compile(r"^[\w.-]+(?:/[\w.-]+)*$", re.ASCII)
 PLUGIN_FILE = re.compile(rf"^(?:{'|'.join(map(re.escape, PLUGIN_ROOTS))})/\w[\w.-]*\.json$", re.ASCII)
 THEME_FILE = re.compile(r"^themes/(\w[\w.-]*)/", re.ASCII)
@@ -50,6 +50,7 @@ BLOB_URL = {
     "github.com": "{repo}/blob/{sha}/",
     "gitlab.com": "{repo}/-/blob/{sha}/",
     "codeberg.org": "{repo}/src/commit/{sha}/",
+    "tangled.org": "{repo}/blob/{sha}/",
 }
 
 SECRET = re.compile(r"sk-ant-|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_|eyJ[\w-]{10,}\.eyJ")
@@ -197,7 +198,7 @@ def targets() -> None:
 def fetch_source(key: str, plugin: dict) -> dict:
     match = REPO_URL.match(str(plugin.get("repo", "")))
     if not match:
-        return {"error": "repo is not a github.com, gitlab.com or codeberg.org repository URL, source not fetched"}
+        return {"error": "repo is not a github.com, gitlab.com, codeberg.org or tangled.org repository URL, source not fetched"}
 
     host, owner, name = match.groups()
     url = f"https://{host}/{owner}/{name}"
