@@ -1,0 +1,220 @@
+{
+  "id": "bayar",
+  "name": "bayar",
+  "version": "1.0.0",
+  "author": "bayar",
+  "description": "Pure black with gold at night, cool gray with blue and amber by day.",
+  "dark": {},
+  "light": {},
+  "variants": {
+    "type": "multi",
+    "defaults": {
+      "dark": {
+        "flavor": "notch",
+        "accent": "gold"
+      },
+      "light": {
+        "flavor": "paper",
+        "accent": "gold"
+      }
+    },
+    "flavors": [
+      {
+        "id": "notch",
+        "name": "notch",
+        "dark": {
+          "surface": "#0A0A0A",
+          "surfaceText": "#E9ECF1",
+          "surfaceVariant": "#121212",
+          "surfaceVariantText": "#8A9199",
+          "background": "#000000",
+          "backgroundText": "#E9ECF1",
+          "outline": "#3A3F47",
+          "surfaceContainerLowest": "#000000",
+          "surfaceContainerLow": "#0A0A0A",
+          "surfaceContainer": "#121212",
+          "surfaceContainerHigh": "#1A1A1A",
+          "surfaceContainerHighest": "#232323",
+          "error": "#FF6467",
+          "warning": "#FFAD61",
+          "info": "#4FB3FF",
+          "matugen_type": "scheme-fidelity",
+          "outlineVariant": "#2C2C2C",
+          "surfaceBright": "#232323",
+          "secondaryContainer": "#2A2A2A",
+          "onSecondaryContainer": "#E9ECF1"
+        }
+      },
+      {
+        "id": "paper",
+        "name": "paper",
+        "light": {
+          "surface": "#ECEEF0",
+          "surfaceText": "#1A1D21",
+          "surfaceVariant": "#E2E5E8",
+          "surfaceVariantText": "#4A4F55",
+          "background": "#ECEEF0",
+          "backgroundText": "#1A1D21",
+          "outline": "#A4A9AF",
+          "surfaceContainerLowest": "#DDE0E2",
+          "surfaceContainerLow": "#F1F3F4",
+          "surfaceContainer": "#F7F8F9",
+          "surfaceContainerHigh": "#E2E5E8",
+          "surfaceContainerHighest": "#D8DCE0",
+          "error": "#CB1A1A",
+          "warning": "#E08A00",
+          "info": "#2B6BEB",
+          "matugen_type": "scheme-fidelity",
+          "outlineVariant": "#C9CDD1",
+          "surfaceBright": "#FFFFFF",
+          "selectedContainer": "#FFB340",
+          "onSelectedContainer": "#1A1D21",
+          "accents": {
+            "blue": "#2B6BEB",
+            "purple": "#7A58E8",
+            "teal": "#0E9C7B"
+          },
+          "secondaryContainer": "#D8DCE0",
+          "onSecondaryContainer": "#1A1D21"
+        }
+      }
+    ],
+    "accents": [
+      {
+        "id": "gold",
+        "name": "gold",
+        "paper": {
+          "primary": "#2B6BEB",
+          "primaryText": "#FFFFFF",
+          "softPrimaryContainer": "#FFE0AD",
+          "onPrimaryContainer": "#1A1D21",
+          "secondary": "#4A4F55",
+          "tertiaryContainer": "#D9CCFF",
+          "onTertiaryContainer": "#1A1D21",
+          "surfaceTint": "#2B6BEB",
+          "primaryContainer": "#FFB340"
+        },
+        "notch": {
+          "primary": "#F9A825",
+          "primaryText": "#0B0E14",
+          "softPrimaryContainer": "#2A2A2A",
+          "onPrimaryContainer": "#FFCC7B",
+          "secondary": "#FFCC7B",
+          "onSecondaryContainer": "#FFCC7B",
+          "tertiaryContainer": "#232323",
+          "onTertiaryContainer": "#DFDFE5",
+          "surfaceTint": "#F9A825",
+          "primaryContainer": "#2A2A2A"
+        }
+      },
+      {
+        "id": "orange",
+        "name": "orange",
+        "paper": {
+          "primary": "#F29718",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#F6E0C2",
+          "secondary": "#F07171",
+          "surfaceTint": "#F29718"
+        },
+        "notch": {
+          "primary": "#FF8F40",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#5E3D25",
+          "secondary": "#4FB3FF",
+          "surfaceTint": "#FF8F40"
+        }
+      },
+      {
+        "id": "yellow",
+        "name": "yellow",
+        "paper": {
+          "primary": "#F2AE49",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#F6E6CE",
+          "secondary": "#F07171",
+          "surfaceTint": "#F2AE49"
+        },
+        "notch": {
+          "primary": "#E6B450",
+          "primaryText": "#121314",
+          "primaryContainer": "#57482B",
+          "secondary": "#4FB3FF",
+          "surfaceTint": "#E6B450"
+        }
+      },
+      {
+        "id": "green",
+        "name": "green",
+        "paper": {
+          "primary": "#86B300",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#DCE8BC",
+          "secondary": "#F07171",
+          "surfaceTint": "#86B300"
+        },
+        "notch": {
+          "primary": "#AAD94C",
+          "primaryText": "#121314",
+          "primaryContainer": "#45532A",
+          "secondary": "#4FB3FF",
+          "surfaceTint": "#AAD94C"
+        }
+      },
+      {
+        "id": "mint",
+        "name": "mint",
+        "paper": {
+          "primary": "#4CBF99",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#CDEAE2",
+          "secondary": "#F07171",
+          "surfaceTint": "#4CBF99"
+        },
+        "notch": {
+          "primary": "#95E6CB",
+          "primaryText": "#121314",
+          "primaryContainer": "#3E5750",
+          "secondary": "#4FB3FF",
+          "surfaceTint": "#95E6CB"
+        }
+      },
+      {
+        "id": "cyan",
+        "name": "cyan",
+        "paper": {
+          "primary": "#55B4D4",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#CFE8F1",
+          "secondary": "#F07171",
+          "surfaceTint": "#55B4D4"
+        },
+        "notch": {
+          "primary": "#39BAE6",
+          "primaryText": "#121314",
+          "primaryContainer": "#234A58",
+          "secondary": "#4FB3FF",
+          "surfaceTint": "#39BAE6"
+        }
+      },
+      {
+        "id": "red",
+        "name": "red",
+        "paper": {
+          "primary": "#F07171",
+          "primaryText": "#0B0E14",
+          "primaryContainer": "#F6D7D8",
+          "secondary": "#FA8D3E",
+          "surfaceTint": "#F07171"
+        },
+        "notch": {
+          "primary": "#F07178",
+          "primaryText": "#121314",
+          "primaryContainer": "#5A3437",
+          "secondary": "#4FB3FF",
+          "surfaceTint": "#F07178"
+        }
+      }
+    ]
+  }
+}
