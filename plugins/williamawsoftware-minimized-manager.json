@@ -1,0 +1,24 @@
+{
+    "id": "minimizedManager",
+    "name": "Minimized Window Manager",
+    "capabilities": [
+        "daemon",
+        "ipc"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/WilliamAWSOFTWARE/dms-minimized-manager",
+    "author": "WilliamAWSOFTWARE",
+    "description": "Visual minimized window manager for Hyprland (0.57+ Lua) with real-time ScreencopyView live previews and native DMS theming.",
+    "dependencies": [
+        "hyprland",
+        "quickshell"
+    ],
+    "compositors": [
+        "hyprland"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://raw.githubusercontent.com/WilliamAWSOFTWARE/dms-minimized-manager/main/assets/preview.png",
+    "requires_dms": ">=2.0.0"
+}
