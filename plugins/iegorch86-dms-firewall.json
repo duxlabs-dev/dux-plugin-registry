@@ -1,0 +1,14 @@
+{
+    "id": "firewallGui",
+    "name": "DMS Firewall",
+    "capabilities": ["dankbar-widget", "daemon"],
+    "category": "system",
+    "repo": "https://github.com/iegorch86/dms-firewall",
+    "author": "iegorch86",
+    "description": "Monitor firewalld from the bar, manage services and ports by zone, and choose which changes trigger alerts.",
+    "requires_dms": ">=2.2.0",
+    "dependencies": ["firewalld", "systemd", "polkit", "python3", "dbus-python", "PyGObject", "notify-send"],
+    "compositors": ["niri"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/iegorch86/dms-firewall/main/docs/overview.png"
+}
