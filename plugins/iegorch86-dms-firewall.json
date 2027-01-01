@@ -1,11 +1,11 @@
 {
     "id": "firewallGui",
-    "name": "DMS Firewall",
+    "name": "DMS Firewall Companion",
     "capabilities": ["dankbar-widget", "daemon"],
     "category": "system",
     "repo": "https://github.com/iegorch86/dms-firewall",
     "author": "iegorch86",
-    "description": "Monitor firewalld from the bar, manage zones, services, ports and alerts, and start, stop, enable or disable firewalld through pkexec.",
+    "description": "Show firewalld status and alerts on the bar, open DMS firewall settings, and start, stop, enable or disable firewalld through pkexec. Includes a fallback editor for older DMS builds.",
     "requires_dms": ">=2.2.0",
     "dependencies": ["firewalld", "systemd", "polkit", "python3", "dbus-python", "PyGObject"],
     "compositors": ["any"],
