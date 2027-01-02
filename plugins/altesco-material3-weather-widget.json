@@ -1,0 +1,14 @@
+{
+    "id": "m3WeatherWidget",
+    "name": "Material 3 Weather Widget",
+    "capabilities": ["desktop-widget"],
+    "category": "appearance",
+    "repo": "https://github.com/altesco/dux-material3-weather-widget",
+    "author": "altesco",
+    "description": "Android 16 / Material 3 Weather desktop widget powered by Dux Shell's built-in WeatherService with customizable shapes, colors, and fonts",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/altesco/dux-material3-weather-widget/main/screenshots/preview.png",
+    "requires_dms": ">=2.0.0"
+}
