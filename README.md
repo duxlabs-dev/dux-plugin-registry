@@ -296,7 +296,6 @@ The first command browses the registry. The second shows what's installed. Enabl
 | [Display Profile Manager](https://github.com/jankelemen/dank-display-profile-manager) | `displayProfileManager` | DankBar widget for selecting DMS output profiles. |
 | [Dux Software Depot](https://github.com/vinceecniv/DuxSoftwareDepot) | `dankSoftwareDepot` | Software center for Dux: update, install and remove system packages, Flatpaks, AppImages and more, with release notes, reviews, shareable app lists, firmware updates and an action log. Fedora, Debian/Ubuntu and Arch; Atomic Fedora experimental. |
 | [EasyTier](https://github.com/DotRedstone/dms-plugin-easytier) | `easytier` | Mesh VPN status monitor, profile config assistant, and service controller for EasyTier (starts TUN profiles via pkexec) |
-| [EnderBackup](https://github.com/iquantecho/enderbackup) | `desktopBackup` | Verified desktop configuration backups for DMS, with configurable contents and bar styles. |
 | [Extended Network Toggle](https://github.com/notherealmarco/dms-plugin-extended-network) | `extendedNetworkToggle` | Network toggle with Ethernet, WiFi, and Other interfaces (bridges, VLANs, bonds) |
 | [Fcitx5 Indicator](https://github.com/Nixie24/dux-plugin-fcitx5-indicator) | `fcitx5Indicator` | Shows the active Fcitx5 input method as a language icon in DankBar |
 | [Fingerprint](https://github.com/GlennMm/dms-fingerprint) | `fingerprint` | Enroll, test and delete fingerprints via fprintd, from the bar or Control Center |
