@@ -1,0 +1,15 @@
+{
+    "id": "mconnect",
+    "name": "MConnect",
+    "capabilities": ["dankbar-widget", "control-center"],
+    "category": "utilities",
+    "repo": "https://github.com/HyperAfnan/Mconnect",
+    "path": "dux-plugin",
+    "author": "Afnan",
+    "description": "Desktop companion for the author's own MConnect Android app and Linux daemon (distinct from KDE Connect/Valent): phone status, QR pairing, virtual webcam and mic, clipboard sync, wireless ADB, screen sharing, audio bridge, desktop-audio recording to the phone, and trusted-device management. The daemon listens on and broadcasts over the LAN; a paired phone can lock the session, kill processes, and control OBS. Requires the separate mconnect Linux daemon (AUR: mconnect-bin, GitHub Releases, or built from source per dux-plugin/README.md) and the paired Android app; the plugin does nothing without the daemon",
+    "dependencies": ["mconnect", "systemd", "ffmpeg", "v4l2loopback", "scrcpy", "adb", "wl-clipboard", "pactl", "pacat", "parec", "notify-send", "wpctl", "amixer", "xclip", "which", "niri"],
+    "compositors": ["any"],
+    "requires_dms": ">=2.2.0",
+    "distro": ["arch", "any"],
+    "screenshot": "https://raw.githubusercontent.com/HyperAfnan/Mconnect/main/docs/assets/dms-expanded-dark.png"
+}
