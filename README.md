@@ -69,7 +69,6 @@ The first command browses the registry. The second shows what's installed. Enabl
 | [Duck](https://github.com/Gamen0ut/Duck) | `duck` | A duck in your bar that says quack. Counts your quacks, unlocks 25 achievements, chains combos, and opens a popout with a pond, a quack history and your achievements. |
 | [Dux Theme Sync](https://github.com/arqueon/dms-theme-sync) | `dmsThemeSync` | Auto-sync starts on first load: edits Dux settings and writes GTK, Qt, KDE, Kvantum, Flatpak, Fontconfig, systemd user env, environment.d, and niri/Hyprland/labwc configs, with OKLab surfaces, Niri borders, icons, cursors, backups. |
 | [Dux Widget Dimmer](https://github.com/Octobersbest/dux-widget-dimmer) | `desktopScrim` | Event-driven Rofi-style dimming behind Dux widget panels, without polling or external processes. |
-| [EnderPulse](https://github.com/iquantecho/enderpulse) | `enderPulse` | A responsive Cava visualizer for the Dux bar, dock, and desktop |
 | [Linux Wallpaper Engine](https://github.com/sgtaziz/dms-wallpaperengine) | `linuxWallpaperEngine` | Animated wallpaper support using linux-wallpaperengine with Steam Workshop scenes |
 | [Live Wallpaper Control](https://github.com/Qjs3/liveWallpaperControl) | `liveWallpaperControl` | Control Center tile for linux-wallpaperengine-gui: toggle live wallpapers, switch between them, and pick one from a cached, searchable library. |
 | [Material Weather](https://github.com/notsopreety/materialWeather) | `materialWeather` | Android Material You 3 styled weather widget with current conditions, forecasts, and dynamic shapes |
