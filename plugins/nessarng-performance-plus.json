@@ -12,7 +12,8 @@
     "author": "watsson",
     "description": "Gaming performance profile for niri: disables compositor effects, wallpaper, OSD and desktop widgets, enables Do Not Disturb, clears notifications (not restored), switches power profile, and follows Feral GameMode",
     "dependencies": [
-        "niri"
+        "niri",
+        "gamemode (optional, automatic activation)"
     ],
     "compositors": [
         "niri"
