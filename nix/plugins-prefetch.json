@@ -7891,6 +7891,50 @@
     "sha256": "0ixswkmzm43p09dz028b6dhjvrb9lkbjx77dbkp259ylc4x392hc",
     "url": "https://github.com/GlennMm/dms-fingerprint"
   },
+  "firewallGui": {
+    "date": "2027-01-01T10:21:23-05:00",
+    "deepClone": false,
+    "fetchLFS": false,
+    "fetchSubmodules": false,
+    "fetchTags": false,
+    "hash": "sha256-ohuF5y5soZzlJlRSH3vewehdBLOX2Od3ugcP/uqttUw=",
+    "leaveDotGit": false,
+    "meta": {
+      "author": "iegorch86",
+      "capabilities": [
+        "dankbar-widget",
+        "daemon"
+      ],
+      "category": "system",
+      "compositors": [
+        "any"
+      ],
+      "dependencies": [
+        "firewalld",
+        "systemd",
+        "polkit",
+        "python3",
+        "dbus-python",
+        "PyGObject"
+      ],
+      "description": "Show firewalld status and alerts on the bar, open DMS firewall settings, and start, stop, enable or disable firewalld through pkexec. Includes a fallback editor for older DMS builds.",
+      "distro": [
+        "fedora",
+        "zirconium"
+      ],
+      "id": "firewallGui",
+      "name": "DMS Firewall Companion",
+      "repo": "https://github.com/iegorch86/dms-firewall",
+      "requires_dms": ">=2.2.0",
+      "screenshot": "https://raw.githubusercontent.com/iegorch86/dms-firewall/main/docs/overview.png",
+      "version": "0.2.0"
+    },
+    "path": "/nix/store/46rj576j7dy2bib844mczrqrdcgvmgqb-dms-firewall",
+    "rev": "de5a14554c3b879bed2b27941b55bd42333533ef",
+    "rootDir": "",
+    "sha256": "0k5mmpmgw3q7p9vygn4pnc25vs61vrxiyljl4vjrr8bc5vkqa6x2",
+    "url": "https://github.com/iegorch86/dms-firewall"
+  },
   "flatpakUpdates": {
     "date": "2026-03-27T09:13:36-04:00",
     "deepClone": false,
