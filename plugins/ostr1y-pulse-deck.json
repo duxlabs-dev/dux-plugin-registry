@@ -1,0 +1,15 @@
+{
+    "id": "pulseDeck",
+    "name": "Pulse Deck",
+    "capabilities": ["dankbar-widget"],
+    "category": "media",
+    "repo": "https://github.com/ostr1y/pulse-deck",
+    "path": "pulseDeck",
+    "author": "ostr1y",
+    "description": "An expanding MPRIS player for the top bar with album colors, a bass-reactive background and optional Spotify Liked Songs controls. Settings are in Russian.",
+    "dependencies": ["cava", "python3", "xdg-utils"],
+    "compositors": ["hyprland"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/ostr1y/pulse-deck/main/docs/player.png",
+    "requires_dms": ">=2.2.2"
+}
