@@ -5,9 +5,10 @@
   "category": "system",
   "repo": "https://github.com/LIPiston/dms-plugin-uniwill-mr-control",
   "author": "LIPiston",
-  "description": "Control panel for uniwill-laptop-mr laptops (tested on MECHREVO YILONG 16 Pro): profiles, Silent Turbo, Fan Boost, telemetry, RGB backlight, hardware switches, custom power tuning, and optional gpu-mode switching.",
-  "dependencies": ["python3"],
-  "compositors": ["niri", "hyprland", "sway"],
+  "description": "Control panel for uniwill-laptop-mr laptops (tested only on MECHREVO YILONG 16 Pro): profiles, Silent Turbo, Fan Boost, telemetry, 16-point fan curve editor, RGB backlight, hardware switches, custom power tuning, and optional gpu-mode switching. Requires a one-time sudo script to install a udev rule and uniwill group for sysfs writes; optional GPU mode switching uses pkexec to run a user-installed root-owned gpu-mode and write UEFI NVRAM.",
+  "requires_dms": ">=2.0.0",
+  "dependencies": ["python3", "uniwill-laptop-mr", "polkit", "gpu-mode"],
+  "compositors": ["any"],
   "distro": ["any"],
   "screenshot": "https://raw.githubusercontent.com/LIPiston/dms-plugin-uniwill-mr-control/main/screenshot.png"
 }
