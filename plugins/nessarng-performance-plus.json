@@ -1,0 +1,26 @@
+{
+    "id": "performancePlus",
+    "name": "Performance Plus",
+    "capabilities": [
+        "daemon",
+        "dankbar-widget",
+        "control-center",
+        "ipc"
+    ],
+    "category": "system",
+    "repo": "https://github.com/NessaRNG/dms-performance-plus",
+    "author": "watsson",
+    "description": "Gaming performance profile for niri: disables compositor effects, wallpaper, OSD and desktop widgets, enables Do Not Disturb, clears notifications (not restored), switches power profile, and follows Feral GameMode",
+    "dependencies": [
+        "niri",
+        "gamemode (optional, automatic activation)"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
+    "requires_dms": ">=2.2.0",
+    "screenshot": "https://raw.githubusercontent.com/NessaRNG/dms-performance-plus/main/assets/screenshot.png"
+}
