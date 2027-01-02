@@ -10,7 +10,7 @@
     "category": "system",
     "repo": "https://github.com/NessaRNG/dms-performance-plus",
     "author": "watsson",
-    "description": "Gaming performance profile: disables niri effects, wallpaper, OSD, desktop widgets, and binds to Feral GameMode",
+    "description": "Gaming performance profile for niri: disables compositor effects, wallpaper, OSD and desktop widgets, enables Do Not Disturb, clears notifications (not restored), switches power profile, and follows Feral GameMode",
     "dependencies": [
         "niri"
     ],
