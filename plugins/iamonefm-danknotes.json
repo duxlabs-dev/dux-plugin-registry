@@ -1,0 +1,14 @@
+{
+  "id": "dankNotes",
+  "name": "DankNotes",
+  "capabilities": ["dankbar-widget", "daemon"],
+  "category": "productivity",
+  "repo": "https://github.com/iamonefm/DankNotes",
+  "author": "iamonefm",
+  "description": "Minimalist Obsidian/Neorg-style notes organizer with live preview, bidirectional wiki-links, and global search",
+  "dependencies": ["python3"],
+  "compositors": ["any"],
+  "distro": ["any"],
+  "screenshot": "https://raw.githubusercontent.com/iamonefm/DankNotes/main/screenshots/preview.png",
+  "requires_dms": ">=2.0.0"
+}
