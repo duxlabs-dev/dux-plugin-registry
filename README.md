@@ -211,7 +211,6 @@ The first command browses the registry. The second shows what's installed. Enabl
 | [ZmkBattery](https://github.com/ayaOwO/ZmkBattery) | `zmkBattery` | Shows central and peripheral battery levels for a ZMK split keyboard |
 | [herdr Agent Monitor](https://github.com/Mor-dev/herdr-agent-monitor) | `herdrAgentMonitor` | Shows live agent status (working/idle/blocked/done) across herdr panes in the bar, click one to focus its pane |
 | [kotabar](https://github.com/erenglmz/kotabar) | `kotaBar` | Claude and Codex usage limits, whether they will last until they reset, and the running Claude Code, Codex and Hermes agents as a tree with their tokens, on cards you can arrange. Reads the Claude Code and Codex logins and the local agent logs and databases read-only, and queries only api.anthropic.com and chatgpt.com. Finds running agents in /proc and reads only CODEX_HOME and CLAUDE_CODE_SESSION_ID from their environment. May run claude -p (no model call) to refresh an expiring login, and codex app-server as a fallback. |
-| [niri-duo](https://github.com/Wang-Yang-source/niri-Duo) | `combinedStatus` | Battery arc, Wi-Fi signal and volume dots with unread notifications in one circular, theme-aware DankBar button. |
 
 
 ### Network
